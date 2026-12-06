@@ -1,3 +1,5 @@
+**Free Python and SQL practice:** [Unique buyers from duplicate events](python-data-science-workbook-preview.ipynb) · [Day-7 retention with a worked SQL solution](ds-ml-interview-masterpack-free-preview.md)
+
 ## Review invoice and payment spreadsheets — US$9 minimum once
 
 [Reconcile](https://idiego612.itch.io/reconcile-csv-review) compares two selected tables that share exact reference IDs. Import supported Excel (.xlsx) workbooks, delimited text such as CSV/TSV, or pasted tables. Review matches, missing records, amount or currency differences, duplicate references and invalid values; inspect the original source rows and export a review report.
