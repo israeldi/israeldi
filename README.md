@@ -36,9 +36,11 @@ The demonstration uses fixed fictional data and accepts no uploads. Monthstack i
 
 ## Prepare for data science and ML interviews
 
-The Data Science & ML Interview Masterpack is a 56-page PDF with worked SQL and pandas examples, ML interview questions, system-design cases and a take-home project framework.
+The corrected Data Science & ML Interview Masterpack includes a 46-page PDF and runnable companion files: 4 worked coding problems (2 SQLite and 2 pandas), 30 technical Q&A, 3 system-design cases, a take-home notebook and scripts, and behavioral guidance.
 
-[Try a practice question and see what’s in the Masterpack](https://diego612.gumroad.com/l/rhbce?utm_source=github&utm_medium=organic&utm_campaign=ds-ml-interview-masterpack)
+[Try the complete free SQL retention exercise](ds-ml-interview-masterpack-free-preview.md) — fictional data, the full query, verified output, and an explanation of the cohort and denominator. No signup is required.
+
+[See the $79 Masterpack and its contents](https://diego612.gumroad.com/l/rhbce?utm_source=github&utm_medium=organic&utm_campaign=ds-ml-interview-masterpack). The December 6, 2026 correction restores complete code and clarifies evaluation and sample-size examples. AI assisted preparation and review.
 
 ## Repeatable CSV reports for your business
 
