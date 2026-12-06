@@ -4,6 +4,8 @@
 
 **By Israel Diego Guerra.** Prepared with AI assistance. The SQL was executed against the fictional fixture below. This example uses SQLite and is useful on its own; the complete setup, query and expected output are included here.
 
+**Notebook option:** [Open the complete Jupyter notebook](ds-ml-interview-masterpack-free-preview.ipynb) to inspect the executed outputs or run all cells in Python 3 with `sqlite3`. All data and checks are included.
+
 ### Run the example in your browser
 
 Open [SQLite Fiddle](https://sqlite.org/fiddle/) in a new tab. If it opens at a terminal prompt, choose **Toggle view** to show the input box and **Run** button. Copy the [complete SQL script](ds-ml-interview-masterpack-free-preview.sql) into its SQL input and choose **Run**. The script combines the setup and query below, so no local installation is needed. Expect **3** cohort members, **1** retained user and approximately **33.33%** retention.
