@@ -1,3 +1,13 @@
+## Review invoice and payment CSVs — $9 one-time download
+
+[Reconcile](https://idiego612.itch.io/reconcile-csv-review) compares two CSV exports that share exact reference IDs. Review matches, missing records, amount or currency differences, duplicate references and invalid values; inspect the source rows and export a review report.
+
+[Get the full application for US$9 minimum](https://idiego612.itch.io/reconcile-csv-review) · [Download the free read-only walkthrough and fictional samples](https://idiego612.itch.io/reconcile-csv-review#demo)
+
+The full application processes files locally in your desktop browser, with no runtime AI calls or subscription. Matching preserves leading zeros, case and spaces. It does not infer partial-payment matches, connect to banks, or import Excel workbooks or PDFs. Desktop Chromium testing and the supported CSV limits are documented on the product page.
+
+The prepared download includes source and documentation under Apache-2.0. AI assistance was used in development and documentation.
+
 ## PowerPoint chart checks for AI agents
 
 [ChartReceipt on Agensi](https://www.agensi.io/skills/chartreceipt-powerpoint-chart-data-checker) compares stored native PowerPoint chart values with the Excel workbook embedded behind each supported chart. It returns exact slide, series and cell differences in HTML/JSON reports while preserving the deck. [See the original fictional example](https://github.com/israeldi/flamingo-api-examples/tree/main/chartreceipt).
