@@ -4,6 +4,12 @@
 
 **By Israel Diego Guerra.** Prepared with AI assistance. The SQL was executed against the fictional fixture below. This example uses SQLite and is useful on its own; the complete setup, query and expected output are included here.
 
+### Run the example in your browser
+
+Open [SQLite Fiddle](https://sqlite.org/fiddle/) in a new tab. If it opens at a terminal prompt, choose **Toggle view** to show the input box and **Run** button. Copy the [complete SQL script](ds-ml-interview-masterpack-free-preview.sql) into its SQL input and choose **Run**. The script combines the setup and query below, so no local installation is needed. Expect **3** cohort members, **1** retained user and approximately **33.33%** retention.
+
+Before rerunning the complete setup, use **Reset DB** for this fictional example or start a fresh Fiddle tab. You can also run the SQL in your own SQLite environment.
+
 ### The interview question
 
 Given `user_activity(user_id, activity_date)`, calculate the percentage of users whose **first observed activity** is January 1, 2026 and who return exactly seven days later, on January 8.
@@ -97,6 +103,6 @@ For performance, explain the grouping and join stages before proposing indexes. 
 
 ## Optional: the complete interview pack
 
-This free exercise is complete and can be used without signing up. If its approach is useful, the **Data Science & ML Interview Masterpack** is an optional **$79** purchase: [view the full pack](https://diego612.gumroad.com/l/rhbce).
+This free exercise is complete and can be used without signing up. If its approach is useful, the **Data Science & ML Interview Masterpack** is an optional **$79** purchase: [view the full pack](https://diego612.gumroad.com/l/rhbce?utm_source=github&utm_medium=organic&utm_campaign=masterpack-sql-preview).
 
 The full pack contains **4 coding problems (2 SQLite and 2 pandas), 30 technical Q&A, 3 system-design cases, a take-home notebook and scripts, and behavioral guidance**. It is authored by Israel Diego Guerra with AI-assisted drafting and development. Purchasing is optional; it does not guarantee interview or hiring outcomes.
