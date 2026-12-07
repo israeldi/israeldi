@@ -26,6 +26,19 @@ The [Cross-Platform Release Handoff bundle](https://www.agensi.io/bundles/cross-
 
 [See the two workflows and a fictional guide example](https://github.com/israeldi/flamingo-api-examples/blob/main/PAID-WORKFLOWS.md#prepare-a-windows-release-and-its-support-guide).
 
+## More paid skills for your agent
+
+| Your workflow | Skill | Preview |
+| --- | --- | --- |
+| Compare selected ONIX ebook metadata with its delivery EPUB | [EditionReceipt](https://www.agensi.io/skills/editionreceipt-compare-onix-with-the-delivery-epub) | [Fictional comparison and reports](https://github.com/israeldi/flamingo-api-examples/tree/main/editionreceipt) |
+| Flag changed source text and missing translation keys | [LocaleReceipt](https://www.agensi.io/skills/localereceipt-translation-update-handoff) | [Fictional changes and handoff](https://github.com/israeldi/flamingo-api-examples/tree/main/localereceipt) |
+| Turn approved support steps into an interactive guide | [GuideBranch](https://www.agensi.io/skills/guidebranch-support-sops-to-interactive-guides) | [Fictional procedure and finished guide](https://github.com/israeldi/flamingo-api-examples/tree/main/guidebranch) |
+| Review proposed customer quotations against interview sources | [QuoteRound](https://www.agensi.io/skills/quoteround-source-backed-customer-quote-reviews) | Scope and fictional example in the listing |
+| Prepare a gather sheet and packing cards from kit orders | [KitGather](https://www.agensi.io/skills/kitgather-kit-assembly-packing-handoff) | Scope and fictional example in the listing |
+| Prepare a native PowerShell counterpart to a Bash installer | [InstallTwin](https://www.agensi.io/skills/installtwin-bash-installers-to-native-powershell) | [Free release-input preflight](https://github.com/israeldi/flamingo-api-examples/tree/main/release-handoff) |
+
+The previews use fictional inputs. See each listing for current pricing, supported inputs and required agent tools.
+
 ## Organize Etsy monthly statements locally
 
 [Monthstack](https://diego612.gumroad.com/l/ljztne?utm_source=github&utm_medium=organic&utm_campaign=monthstack-etsy-ledger) combines supported English Etsy monthly-statement CSVs into a source-linked ledger, grouped totals, and review reports. The downloaded application processes files locally in your browser, keeps currencies separate, and preserves missing values and original source references.
@@ -72,6 +85,8 @@ I maintain six focused APIs with runnable examples and fictional samples:
 [Examples, synthetic samples and both WooCommerce connectors](https://github.com/israeldi/flamingo-api-examples) · [CreativePack GitHub Action](https://github.com/marketplace/actions/creativepack-html5-zip-optimizer) · [Local MCP tools](https://github.com/israeldi/flamingo-file-tools-mcp)
 
 A free [Agensi workflow skill](https://www.agensi.io/skills/flamingo-file-tools-access-pdf-zip-onix) provides instructions and self-contained temporary Python clients for Access exports, CreativePack ZIP optimization, PatternCopy inspection/stamping and ShelfRelay previews. The direct route runs in a supported file-capable agent workspace without a separate Flamingo MCP server, pip install or client download. See the [full agent setup guide](https://github.com/israeldi/flamingo-api-examples#use-the-apis-from-your-agent) for prerequisites and key configuration. The local MCP bridge remains an optional alternative for compatible clients. Processing requires your own RapidAPI app key and a separate subscription for each selected API; usage is separately metered.
+
+Separate free Agensi skills cover [CalcReceipt XLSX formula-cache verification](https://www.agensi.io/skills/calcreceipt-xlsx-formula-cache-verification) and [ArchiveProof PDF/A validation and comparison](https://www.agensi.io/skills/archiveproof-pdf-a-validation-comparison-receipts). They provide instructions and temporary clients; hosted processing uses your own subscribed RapidAPI app key, is separately metered and includes no API allowance with the skill.
 
 The connectors and examples are available publicly. Processing uses your own subscribed RapidAPI app key; review current free-plan limits, supported inputs and privacy notes before your first request.
 
