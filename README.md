@@ -2,6 +2,8 @@
 
 [Watch the 38-second Python sets lesson](https://www.youtube.com/shorts/fNOiFI0AqOQ): two paid events, one unique buyer. Fictional data, English captions, and disclosed AI assistance.
 
+[Watch the 48-second SQL cohort lesson](https://www.youtube.com/shorts/9cIiwEyw29U): why a user who returned can still fall outside the January 1 cohort. Fictional data, English captions, and disclosed AI assistance.
+
 ## Review invoice and payment spreadsheets — US$9 minimum once
 
 [Reconcile](https://reconcile-spreadsheet-review.idiego612.chatgpt.site/) compares two selected tables that share exact reference IDs. Import supported Excel (.xlsx) workbooks, delimited text such as CSV/TSV, or pasted tables. Review matches, missing records, amount or currency differences, duplicate references and invalid values; inspect the original source rows and export a review report.
@@ -49,7 +51,7 @@ The demonstration uses fixed fictional data and accepts no uploads. Monthstack i
 
 ## Practice Python with a worked data exercise
 
-[Open the free Jupyter exercise](python-data-science-workbook-preview.ipynb) to turn a fictional checkout log into a conversion report. Practice grouping events, removing duplicates, and handling a channel with no visitors. The notebook includes the data, a worked solution, and checks you can run.
+[Open the free Jupyter exercise](python-data-science-workbook-preview.ipynb) to count unique recorded visitors who also appear in paid events, using a fictional checkout log. Practice grouping events, removing duplicates, and handling a channel with no visitors. The notebook includes the data, a worked solution, and checks you can run.
 
 [See the complete Python for Data Science workbook](https://diego612.gumroad.com/l/bmkmqv?utm_source=github&utm_medium=organic&utm_campaign=python-workbook-preview) for ten practice notebooks and worked solutions.
 
