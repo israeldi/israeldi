@@ -53,6 +53,8 @@ The demonstration uses fixed fictional data and accepts no uploads. Monthstack i
 
 [Open the free Jupyter exercise](python-data-science-workbook-preview.ipynb) to count unique recorded visitors who also appear in paid events, using a fictional checkout log. Practice grouping events, removing duplicates, and handling a channel with no visitors. The notebook includes the data, a worked solution, and checks you can run.
 
+**Try it without installing Python:** [Run the free exercise in your browser](https://jupyter.org/try-jupyter/lab/index.html?fromURL=https://raw.githubusercontent.com/israeldi/israeldi/main/python-data-science-workbook-preview.ipynb).
+
 [See the complete Python for Data Science workbook](https://diego612.gumroad.com/l/bmkmqv?utm_source=github&utm_medium=organic&utm_campaign=python-workbook-preview) for ten practice notebooks and worked solutions.
 
 ## Prepare for data science and ML interviews
