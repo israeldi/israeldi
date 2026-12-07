@@ -6,6 +6,8 @@
 
 **Notebook option:** [Open the complete Jupyter notebook](ds-ml-interview-masterpack-free-preview.ipynb) to inspect the executed outputs or run all cells in Python 3 with `sqlite3`. All data and checks are included.
 
+**Visual overview:** [Watch the 48-second SQL cohort lesson](https://www.youtube.com/shorts/9cIiwEyw29U) to see why user 3 is excluded and why users 2 and 4 stay in the denominator. Silent animation with English captions; fictional data and AI assistance are disclosed.
+
 ### Run the example in your browser
 
 Open [SQLite Fiddle](https://sqlite.org/fiddle/) in a new tab. If it opens at a terminal prompt, choose **Toggle view** to show the input box and **Run** button. Copy the [complete SQL script](ds-ml-interview-masterpack-free-preview.sql) into its SQL input and choose **Run**. The script combines the setup and query below, so no local installation is needed. Expect **3** cohort members, **1** retained user and approximately **33.33%** retention.
