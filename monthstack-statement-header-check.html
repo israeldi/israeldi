@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; connect-src 'none'; base-uri 'none'; form-action 'none'"><title>Monthstack — check your statement header before buying</title>
+<style>body{margin:0;background:#f6f7f6;color:#20322b;font:16px/1.6 system-ui,sans-serif}main{max-width:680px;margin:0 auto;padding:32px 20px 56px}h1{font-size:clamp(28px,5vw,42px);line-height:1.15;margin:10px 0 18px}h2{font-size:20px;margin-top:0}section{background:#fff;border:1px solid #cbd7ce;border-radius:14px;padding:22px;margin:20px 0}small,.muted{color:#52645a}textarea{display:block;box-sizing:border-box;width:100%;min-height:100px;padding:12px;border:1px solid #99ac9f;border-radius:8px;font:14px/1.5 monospace;margin:10px 0}button{background:#215b42;color:white;border:0;border-radius:8px;font:inherit;font-weight:600;padding:10px 15px;cursor:pointer;margin:4px 4px 4px 0}button.secondary{background:#e4ece6;color:#20322b}a{color:#175f45}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#f0f4f1;padding:14px;border-radius:8px;font-size:14px}#result{white-space:pre-wrap;overflow-wrap:anywhere;border-left:4px solid #839b89;padding:12px 14px;background:#f0f4f1;margin-top:16px}#result[data-state=review]{border-color:#a97830;background:#fff8ec}#result[data-state=match]{border-color:#268154}ul,ol{padding-left:24px}footer{border-top:1px solid #cbd7ce;margin-top:24px;padding-top:16px}button:focus-visible,a:focus-visible,textarea:focus-visible{outline:3px solid #377cad;outline-offset:3px}</style></head>
+<body><main><small>MONTHSTACK · EARLY ACCESS · FREE PRE-PURCHASE CHECK</small><h1>Does your Etsy CSV have the expected columns?</h1>
+<p>Compare the <strong>header row only</strong> with the documented English monthly-statement input contract. No account, file upload, transaction data, or network request is needed for the check.</p>
+<section><h2>1. Get the right export</h2><p>In Etsy Shop Manager, use Finances → Monthly statements → View all monthly statements. Choose a month, generate the CSV, and use the download supplied by Etsy. This is not the order, listing, or deposit export.</p><p><a href="https://help.etsy.com/hc/en-us/articles/360016389113-How-to-Calculate-Your-Etsy-Payments-Deposit-Amount" rel="noreferrer">Official Etsy monthly-statement instructions</a></p></section>
+<section><h2>2. Check the column names</h2><label for="header">Copy only the first CSV line from a local text editor. Do not paste transaction rows.</label>
+<textarea id="header" maxlength="8193" spellcheck="false" autocomplete="off" placeholder="Date,Type,Title,Info,Currency,Amount,Fees &amp; Taxes,Net"></textarea>
+<button id="check" type="button">Check header</button><button id="example" class="secondary" type="button">Use fictional header</button><button id="clear" class="secondary" type="button">Clear</button><div id="result" role="status" aria-live="polite">No header checked yet.</div></section>
+<section><h2>3. Decide whether the paid tool fits</h2><p>Even a matching header does not guarantee compatibility. Current merchant-file imports remain unvalidated. Monthstack is an early-access local organizer for one shop; consult the listing's file-size, row, currency, date and amount restrictions. This separate check does not test the paid importer, validate statements, calculate taxes, determine profit, or reconcile deposits.</p>
+<p><a href="https://monthstack-product-demo.idiego612.chatgpt.site/" rel="noreferrer">Explore the fictional-data demonstration</a></p><p><a href="https://diego612.gumroad.com/l/ljztne?utm_source=github&amp;utm_medium=organic&amp;utm_campaign=monthstack-header-check" rel="noreferrer">View the existing $29 one-shop download and current conditions</a></p></section>
+<footer><small>Independent creator-prepared check; AI-assisted development. Not an Etsy service or endorsement. Input is held only in this page's memory; the code does not save it or send it anywhere. External links open other sites only if selected. Browser behavior is not certified.</small></footer></main>
+<script>
+function inspectHeader(input) {
+  let s=String(input);
+  if(s.length>8192) return {state:"review",message:"Use the first header record only (maximum 8,192 characters)."};
+  s=s.replace(/^\uFEFF/,"").replace(/(?:\r\n|\n|\r)+$/,"");
+  if(!s) return {state:"review",message:"Enter a header row."};
+  if(/[\r\n]/.test(s)) return {state:"review",message:"More than one line detected. Paste only the column names, never transaction rows."};
+  if(s.includes("\t")) return {state:"review",message:"Tab-separated text is not checked here. Copy the original comma-separated CSV header from a text editor."};
+  const fields=[];let field="",mode=0;
+  for(let i=0;i<s.length;i++){
+    const c=s[i];
+    if(mode===2){
+      if(c==='"'){
+        if(s[i+1]==='"'){field+='"';i++;}
+        else mode=3;
+      }else field+=c;
+    }else if(c===","){fields.push(field);field="";mode=0;}
+    else if(mode===3)return {state:"review",message:"Malformed quoting: use the original CSV header."};
+    else if(c==='"'){
+      if(mode!==0)return {state:"review",message:"Malformed quoting: use the original CSV header."};
+      mode=2;
+    }else{field+=c;mode=1;}
+  }
+  if(mode===2)return {state:"review",message:"Unclosed quoted field. Copy the complete original header."};
+  fields.push(field);
+  const required=["Date","Type","Title","Info","Currency","Amount","Net"];
+  const missing=required.filter(x=>!fields.includes(x));
+  const fees=fields.filter(x=>x==="Fees & Taxes"||x==="Fees_Taxes");
+  if(!fees.length)missing.push("Fees & Taxes (or Fees_Taxes)");
+  const duplicates=[...new Set(fields.filter((x,i)=>fields.indexOf(x)!==i))];
+  const blanks=fields.filter(x=>x.trim()==="").length;
+  const extra=fields.filter(x=>!required.includes(x)&&x!=="Fees & Taxes"&&x!=="Fees_Taxes");
+  if(missing.length||duplicates.length||fees.length>1||blanks){
+    return {state:"review",message:"Header does not cleanly match the documented input contract.",missing,duplicates,extra,ambiguousFees:fees.length>1,blankColumns:blanks};
+  }
+  if(extra.length)return {state:"review",message:"All required names are present, but additional columns have not been verified against the current paid importer. Check compatibility before buying.",missing,duplicates,extra,ambiguousFees:false,blankColumns:0};
+  return {state:"match",message:"The header matches the documented required names. This is only a header check, not proof of a successful import.",missing,duplicates,extra,ambiguousFees:false,blankColumns:0};
+}
+const h=document.getElementById("header"),out=document.getElementById("result");
+document.getElementById("check").addEventListener("click",()=>{
+  const r=inspectHeader(h.value);
+  const detail=[r.message];
+  if(r.missing?.length)detail.push("Missing: "+r.missing.join(", "));
+  if(r.duplicates?.length)detail.push("Repeated names: "+r.duplicates.join(", "));
+  if(r.extra?.length)detail.push("Additional columns: "+r.extra.join(", "));
+  if(r.ambiguousFees)detail.push("Both fees-column aliases are present.");
+  if(r.blankColumns)detail.push("Blank column names: "+r.blankColumns);
+  out.dataset.state=r.state;out.textContent=detail.join("\n");
+});
+document.getElementById("example").addEventListener("click",()=>{h.value="Date,Type,Title,Info,Currency,Amount,Fees & Taxes,Net";document.getElementById("check").click()});
+document.getElementById("clear").addEventListener("click",()=>{h.value="";delete out.dataset.state;out.textContent="No header checked yet.";h.focus()});
+</script></body></html>
