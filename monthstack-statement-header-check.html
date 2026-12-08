@@ -1,13 +1,19 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; connect-src 'none'; base-uri 'none'; form-action 'none'"><title>Monthstack — check your statement header before buying</title>
 <style>body{margin:0;background:#f6f7f6;color:#20322b;font:16px/1.6 system-ui,sans-serif}main{max-width:680px;margin:0 auto;padding:32px 20px 56px}h1{font-size:clamp(28px,5vw,42px);line-height:1.15;margin:10px 0 18px}h2{font-size:20px;margin-top:0}section{background:#fff;border:1px solid #cbd7ce;border-radius:14px;padding:22px;margin:20px 0}small,.muted{color:#52645a}textarea{display:block;box-sizing:border-box;width:100%;min-height:100px;padding:12px;border:1px solid #99ac9f;border-radius:8px;font:14px/1.5 monospace;margin:10px 0}button{background:#215b42;color:white;border:0;border-radius:8px;font:inherit;font-weight:600;padding:10px 15px;cursor:pointer;margin:4px 4px 4px 0}button.secondary{background:#e4ece6;color:#20322b}a{color:#175f45}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#f0f4f1;padding:14px;border-radius:8px;font-size:14px}#result{white-space:pre-wrap;overflow-wrap:anywhere;border-left:4px solid #839b89;padding:12px 14px;background:#f0f4f1;margin-top:16px}#result[data-state=review]{border-color:#a97830;background:#fff8ec}#result[data-state=match]{border-color:#268154}ul,ol{padding-left:24px}footer{border-top:1px solid #cbd7ce;margin-top:24px;padding-top:16px}button:focus-visible,a:focus-visible,textarea:focus-visible{outline:3px solid #377cad;outline-offset:3px}</style></head>
-<body><main><small>MONTHSTACK · EARLY ACCESS · FREE PRE-PURCHASE CHECK</small><h1>Does your Etsy CSV have the expected columns?</h1>
-<p>Compare the <strong>header row only</strong> with the documented English monthly-statement input contract. No account, file upload, transaction data, or network request is needed for the check.</p>
+<body><main><small>MONTHSTACK · EARLY ACCESS · FREE PRE-PURCHASE CHECK</small><h1>Check your Etsy statement formats before buying</h1>
+<p>Compare the <strong>header row only</strong> with the documented English monthly-statement input contract. The header-only option needs no transaction data. An optional separate file scan processes one chosen CSV locally. Neither check uploads files or requires an account.</p>
 <section><h2>1. Get the right export</h2><p>In Etsy Shop Manager, use Finances → Monthly statements → View all monthly statements. Choose a month, generate the CSV, and use the download supplied by Etsy. This is not the order, listing, or deposit export.</p><p><a href="https://help.etsy.com/hc/en-us/articles/360016389113-How-to-Calculate-Your-Etsy-Payments-Deposit-Amount" rel="noreferrer">Official Etsy monthly-statement instructions</a></p></section>
 <section><h2>2. Check the column names</h2><label for="header">Copy only the first CSV line from a local text editor. Do not paste transaction rows.</label>
 <textarea id="header" maxlength="8193" spellcheck="false" autocomplete="off" placeholder="Date,Type,Title,Info,Currency,Amount,Fees &amp; Taxes,Net"></textarea>
 <button id="check" type="button">Check header</button><button id="example" class="secondary" type="button">Use fictional header</button><button id="clear" class="secondary" type="button">Clear</button><div id="result" role="status" aria-live="polite">No header checked yet.</div></section>
-<section><h2>3. Decide whether the paid tool fits</h2><p>Even a matching header does not guarantee compatibility. Current merchant-file imports remain unvalidated. The archived 0.1.0-preview import engine passed 15 synthetic checks on December 8, 2026, including an eleven-column header with Tax Details, Status and Availability Date. It retained those extra values and produced the same core summaries as the eight-column fixture. Extra columns are not proof of support for their business meaning; this check does not calculate reserve availability. <a href="https://help.etsy.com/hc/en-us/articles/360058722214-What-is-a-Payment-Account-Reserve" rel="noreferrer">Etsy explains its reserve columns here.</a> Monthstack is an early-access local organizer for one shop; consult the listing's file-size, row, currency, date and amount restrictions. This separate check does not test the paid importer, validate statements, calculate taxes, determine profit, or reconcile deposits.</p>
+<section><h2>3. Optional — check one actual CSV locally</h2>
+<p>Choose a single monthly-statement file (UTF-8, up to 10 MB and 100,000 data records). The separate format scan checks every parsed record against documented 0.1.0-preview header, date, currency, activity-type and amount rules. Only counts are displayed; there is no upload, ledger, transaction-value display or persistent storage. Select only a statement you are entitled to process.</p>
+<label for="local-csv">Select a local CSV file</label><input type="file" id="local-csv" accept=".csv,text/csv">
+<button type="button" id="scan-local">Check file formats</button><button type="button" id="clear-local" class="secondary">Clear</button>
+<pre id="scan-result" role="status" aria-live="polite">No file checked yet.</pre>
+<p class="muted">A clean result means only that the tested formats passed this separate checker. It does not establish valid accounting, current package compatibility, supported reserve semantics, full-import success, multi-file coverage, duplicate handling or browser compatibility. Unusually long monetary fields (over 256 characters) are conservatively flagged. Do not send raw statements for support.</p></section>
+<section><h2>4. Decide whether the paid tool fits</h2><p>Even a matching header does not guarantee compatibility. Current merchant-file imports remain unvalidated. The archived 0.1.0-preview import engine passed 15 synthetic checks on December 8, 2026, including an eleven-column header with Tax Details, Status and Availability Date. It retained those extra values and produced the same core summaries as the eight-column fixture. Extra columns are not proof of support for their business meaning; this check does not calculate reserve availability. <a href="https://help.etsy.com/hc/en-us/articles/360058722214-What-is-a-Payment-Account-Reserve" rel="noreferrer">Etsy explains its reserve columns here.</a> Monthstack is an early-access local organizer for one shop; consult the listing's file-size, row, currency, date and amount restrictions. These separate checks do not run the current paid importer, validate statements, calculate taxes, determine profit, or reconcile deposits.</p>
 <p><a href="https://monthstack-product-demo.idiego612.chatgpt.site/" rel="noreferrer">Explore the fictional-data demonstration</a></p><p><a href="https://diego612.gumroad.com/l/ljztne?utm_source=github&amp;utm_medium=organic&amp;utm_campaign=monthstack-header-check" rel="noreferrer">View the existing $29 one-shop download and current conditions</a></p></section>
 <footer><small>Independent creator-prepared check; AI-assisted development. Not an Etsy service or endorsement. Input is held only in this page's memory; the code does not save it or send it anywhere. External links open other sites only if selected. Browser behavior is not certified.</small></footer></main>
 <script>
@@ -61,4 +67,146 @@ document.getElementById("check").addEventListener("click",()=>{
 });
 document.getElementById("example").addEventListener("click",()=>{h.value="Date,Type,Title,Info,Currency,Amount,Fees & Taxes,Net";document.getElementById("check").click()});
 document.getElementById("clear").addEventListener("click",()=>{h.value="";delete out.dataset.state;out.textContent="No header checked yet.";h.focus()});
+
+function scanStatement(text) {
+  const MAX=100000, headerNames=["Date","Type","Title","Info","Currency","Amount","Fees & Taxes","Net"];
+  const operating=new Set(["Sale","Refund","Listing","Transaction","Marketing","Fee","Shipping","Tax","VAT","GST","Tax/VAT/GST"]);
+  const types=new Set([...operating,"Deposit","Payment","Reserve"]);
+  const prefixes={USD:["US$","USD","$"],CAD:["CA$","CAD","C$","$"],AUD:["AU$","AUD","A$","$"],GBP:["GBP","£"],EUR:["EUR","€"]};
+  const months=["january","february","march","april","may","june","july","august","september","october","november","december"];
+  let pos=0;
+  if(text.startsWith("\uFEFF"))text=text.slice(1);
+  function readRecord(){
+    if(pos>=text.length)return null;
+    const cells=[];
+    while(true){
+      let value="";
+      if(text[pos]==='"'){
+        pos++;
+        let closed=false;
+        while(pos<text.length){
+          const c=text[pos++];
+          if(c==='"'){
+            if(text[pos]==='"'){value+='"';pos++;}
+            else{closed=true;break;}
+          }else value+=c;
+        }
+        if(!closed)throw Error("CSV_SYNTAX");
+        if(pos<text.length&&![",","\r","\n"].includes(text[pos]))throw Error("CSV_SYNTAX");
+      }else{
+        const start=pos;
+        while(pos<text.length&&![",","\r","\n"].includes(text[pos])){
+          if(text[pos]==='"')throw Error("CSV_SYNTAX");
+          pos++;
+        }
+        value=text.slice(start,pos);
+      }
+      cells.push(value);
+      if(text[pos]===","){pos++;continue;}
+      if(text[pos]==="\r"){pos++;if(text[pos]==="\n")pos++;}
+      else if(text[pos]==="\n")pos++;
+      return cells;
+    }
+  }
+  function dateOK(value){
+    const s=value.trim();
+    let y,m,d,a;
+    if((a=/^(\d{4})-(\d{2})-(\d{2})$/.exec(s))){[y,m,d]=a.slice(1).map(Number);}
+    else{
+      let mon;
+      if((a=/^([A-Za-z]+)\.?\s+(\d{1,2}),?\s+(\d{4})$/.exec(s))){mon=a[1];d=+a[2];y=+a[3];}
+      else if((a=/^(\d{1,2})\s+([A-Za-z]+)\.?[,]?\s+(\d{4})$/.exec(s))){d=+a[1];mon=a[2];y=+a[3];}
+      else return false;
+      mon=mon.toLowerCase();
+      m=months.findIndex(x=>x===mon||x.slice(0,3)===mon||(x==="september"&&mon==="sept"))+1;
+    }
+    if(y<1000||y>9999||m<1||m>12||d<1)return false;
+    const leap=y%4===0&&(y%100!==0||y%400===0);
+    return d<=[31,leap?29:28,31,30,31,30,31,31,30,31,30,31][m-1];
+  }
+  function money(value,currency){
+    let s=value.trim();
+    if(s===""||s==="--")return {ok:true,cents:null};
+    if(s.length>256)return {ok:false};
+    let neg=false,paren=s.startsWith("(")&&s.endsWith(")");
+    if(paren){neg=true;s=s.slice(1,-1).trim();}
+    if(s.startsWith("+")||s.startsWith("-")){
+      if(paren)return {ok:false};
+      neg=s[0]==="-";s=s.slice(1).trim();
+    }
+    const p=prefixes[currency].find(x=>s.startsWith(x));
+    if(p)s=s.slice(p.length).trim();
+    if(!/^(?:\d+|[1-9]\d{0,2}(?:,\d{3})+)(?:\.\d{1,2})?$/.test(s))return {ok:false};
+    const [major,minor=""]=s.replace(/,/g,"").split(".");
+    let n=BigInt(major)*100n+BigInt(minor.padEnd(2,"0"));
+    return {ok:true,cents:neg?-n:n};
+  }
+  try{
+    const raw=readRecord();
+    if(!raw)return {blocked:"EMPTY_FILE"};
+    const heads=raw.map(x=>x==="Fees_Taxes"?"Fees & Taxes":x);
+    if(heads.some(x=>!x.trim())||new Set(heads).size!==heads.length)return {blocked:"AMBIGUOUS_HEADER"};
+    if(!headerNames.every(x=>heads.includes(x)))return {blocked:"MISSING_HEADER"};
+    const ix=Object.fromEntries(headerNames.map(x=>[x,heads.indexOf(x)]));
+    const counts={rowLength:0,date:0,currency:0,type:0,money:0,missingNet:0,netDifference:0};
+    let n=0,errors=0,warnings=0,record;
+    while((record=readRecord())!==null){
+      if(++n>MAX)return {blocked:"ROW_LIMIT"};
+      let err=false,warn=false;
+      if(record.length!==heads.length){counts.rowLength++;errors++;continue;}
+      const get=k=>record[ix[k]];
+      const cur=get("Currency").trim(),type=get("Type").trim();
+      if(!dateOK(get("Date"))){counts.date++;err=true;}
+      if(!types.has(type)){counts.type++;err=true;}
+      if(!Object.hasOwn(prefixes,cur)){counts.currency++;err=true;}
+      else{
+        const a=money(get("Amount"),cur),f=money(get("Fees & Taxes"),cur),v=money(get("Net"),cur);
+        if(!a.ok||!f.ok||!v.ok){counts.money++;err=true;}
+        else{
+          if(v.cents===null&&operating.has(type)){counts.missingNet++;warn=true;}
+          if(a.cents!==null&&f.cents!==null&&v.cents!==null&&a.cents+f.cents!==v.cents){counts.netDifference++;warn=true;}
+        }
+      }
+      if(err)errors++;
+      if(warn)warnings++;
+    }
+    return {rows:n,errors,warnings,extraColumns:heads.length-headerNames.length,counts};
+  }catch(e){return {blocked:"CSV_SYNTAX"};}
+}
+const localFile=document.getElementById("local-csv"),scanButton=document.getElementById("scan-local"),clearLocal=document.getElementById("clear-local"),scanResult=document.getElementById("scan-result");
+scanButton.addEventListener("click",async()=>{
+  const file=localFile.files[0];
+  if(!file){scanResult.textContent="Choose one CSV file first.";return;}
+  if(!/\.csv$/i.test(file.name)){scanResult.textContent="Choose a CSV export.";return;}
+  if(file.size>10000000){scanResult.textContent="File exceeds the 10 MB check limit.";return;}
+  localFile.disabled=true;scanButton.disabled=true;clearLocal.disabled=true;
+  scanResult.textContent="Checking this file locally…";
+  try{
+    const buffer=await file.arrayBuffer();
+    let input;
+    try{input=new TextDecoder("utf-8",{fatal:true}).decode(buffer);}
+    catch(e){scanResult.textContent="File is not valid UTF-8. The documented import requires UTF-8.";return;}
+    const s=scanStatement(input);
+    const explanations={EMPTY_FILE:"Empty file.",MISSING_HEADER:"Required columns are missing.",AMBIGUOUS_HEADER:"Duplicate, blank or conflicting header names.",ROW_LIMIT:"More than 100,000 data records; full scan stopped.",CSV_SYNTAX:"CSV record parsing failed; no compatibility result."};
+    if(s.blocked){scanResult.textContent="Needs review: "+explanations[s.blocked];return;}
+    const c=s.counts;
+    scanResult.textContent=[
+      s.rows===0?"Header found, but no data records.":s.errors?"Needs review — some records have format problems.":s.warnings?"Formats passed; review the flagged amount relationships.":"No tested format problems found.",
+      "Data records checked: "+s.rows,
+      "Rows with format problems: "+s.errors,
+      "Rows with review warnings: "+s.warnings,
+      "Additional header columns: "+s.extraColumns,
+      "Wrong field count: "+c.rowLength,
+      "Date format/calendar issues: "+c.date,
+      "Unsupported currencies: "+c.currency,
+      "Unrecognized activity types: "+c.type,
+      "Invalid/unverified money formats: "+c.money,
+      "Activity rows missing Net: "+c.missingNet,
+      "Amount + Fees & Taxes differs from Net: "+c.netDifference,
+      "Counts can overlap. This is not a financial or paid-import certification."
+    ].join("\n");
+  }catch(e){scanResult.textContent="Unable to read this local file. No compatibility result.";}
+  finally{localFile.value="";localFile.disabled=false;scanButton.disabled=false;clearLocal.disabled=false;}
+});
+clearLocal.addEventListener("click",()=>{localFile.value="";scanResult.textContent="No file checked yet.";localFile.focus();});
 </script></body></html>
