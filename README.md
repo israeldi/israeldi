@@ -1,5 +1,7 @@
 **Free Python and SQL practice:** [Unique buyers from duplicate events](python-data-science-workbook-preview.ipynb) · [Day-7 retention with a worked SQL solution](ds-ml-interview-masterpack-free-preview.md)
 
+**Browse the free practice pages:** [Python data science exercises and solutions](https://israeldi.github.io/practice/python-data-science-exercises/) · [SQL day-7 retention interview walkthrough](https://israeldi.github.io/practice/sql-day-7-retention/) · [Both exercises](https://israeldi.github.io/practice/). Each explains the free example and separately labels the optional paid materials.
+
 **Python and SQL Practice Notes:** [Read the first complete lesson](https://www.linkedin.com/pulse/two-paid-events-one-unique-buyer-runnable-python-israel-diego-guerra-ibl5c/) · [Subscribe on LinkedIn](https://www.linkedin.com/newsletters/python-and-sql-practice-notes-7535889081625624576/). Worked examples with fictional data, runnable checks, and disclosed AI assistance.
 
 [Watch the 38-second Python sets lesson](https://www.youtube.com/shorts/fNOiFI0AqOQ): two paid events, one unique buyer. Fictional data, English captions, and disclosed AI assistance.
