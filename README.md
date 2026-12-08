@@ -59,6 +59,8 @@ The demonstration uses fixed fictional data and accepts no uploads. Monthstack i
 
 [See the complete Python for Data Science workbook](https://diego612.gumroad.com/l/bmkmqv?utm_source=github&utm_medium=organic&utm_campaign=python-workbook-preview) for ten practice notebooks and worked solutions.
 
+Teach Python or publish learning resources? [See the workbook’s affiliate partner guide](python-workbook-affiliates.md). Applications are reviewed manually.
+
 ## Prepare for data science and ML interviews
 
 The corrected Data Science & ML Interview Masterpack includes a 46-page PDF and runnable companion files: 4 worked coding problems (2 SQLite and 2 pandas), 30 technical Q&A, 3 system-design cases, a take-home notebook and scripts, and behavioral guidance.
