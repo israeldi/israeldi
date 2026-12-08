@@ -53,6 +53,8 @@ The previews use fictional inputs. See each listing for current pricing, support
 
 The demonstration uses fixed fictional data and accepts no uploads. Monthstack is an early-access, AI-assisted product; compatibility with current merchant statements remains unvalidated. It supports bookkeeping preparation; it does not determine tax treatment or reconcile bank accounts.
 
+Before buying, [download the experimental local statement header check](monthstack/statement-fit-check.html) using GitHub’s download control, then open the HTML file in a supported browser. It checks documented required headers and preliminary file-size limits; no files are sent to a server. A header match is not full import compatibility. Nineteen synthetic parser/file-reader checks passed; complete local-browser UI verification remains outstanding.
+
 ## Practice Python with a worked data exercise
 
 [Open the free Jupyter exercise](python-data-science-workbook-preview.ipynb) to count unique recorded visitors who also appear in paid events, using a fictional checkout log. Practice grouping events, removing duplicates, and handling a channel with no visitors. The notebook includes the data, a worked solution, and checks you can run.
