@@ -1,5 +1,7 @@
 **Free Python and SQL practice:** [Unique buyers from duplicate events](python-data-science-workbook-preview.ipynb) · [Day-7 retention with a worked SQL solution](ds-ml-interview-masterpack-free-preview.md)
 
+**Python and SQL Practice Notes:** [Read the first complete lesson](https://www.linkedin.com/pulse/two-paid-events-one-unique-buyer-runnable-python-israel-diego-guerra-ibl5c/) · [Subscribe on LinkedIn](https://www.linkedin.com/newsletters/python-and-sql-practice-notes-7535889081625624576/). Worked examples with fictional data, runnable checks, and disclosed AI assistance.
+
 [Watch the 38-second Python sets lesson](https://www.youtube.com/shorts/fNOiFI0AqOQ): two paid events, one unique buyer. Fictional data, English captions, and disclosed AI assistance.
 
 [Watch the 48-second SQL cohort lesson](https://www.youtube.com/shorts/9cIiwEyw29U): why a user who returned can still fall outside the January 1 cohort. Fictional data, English captions, and disclosed AI assistance.
