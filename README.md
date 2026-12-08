@@ -53,6 +53,8 @@ The previews use fictional inputs. See each listing for current pricing, support
 
 The demonstration uses fixed fictional data and accepts no uploads. Monthstack is an early-access, AI-assisted product; compatibility with current merchant statements remains unvalidated. It supports bookkeeping preparation; it does not determine tax treatment or reconcile bank accounts.
 
+**Before buying:** [Download the free Monthstack statement-header check](monthstack-statement-header-check.html) using GitHub's Download raw file control, then open the saved HTML locally in your desktop browser. Paste only the first comma-separated header line, not transaction data. The check compares documented required column names (including the supported fees alias); it is not a merchant-file import or guarantee of compatibility. The existing demonstration still uses fictional data.
+
 Before buying, [download the experimental local statement header check](monthstack/statement-fit-check.html) using GitHub’s download control, then open the HTML file in a supported browser. It checks documented required headers and preliminary file-size limits; no files are sent to a server. A header match is not full import compatibility. Nineteen synthetic parser/file-reader checks passed; complete local-browser UI verification remains outstanding.
 
 ## Practice Python with a worked data exercise
