@@ -105,6 +105,10 @@ For performance, explain the grouping and join stages before proposing indexes. 
 
 **Primary references:** [SQLite date functions](https://www.sqlite.org/lang_datefunc.html), [NULLIF](https://www.sqlite.org/lang_corefunc.html#nullif), and [CTE behavior](https://www.sqlite.org/lang_with.html).
 
+## Free practice newsletter
+
+Read the first Python lesson or subscribe to [Python and SQL Practice Notes on LinkedIn](https://www.linkedin.com/newsletters/python-and-sql-practice-notes-7535889081625624576/).
+
 ## Optional: the complete interview pack
 
 This free exercise is complete and can be used without signing up. If its approach is useful, the **Data Science & ML Interview Masterpack** is an optional **$79** purchase: [view the full pack](https://diego612.gumroad.com/l/rhbce?utm_source=github&utm_medium=organic&utm_campaign=masterpack-sql-preview).
