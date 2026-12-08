@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; connect-src 'none'; img-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'"><meta name="referrer" content="no-referrer"><title>Monthstack statement fit check</title>
+<style>*{box-sizing:border-box}body{margin:0;background:#f6f7f4;color:#1e342c;font:16px/1.65 system-ui,sans-serif}main{max-width:840px;margin:auto;padding:36px 20px}h1{font-size:clamp(30px,5vw,44px);line-height:1.14;margin:.35em 0}h2{font-size:21px}p{max-width:72ch}small{color:#526158}.panel{background:#fff;border:1px solid #d2dcd5;border-radius:14px;padding:24px;margin:20px 0}label{display:block;font-weight:650;margin:0 0 10px}input{max-width:100%;font:inherit}button,.cta{font:inherit;font-weight:650;border-radius:9px;border:1px solid #245944;padding:10px 17px;cursor:pointer;display:inline-block}button{background:#245944;color:white}button:disabled{opacity:.45;cursor:not-allowed}.cta{color:#245944;text-decoration:none;background:#fff}button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid #508cb0;outline-offset:4px}.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}.result{padding:12px 0;border-top:1px solid #d2dcd5;overflow-wrap:anywhere}.result:first-child{border-top:0}.good{color:#1a6041}.bad{color:#9a351e}.status{font-weight:700}.eyebrow{text-transform:uppercase;letter-spacing:.1em;font-size:.76rem;font-weight:750;color:#526158}code{font-size:.9em;overflow-wrap:anywhere}ul{padding-left:22px}</style></head>
+<body><main><div class="eyebrow">Independent local pre-purchase check</div><h1>Does your Etsy statement have the right CSV headers?</h1><p>Monthstack's existing one-shop organizer is built for supported English monthly-statement CSVs, not order exports. Before considering the paid download, use this free preliminary check on your own file headers.</p><section class="panel" aria-labelledby="select-title"><h2 id="select-title">Check your statement files</h2><p>Open this HTML file locally in your browser. Your files remain on your device; the checker has no network requests, analytics, account, or data upload. Only header names and file sizes are inspected. Select up to 24 files for <strong>one shop</strong>.</p><label for="files">Select monthly-statement CSV files</label><input type="file" id="files" multiple accept=".csv,text/csv"><div class="actions"><button id="check" disabled>Check selected files</button><button id="clear" type="button">Clear selection</button></div><div id="results" role="status" aria-live="polite"></div></section>
+<section class="panel"><h2>What the check means</h2><p>The documented Monthstack 0.1.0-preview input contract expects UTF-8 English CSV files with these headers:</p><p><code>Date, Type, Title, Info, Currency, Amount, Fees &amp; Taxes, Net</code>. The documented alias <code>Fees_Taxes</code> is accepted. This checker accepts exactly spelled headers; it is deliberately conservative about ambiguous duplicate headers and alternative formats.</p><p>A header match is <strong>not a full compatibility test</strong>. It does not validate row values, dates, currency, quoting beyond the header, file origin, same-shop identity, total data-row count (100,000 maximum in the paid product), or whether the paid import and exports will work. No accounting or tax determination is made. Current merchant-file compatibility is not independently established.</p><p><small>Preview helper: its header parser and file-reader passed 19 synthetic checks in Node.js. The complete local browser-interface workflow was not verified in the test environment. Treat this as an experimental, preliminary check, not a release-certified trial.</small></p></section>
+<section class="panel"><h2>Explore the actual offer</h2><p>Monthstack is an Early Access, one-shop download for organizing supported statement files into a source-linked ledger, grouped totals, an issues report and audit JSON. It is not bank reconciliation, complete bookkeeping, or a profit calculator. Check current price and terms before buying.</p><div class="actions"><a class="cta" href="https://monthstack-product-demo.idiego612.chatgpt.site/" target="_blank" rel="noopener noreferrer">Explore fictional sample</a><a class="cta" href="https://diego612.gumroad.com/l/ljztne" target="_blank" rel="noopener noreferrer">View paid organizer</a></div><p><small>Created for Monthstack by its publisher, with AI assistance. This checker is independent of Etsy and is not endorsed by Etsy. It is a separate preliminary helper, not the paid processor. Closing or clearing this page discards its displayed results.</small></p></section></main>
+<script>
+'use strict';
+const MAX_FILES=24, MAX_BYTES=10000000, MAX_HEADER_BYTES=65536;
+const REQUIRED=['Date','Type','Title','Info','Currency','Amount','Fees & Taxes','Net'];
+function firstRecord(s,complete=true){
+  if(s.charCodeAt(0)===0xFEFF)s=s.slice(1);
+  let fields=[],field='',state='start';
+  for(let i=0;i<s.length;i++){
+    const c=s[i];
+    if(state==='quoted'){
+      if(c==='"'){
+        if(s[i+1]==='"'){field+='"';i++;}
+        else state='after';
+      } else field+=c;
+      continue;
+    }
+    if(c===','||c==='\n'||c==='\r'){
+      fields.push(field);field='';state='start';
+      if(c!==',')return fields;
+      continue;
+    }
+    if(state==='after')throw new Error('Unexpected character after a closing quote in the header.');
+    if(c==='"'){
+      if(state!=='start')throw new Error('Unexpected quote in the header.');
+      state='quoted';
+    }else{field+=c;state='plain';}
+  }
+  if(!complete)throw new Error('Header exceeds this preliminary checker’s 64 KiB inspection limit.');
+  if(state==='quoted')throw new Error('Unclosed quoted header.');
+  fields.push(field);return fields;
+}
+function inspectHeader(fields){
+  const norm=fields.map(x=>x==='Fees_Taxes'?'Fees & Taxes':x);
+  const missing=REQUIRED.filter(x=>!norm.includes(x));
+  const duplicates=REQUIRED.filter(x=>norm.filter(y=>y===x).length>1);
+  if(missing.length||duplicates.length)return {ok:false,detail:[missing.length?'Missing expected header(s): '+missing.join(', '):'',duplicates.length?'Ambiguous repeated header(s): '+duplicates.join(', '):''].filter(Boolean).join('. ')};
+  return {ok:true,detail:'All eight documented headers are present, with no repeated required header. Row content and actual paid-app compatibility remain unchecked.'};
+}
+async function checkFile(file){
+  if(file.size===0)return {ok:false,detail:'Empty file.'};
+  if(file.size>MAX_BYTES)return {ok:false,detail:'Exceeds this conservative 10,000,000-byte file limit; confirm the paid product’s exact limit before buying.'};
+  if(!/\.csv$/i.test(file.name))return {ok:false,detail:'Not a .csv filename. This helper is limited to CSV statement files.'};
+  try{
+    const n=Math.min(file.size,MAX_HEADER_BYTES);
+    const bytes=new Uint8Array(await file.slice(0,n).arrayBuffer());
+    const decoder=new TextDecoder('utf-8',{fatal:true});
+    const text=decoder.decode(bytes,{stream:n<file.size});
+    return inspectHeader(firstRecord(text,n===file.size));
+  }catch(e){return {ok:false,detail:'Header could not be checked: '+String(e.message||'Invalid UTF-8 or CSV header.')};}
+}
+const input=document.getElementById('files'), results=document.getElementById('results'), run=document.getElementById('check'), clear=document.getElementById('clear');let generation=0;
+function reset(){generation++;results.replaceChildren();run.disabled=!input.files.length;}
+input.addEventListener('change',reset);
+clear.addEventListener('click',()=>{input.value='';reset();});
+run.addEventListener('click',async()=>{
+  const id=++generation;results.replaceChildren();const files=Array.from(input.files);
+  if(!files.length)return;
+  if(files.length>MAX_FILES){results.textContent='Select at most 24 files for one shop. No files inspected.';return;}
+  run.disabled=true;const checked=[];
+  try{
+    for(const file of files){const result=await checkFile(file);if(id!==generation)return;checked.push({file,result});}
+    const heading=document.createElement('h2');const count=checked.filter(x=>x.result.ok).length;
+    heading.textContent=`${count} of ${checked.length} file headers match the documented format`;results.append(heading);
+    for(const {file,result} of checked){const item=document.createElement('div');item.className='result';const status=document.createElement('div');status.className='status '+(result.ok?'good':'bad');status.textContent=(result.ok?'Header match: ':'Needs review: ')+file.name;const detail=document.createElement('div');detail.textContent=result.detail;item.append(status,detail);results.append(item);}
+    const note=document.createElement('p');note.textContent='Preliminary results only. Confirm that these are monthly statements from the same shop and that the rows, dates, amounts and currencies meet the documented input contract.';results.append(note);
+  }finally{if(id===generation)run.disabled=!input.files.length;}
+});
+</script></body></html>
