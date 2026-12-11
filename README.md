@@ -104,6 +104,8 @@ A free [Agensi workflow skill](https://www.agensi.io/skills/flamingo-file-tools-
 
 Separate free Agensi skills cover [CalcReceipt XLSX formula-cache verification](https://www.agensi.io/skills/calcreceipt-xlsx-formula-cache-verification) and [ArchiveProof PDF/A validation and comparison](https://www.agensi.io/skills/archiveproof-pdf-a-validation-comparison-receipts). They provide instructions and temporary clients; hosted processing uses your own subscribed RapidAPI app key, is separately metered and includes no API allowance with the skill.
 
+The worked guides cover [Access to SQLite](https://israeldi.github.io/access-to-sqlite/), [stored Excel formula results](https://israeldi.github.io/calcreceipt/), [PowerPoint chart data](https://israeldi.github.io/chartreceipt/), and [PDF/A comparison](https://israeldi.github.io/archiveproof/).
+
 The connectors and examples are available publicly. Processing uses your own subscribed RapidAPI app key; review current free-plan limits, supported inputs and privacy notes before your first request.
 
 ## Nib’s Little Kitchen
@@ -121,3 +123,7 @@ For readers reflecting on work, grief, mortality and resurrection, it offers a c
 [Read the free Kindle sample](https://read.amazon.com/sample/B0HRT6BVFR?clientId=share) · [View the U.S. Kindle edition on Amazon](https://www.amazon.com/dp/B0HRT6BVFR). See Amazon for current availability and price.
 
 Generative AI contributed draft language, revisions and the cover illustration. Israel Diego is responsible for the final text and editorial decisions; the book includes a development disclosure.
+
+## Echoes of Eden
+
+Listen to Bible readings and Christ-centered reflections in the [Echoes of Eden collection](https://israeldi.github.io/echoes-of-eden/). The [Gospel of John listening guide](https://israeldi.github.io/echoes-of-eden/john-chapter-readings/) organizes ten recordings in passage order.
