@@ -1,5 +1,7 @@
 **My products and resources:** [Browse apps, APIs, practical tools, books, and media](https://israeldi.github.io/products/).
 
+[Personal website](https://israeldi.github.io/) · [University of Michigan Quantitative Finance profile](https://quant.lsa.umich.edu/person/israel-diego-guerra/)
+
 **Free Python and SQL practice:** [Unique buyers from duplicate events](python-data-science-workbook-preview.ipynb) · [Day-7 retention with a worked SQL solution](ds-ml-interview-masterpack-free-preview.md)
 
 **Browse the free practice pages:** [Python data science exercises and solutions](https://israeldi.github.io/practice/python-data-science-exercises/) · [SQL day-7 retention interview walkthrough](https://israeldi.github.io/practice/sql-day-7-retention/) · [Both exercises](https://israeldi.github.io/practice/). Each explains the free example and separately labels the optional paid materials.
