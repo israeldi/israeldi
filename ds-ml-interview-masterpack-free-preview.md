@@ -8,6 +8,8 @@
 
 **Visual overview:** [Watch the 48-second SQL cohort lesson](https://www.youtube.com/shorts/9cIiwEyw29U) to see why user 3 is excluded and why users 2 and 4 stay in the denominator. Silent animation with English captions; fictional data and AI assistance are disclosed.
 
+**Check your prediction first:** [Open the interactive cohort exercise](https://israeldi.github.io/practice/sql-day-7-retention/#predict-and-check-the-answer) to select the cohort and test your retention rate before running the SQL.
+
 ### Run the example in your browser
 
 Open [SQLite Fiddle](https://sqlite.org/fiddle/) in a new tab. If it opens at a terminal prompt, choose **Toggle view** to show the input box and **Run** button. Copy the [complete SQL script](ds-ml-interview-masterpack-free-preview.sql) into its SQL input and choose **Run**. The script combines the setup and query below, so no local installation is needed. Expect **3** cohort members, **1** retained user and approximately **33.33%** retention.
@@ -107,7 +109,7 @@ For performance, explain the grouping and join stages before proposing indexes. 
 
 ## Free practice newsletter
 
-Read the first Python lesson or subscribe to [Python and SQL Practice Notes on LinkedIn](https://www.linkedin.com/newsletters/python-and-sql-practice-notes-7535889081625624576/).
+[Practice Python sets with a fictional checkout log](https://israeldi.github.io/practice/python-data-science-exercises/#try-the-python-sets-exercise-on-this-page), or subscribe to [Python and SQL Practice Notes on LinkedIn](https://www.linkedin.com/newsletters/python-and-sql-practice-notes-7535889081625624576/).
 
 ## Optional: the complete interview pack
 
