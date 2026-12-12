@@ -132,4 +132,4 @@ Generative AI contributed draft language, revisions and the cover illustration. 
 
 Listen to Bible readings and Christ-centered reflections in the [Echoes of Eden collection](https://israeldi.github.io/echoes-of-eden/). The [Gospel of John listening guide](https://israeldi.github.io/echoes-of-eden/john-chapter-readings/) organizes ten recordings in passage order.
 
-[Find complete Bible books and passage readings](https://israeldi.github.io/echoes-of-eden/bible-reading-index/) · [Browse Spotify episodes by Bible passage](https://israeldi.github.io/echoes-of-eden/spotify-episode-directory/)
+[Find complete Bible books and passage readings](https://israeldi.github.io/echoes-of-eden/bible-reading-index/) · [Watch the complete-books playlist on YouTube](https://www.youtube.com/playlist?list=PLD4fQ90uAVw0) · [Browse Spotify episodes by Bible passage](https://israeldi.github.io/echoes-of-eden/spotify-episode-directory/)
