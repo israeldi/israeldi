@@ -122,6 +122,8 @@ A pretend kitchen for iPhone and iPad. Chop, cook, and serve with Nib and Mira. 
 
 For readers reflecting on work, grief, mortality and resurrection, it offers a continuous poem to read slowly or alongside Ecclesiastes.
 
+[Explore the book and its editions](https://israeldi.github.io/the-book-of-fullness/) · [Watch a 26-second narrated excerpt](https://israeldi.github.io/echoes-of-eden/days-of-sorrow/)
+
 [Read the free Kindle sample](https://read.amazon.com/sample/B0HRT6BVFR?clientId=share) · [View the U.S. Kindle edition on Amazon](https://www.amazon.com/dp/B0HRT6BVFR). See Amazon for current availability and price.
 
 Generative AI contributed draft language, revisions and the cover illustration. Israel Diego is responsible for the final text and editorial decisions; the book includes a development disclosure.
@@ -129,3 +131,5 @@ Generative AI contributed draft language, revisions and the cover illustration. 
 ## Echoes of Eden
 
 Listen to Bible readings and Christ-centered reflections in the [Echoes of Eden collection](https://israeldi.github.io/echoes-of-eden/). The [Gospel of John listening guide](https://israeldi.github.io/echoes-of-eden/john-chapter-readings/) organizes ten recordings in passage order.
+
+[Find complete Bible books and passage readings](https://israeldi.github.io/echoes-of-eden/bible-reading-index/) · [Browse Spotify episodes by Bible passage](https://israeldi.github.io/echoes-of-eden/spotify-episode-directory/)
