@@ -100,7 +100,7 @@ I maintain six focused APIs with runnable examples and fictional samples:
 | Recalculate supported XLSX formula caches and inspect preservation findings | [CalcReceipt](https://rapidapi.com/IsraelDiego/api/calcreceipt) |
 | Check an explicit PDF/A profile and compare before/after failing rules | [ArchiveProof](https://rapidapi.com/IsraelDiego/api/archiveproof) |
 
-[Choose an API operation and check its output](https://israeldi.github.io/flamingo-api-operations/).
+The [Flamingo File API operations guide](https://israeldi.github.io/flamingo-api-operations/) covers request formats, worked examples, and output checks for all six APIs.
 
 [Examples, synthetic samples and both WooCommerce connectors](https://github.com/israeldi/flamingo-api-examples) · [CreativePack GitHub Action](https://github.com/marketplace/actions/creativepack-html5-zip-optimizer) · [Local MCP tools](https://github.com/israeldi/flamingo-file-tools-mcp)
 
