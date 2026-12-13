@@ -10,6 +10,32 @@ The paid workbook is **US$39** for one ZIP containing **40 exercises, 10 practic
 
 AI assistance was used in developing the workbook and preparing this guide.
 
+### Facilitate a 20–25 minute practice session
+
+Use the [free Python lesson](https://israeldi.github.io/practice/python-data-science-exercises/) and the notebook above for a short group session.
+
+**Prerequisites:** Learners can read basic Python variables, loops and dictionaries. Introduce sets as collections of unique IDs and `&` as set intersection. The free notebook needs only a browser; select **Python (Pyodide)** if prompted.
+
+| Time | Facilitation |
+|---|---|
+| 0–3 minutes | Open the notebook and run the data cell. Explain that the 11 fictional rows record visits, paid events and a declined payment. Keep the worked solution for the review. |
+| 3–7 minutes | Ask learners to list each channel’s unique visitor IDs and paid IDs, then predict the overlap counts. |
+| 7–14 minutes | Have learners write their approach in a new code cell before the worked solution. Count the intersection of visit and paid IDs, divide by unique visitors, and use `None` for an empty visitor set. |
+| 14–20 minutes | Compare with the worked solution and run its checks. Discuss the edge cases and prediction question below. |
+| Optional 20–25 minutes | Ask learners to explain what the result measures and what additional event timing would be needed to investigate visit-before-payment order. |
+
+**Expected results** — the numerator counts IDs present in both the channel’s visit and paid sets.
+
+| Channel | Overlap / unique visitors | Displayed result |
+|---|---|---|
+| search | 1/3 | 33.3% |
+| email | 1/2 | 50.0% (50%) |
+| partner | 0/0 | unmeasured (`None`) |
+
+**Discussion:** Repeated visits and paid events for `search,a` count once per set. The paid ID `email,f` has no recorded email visit, so it is excluded from the overlap numerator. Partner has no recorded visitors; its fraction is undefined and displayed as unmeasured. These results describe recorded-ID overlap within the supplied log; they do not establish visit-before-payment order or campaign attribution.
+
+**Prediction question:** If every row in the event log is duplicated, which channel’s result changes, and why? Have learners predict before running the existing `events + events` check. All results stay the same because the sets retain unique IDs.
+
 ## 2. Apply with your audience and plan
 
 Use the [public affiliate application](https://diego612.gumroad.com/affiliates). In the **Promotion** field, include:
