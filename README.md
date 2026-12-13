@@ -102,6 +102,8 @@ I maintain six focused APIs with runnable examples and fictional samples:
 
 The [Flamingo File API operations guide](https://israeldi.github.io/flamingo-api-operations/) covers request formats, worked examples, and output checks for all six APIs.
 
+See the [machine-readable API catalog](https://israeldi.github.io/apis.json) and the [OpenAPI and Postman quickstart downloads with checksums](https://github.com/israeldi/flamingo-api-examples/releases/tag/quickstarts-2026-12-12).
+
 [Examples, synthetic samples and both WooCommerce connectors](https://github.com/israeldi/flamingo-api-examples) · [CreativePack GitHub Action](https://github.com/marketplace/actions/creativepack-html5-zip-optimizer) · [Local MCP tools](https://github.com/israeldi/flamingo-file-tools-mcp)
 
 A free [Agensi workflow skill](https://www.agensi.io/skills/flamingo-file-tools-access-pdf-zip-onix) provides instructions and self-contained temporary Python clients for Access exports, CreativePack ZIP optimization, PatternCopy inspection/stamping and ShelfRelay previews. The direct route runs in a supported file-capable agent workspace without a separate Flamingo MCP server, pip install or client download. See the [full agent setup guide](https://github.com/israeldi/flamingo-api-examples#use-the-apis-from-your-agent) for prerequisites and key configuration. The local MCP bridge remains an optional alternative for compatible clients. Processing requires your own RapidAPI app key and a separate subscription for each selected API; usage is separately metered.
