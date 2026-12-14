@@ -10,6 +10,12 @@ The paid workbook is **US$39** for one ZIP containing **40 exercises, 10 practic
 
 AI assistance was used in developing the workbook and preparing this guide.
 
+### Embed or link the free challenge
+
+[Open the free activity and publisher tools](https://israeldi.github.io/practice/share-python-sets/) for a live preview, copyable webpage embed, and plain-link or newsletter copy. Learners can check predictions without signing up, then open the complete Python lesson and notebook.
+
+An optional public source label distinguishes direct workbook campaign links. It is **not an affiliate link** and does not create commission eligibility. Follow the application and issued-link instructions below for the existing affiliate program.
+
 ### Facilitate a 20–25 minute practice session
 
 Use the [free Python lesson](https://israeldi.github.io/practice/python-data-science-exercises/) and the notebook above for a short group session.
