@@ -1,0 +1,48 @@
+name: Public SEO health
+
+on:
+  schedule:
+    - cron: '37 6 * * *'
+      timezone: America/Detroit
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'ops/seo/**'
+      - '.github/workflows/seo-health.yml'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: public-seo-health
+  cancel-in-progress: false
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - name: Check out the monitor
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
+      - name: Verify checker edge cases
+        run: python3 -m unittest discover -s ops/seo -p 'test_*.py' -v
+      - name: Check the declared public URLs
+        run: python3 ops/seo/check_public_sites.py --output seo-health-report --workers 4 --timeout 12
+      - name: Add the report to the run summary
+        if: always()
+        shell: bash
+        run: |
+          if [ -f seo-health-report/report.md ]; then
+            cat seo-health-report/report.md >> "$GITHUB_STEP_SUMMARY"
+          fi
+      - name: Retain the public evidence
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        with:
+          name: seo-health-${{ github.run_id }}
+          path: seo-health-report/
+          retention-days: 30
+          if-no-files-found: warn

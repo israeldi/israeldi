@@ -1,0 +1,461 @@
+{
+  "schema_version": 1,
+  "description": "Owned public SEO priority routes. Explicit bounded checks, not a full crawl or analytics report.",
+  "sites": [
+    {
+      "id": "portfolio",
+      "origin": "https://israeldi.github.io",
+      "sitemaps": [
+        "/sitemap.xml",
+        "/sitemap.txt",
+        "/nibs-little-kitchen-support/sitemap.xml",
+        "/report-evidence-graph-relate/sitemap.xml",
+        "/sopheriel-workshop-queue-demo/sitemap.xml",
+        "/replypilot-demo-track-b/sitemap.xml",
+        "/products/video-sitemap.xml",
+        "/quantlab-workshop-sitemap.xml",
+        "/bookdown/sitemap.xml",
+        "/product-image-sitemap.xml",
+        "/practice/share-python-sets/sitemap.xml"
+      ],
+      "pages": [
+        {
+          "path": "/",
+          "required_links": [
+            "/products/",
+            "/practice/",
+            "https://reconcile-spreadsheet-review.idiego612.chatgpt.site/review/"
+          ]
+        },
+        {
+          "path": "/100-power-prompts/"
+        },
+        {
+          "path": "/access-to-sqlite/"
+        },
+        {
+          "path": "/ai-powered-freelancers-toolkit/"
+        },
+        {
+          "path": "/archiveproof/"
+        },
+        {
+          "path": "/calcreceipt/"
+        },
+        {
+          "path": "/chartreceipt/"
+        },
+        {
+          "path": "/coursework/"
+        },
+        {
+          "path": "/creativepack/"
+        },
+        {
+          "path": "/cross-platform-release-handoff/"
+        },
+        {
+          "path": "/data-science-ml-interview-masterpack/"
+        },
+        {
+          "path": "/downloads/"
+        },
+        {
+          "path": "/editionreceipt/"
+        },
+        {
+          "path": "/flamingo-api-operations/"
+        },
+        {
+          "path": "/flamingo-file-tools/"
+        },
+        {
+          "path": "/flamingo-postman-request-bodies/"
+        },
+        {
+          "path": "/freelance-rate-proposal-calculator/"
+        },
+        {
+          "path": "/guidebranch/"
+        },
+        {
+          "path": "/installtwin/"
+        },
+        {
+          "path": "/kerf-keep/"
+        },
+        {
+          "path": "/kerf-keep/downloads/starter-pack/"
+        },
+        {
+          "path": "/kitgather/"
+        },
+        {
+          "path": "/localereceipt/"
+        },
+        {
+          "path": "/monthstack/"
+        },
+        {
+          "path": "/patterncopy-woocommerce/"
+        },
+        {
+          "path": "/patterncopy/"
+        },
+        {
+          "path": "/powerpoint-excel-chart-checks/"
+        },
+        {
+          "path": "/practice/",
+          "required_links": [
+            "/practice/share-python-sets/"
+          ]
+        },
+        {
+          "path": "/practice/python-data-science-exercises/",
+          "required_links": [
+            "/practice/share-python-sets/"
+          ]
+        },
+        {
+          "path": "/practice/share-python-sets/"
+        },
+        {
+          "path": "/practice/sql-day-7-retention/"
+        },
+        {
+          "path": "/products/"
+        },
+        {
+          "path": "/projects/"
+        },
+        {
+          "path": "/projects/https-task-runner/"
+        },
+        {
+          "path": "/projects/monte-carlo-bookdown-guide/"
+        },
+        {
+          "path": "/projects/signalbridge-evidence-lab/"
+        },
+        {
+          "path": "/projects/support-savings-calculator/"
+        },
+        {
+          "path": "/projects/technical-diagram-exports/"
+        },
+        {
+          "path": "/quantitative-finance-masterclass/"
+        },
+        {
+          "path": "/quantlab/"
+        },
+        {
+          "path": "/quoteround/"
+        },
+        {
+          "path": "/reconcile-currency-mismatch/"
+        },
+        {
+          "path": "/reconcile-matching-reference-totals/"
+        },
+        {
+          "path": "/replypilot-demo-track-b/"
+        },
+        {
+          "path": "/report-evidence-graph-relate/"
+        },
+        {
+          "path": "/shelfrelay-onix/"
+        },
+        {
+          "path": "/shelfrelay-woocommerce-stock/"
+        },
+        {
+          "path": "/sopheriel-workshop-queue-demo/"
+        },
+        {
+          "path": "/statistical-learning-in-r/"
+        },
+        {
+          "path": "/tags/",
+          "in_sitemap": false,
+          "note": "Intentional taxonomy exclusion: the published source declares sitemap:false. Metadata and indexability are still checked."
+        },
+        {
+          "path": "/the-book-of-fullness/"
+        },
+        {
+          "path": "/ultimate-wealth-building-blueprint/"
+        },
+        {
+          "path": "/portfolio-library/",
+          "in_sitemap": false,
+          "required_links": [
+            "/practice/share-python-sets/"
+          ],
+          "note": "Existing HTML library is intentionally outside the main sitemap."
+        },
+        {
+          "path": "/practice/embed/python-sets/",
+          "kind": "embed",
+          "indexing": "noindex",
+          "canonical": "/practice/python-data-science-exercises/",
+          "require_metadata": false,
+          "in_sitemap": false,
+          "note": "Standalone embedded exercise intentionally excluded from search; parent lesson is canonical."
+        },
+        {
+          "path": "/nibs-little-kitchen-support/"
+        },
+        {
+          "path": "/products/chartreceipt-demo/"
+        },
+        {
+          "path": "/products/guidebranch-demo/"
+        }
+      ],
+      "resources": [
+        "/assets/images/profile_pic.png"
+      ],
+      "missing_path": "/seo-audit-missing-page-20261214",
+      "excluded_sitemaps": [
+        {
+          "url": "https://israeldi.github.io/echoes-of-eden/video-sitemap.xml",
+          "reason": "Echoes has a separate scope; its sitemap is not fetched by this monitor."
+        },
+        {
+          "url": "https://local-ai-workspace.idiego612405624.chatgpt.site/israeldi-portfolio-sitemap.xml",
+          "reason": "Cross-origin sitemap is outside the explicit public-origin allowlist; not fetched."
+        },
+        {
+          "url": "https://local-ai-workspace.idiego612405624.chatgpt.site/israeldi-specialized-sitemap-index.xml",
+          "reason": "Cross-origin sitemap is outside the explicit public-origin allowlist; not fetched."
+        }
+      ]
+    },
+    {
+      "id": "reconcile",
+      "origin": "https://reconcile-spreadsheet-review.idiego612.chatgpt.site",
+      "sitemaps": [
+        "/sitemap.xml"
+      ],
+      "pages": [
+        {
+          "path": "/",
+          "required_links": [
+            "/guides/compare-invoices-and-payments/",
+            "/guides/duplicate-invoice-references/",
+            "/guides/excel-reconciliation-methods/",
+            "/tools/reference-check/"
+          ]
+        },
+        {
+          "path": "/walkthrough/"
+        },
+        {
+          "path": "/offsetting-differences/"
+        },
+        {
+          "path": "/guides/",
+          "required_links": [
+            "/offsetting-differences/",
+            "/review/",
+            "/tools/reference-check/"
+          ]
+        },
+        {
+          "path": "/guides/compare-invoices-and-payments/"
+        },
+        {
+          "path": "/guides/duplicate-invoice-references/"
+        },
+        {
+          "path": "/guides/excel-reconciliation-methods/"
+        },
+        {
+          "path": "/tools/reference-check/",
+          "required_links": [
+            "/guides/compare-invoices-and-payments/#preserve-reference-text"
+          ]
+        },
+        {
+          "path": "/review/"
+        },
+        {
+          "path": "/guides/paypal-invoice-review/"
+        },
+        {
+          "path": "/measurement/",
+          "in_sitemap": false
+        },
+        {
+          "path": "/try/",
+          "kind": "application",
+          "in_sitemap": false,
+          "canonical": "/try/",
+          "indexing": "unspecified",
+          "require_metadata": false,
+          "note": "Released HTML stays unchanged. Site v34 supplies an HTTP Link canonical to /try/."
+        },
+        {
+          "path": "/try/index.html",
+          "kind": "application",
+          "in_sitemap": false,
+          "canonical": "/try/",
+          "indexing": "unspecified",
+          "require_metadata": false,
+          "note": "Released HTML stays unchanged. Site v34 supplies an HTTP Link canonical to /try/."
+        }
+      ],
+      "resources": [
+        "/downloads/reconciliation-review-checklist.csv"
+      ],
+      "missing_path": "/seo-audit-missing-page-20261214"
+    },
+    {
+      "id": "fullness",
+      "origin": "https://the-book-of-fullness-global.idiego612.chatgpt.site",
+      "sitemaps": [
+        "/sitemap.xml"
+      ],
+      "pages": [
+        {
+          "path": "/",
+          "required_links": [
+            "/read/",
+            "/media/"
+          ]
+        },
+        {
+          "path": "/read/"
+        },
+        {
+          "path": "/media/"
+        },
+        {
+          "path": "/guides/en/"
+        }
+      ],
+      "resources": [],
+      "missing_path": "/seo-audit-missing-page-20261214"
+    },
+    {
+      "id": "chartreceipt",
+      "origin": "https://chartreceipt-demo.idiego612.chatgpt.site",
+      "sitemaps": [
+        "/sitemap.xml"
+      ],
+      "pages": [
+        {
+          "path": "/",
+          "required_links": [
+            "https://israeldi.github.io/products/chartreceipt-demo/"
+          ]
+        }
+      ],
+      "resources": [
+        "/assets/mismatch.json"
+      ],
+      "missing_path": "/seo-audit-missing-page-20261214"
+    },
+    {
+      "id": "editionreceipt",
+      "origin": "https://editionreceipt-demo.idiego612.chatgpt.site",
+      "sitemaps": [
+        "/sitemap.xml"
+      ],
+      "pages": [
+        {
+          "path": "/",
+          "required_links": [
+            "/evidence/report"
+          ]
+        },
+        {
+          "path": "/evidence/report",
+          "kind": "artifact",
+          "require_metadata": false,
+          "require_canonical": false,
+          "indexing": "unspecified",
+          "note": "Unmodified generated evidence artifact; marketing metadata is not required."
+        }
+      ],
+      "resources": [
+        "/evidence/report.json"
+      ],
+      "missing_path": "/seo-audit-missing-page-20261214"
+    },
+    {
+      "id": "calcreceipt",
+      "origin": "https://calcreceipt-demo.idiego612.chatgpt.site",
+      "sitemaps": [
+        "/sitemap.xml"
+      ],
+      "pages": [
+        {
+          "path": "/"
+        }
+      ],
+      "resources": [],
+      "missing_path": "/seo-audit-missing-page-20261214"
+    },
+    {
+      "id": "guidebranch",
+      "origin": "https://guidebranch-demo.idiego612.chatgpt.site",
+      "sitemaps": [
+        "/sitemap.xml"
+      ],
+      "pages": [
+        {
+          "path": "/",
+          "required_links": [
+            "https://israeldi.github.io/guidebranch/",
+            "https://israeldi.github.io/products/guidebranch-demo/"
+          ]
+        }
+      ],
+      "resources": [],
+      "missing_path": "/seo-audit-missing-page-20261214"
+    },
+    {
+      "id": "monthstack",
+      "origin": "https://monthstack-product-demo.idiego612.chatgpt.site",
+      "sitemaps": [
+        "/sitemap.xml"
+      ],
+      "pages": [
+        {
+          "path": "/"
+        }
+      ],
+      "resources": [],
+      "missing_path": "/seo-audit-missing-page-20261214"
+    },
+    {
+      "id": "signalbridge",
+      "origin": "https://signalbridge-evidence-lab.idiego612.chatgpt.site",
+      "sitemaps": [
+        "/sitemap.xml"
+      ],
+      "pages": [
+        {
+          "path": "/"
+        },
+        {
+          "path": "/planning/decision-os"
+        },
+        {
+          "path": "/planning/model"
+        },
+        {
+          "path": "/planning/methods/brief"
+        }
+      ],
+      "resources": [
+        "/assets/alpha-candidate/governed-missed-work-decision.png"
+      ],
+      "missing_path": "/seo-audit-missing-page-20261214"
+    }
+  ]
+}
