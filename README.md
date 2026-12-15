@@ -93,6 +93,10 @@ The corrected Data Science & ML Interview Masterpack includes a 46-page PDF and 
 
 [Read the spreadsheet walkthrough](https://israeldi.github.io/freelance-rate-proposal-calculator/) · [See the optional paid Freelance Rate and Proposal Calculator Toolkit](https://diego612.gumroad.com/l/ekzcyt?utm_source=github&utm_medium=organic&utm_campaign=freelance-quote-preview)
 
+## Follow an annual bill across two monthly budgets
+
+[Run the free two-month CSV exercise](wealth-budget-check/README.md) to see how putting money aside changes one month’s budget and how paying from that reserve affects the next month. The fictional inputs and Python script run locally, with no signup.
+
 ## Repeatable CSV reports for your business
 
 If you rebuild the same report after each CSV export, I offer a repeatable reporting workflow with validation and a separate view of records that need attention.

@@ -1,0 +1,13 @@
+month,kind,item,planned,actual
+2026-01,income,Take-home income,2600,2540
+2026-01,spending,Housing and utilities,1200,1200
+2026-01,spending,Groceries,360,420
+2026-01,spending,Transportation,180,160
+2026-01,spending,Other spending,330,350
+2026-01,set_aside,Set aside for annual bill,120,120
+2026-02,income,Take-home income,2600,2600
+2026-02,spending,Housing and utilities,1200,1200
+2026-02,spending,Groceries,360,360
+2026-02,spending,Transportation,180,180
+2026-02,spending,Other spending,330,330
+2026-02,pay_from_reserve,Pay the annual bill from reserve,120,120
