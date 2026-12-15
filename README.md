@@ -6,6 +6,8 @@
 
 **Browse the free practice pages:** [Python data science exercises and solutions](https://israeldi.github.io/practice/python-data-science-exercises/) · [SQL day-7 retention interview walkthrough](https://israeldi.github.io/practice/sql-day-7-retention/) · [Both exercises](https://israeldi.github.io/practice/). Each explains the free example and separately labels the optional paid materials.
 
+**Free R tutorials:** [Run two complete base-R lessons](https://israeldi.github.io/r-tutorials/) on held-out regression and splitting repeated measurements by group. [Subscribe to the full-text RSS feed](https://israeldi.github.io/r-tutorials/feed.xml).
+
 **Python and SQL Practice Notes:** [Read the first complete lesson](https://www.linkedin.com/pulse/two-paid-events-one-unique-buyer-runnable-python-israel-diego-guerra-ibl5c/) · [Subscribe on LinkedIn](https://www.linkedin.com/newsletters/python-and-sql-practice-notes-7535889081625624576/). Worked examples with fictional data, runnable checks, and disclosed AI assistance.
 
 [Watch the 38-second Python sets lesson](https://www.youtube.com/shorts/fNOiFI0AqOQ): two paid events, one unique buyer. Fictional data, English captions, and disclosed AI assistance.
@@ -16,7 +18,7 @@
 
 [Reconcile](https://reconcile-spreadsheet-review.idiego612.chatgpt.site/) compares two selected tables that share exact reference IDs. Import supported Excel (.xlsx) workbooks, delimited text such as CSV/TSV, or pasted tables. Review matches, missing records, amount or currency differences, duplicate references and invalid values; inspect the original source rows and export a review report.
 
-[Try Reconcile with your own files — free](https://reconcile-spreadsheet-review.idiego612.chatgpt.site/review/) · [Open the standalone trial](https://reconcile-spreadsheet-review.idiego612.chatgpt.site/try/) · [Get the full application for US$9 minimum](https://idiego612.itch.io/reconcile-csv-review/purchase)
+[Try the preloaded fictional review](https://reconcile-spreadsheet-review.idiego612.chatgpt.site/walkthrough/) · [Try Reconcile with your own files — free](https://reconcile-spreadsheet-review.idiego612.chatgpt.site/review/) · [Open the standalone trial](https://reconcile-spreadsheet-review.idiego612.chatgpt.site/try/) · [Get the full application for US$9 minimum](https://idiego612.itch.io/reconcile-csv-review/purchase)
 
 Files are processed locally in your desktop browser, with no runtime AI calls or subscription. The free trial allows 25 selected rows per source; the full application allows 10,000 selected rows per source. File-size, column and workbook-inspection limits are documented on the product page.
 
