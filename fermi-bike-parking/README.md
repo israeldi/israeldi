@@ -21,3 +21,5 @@ If the average visit lasts 90 minutes, the estimate becomes **24 parked bikes**,
 To replace a guess with evidence, count the occupied spaces at intervals during a few busy periods. Compare the observed average and highest count with your estimate before deciding on a rack size.
 
 [Download the interactive exercise](fermi-bike-parking.html) and open it in a browser to check your answer and try other assumptions. [Review the Quant Lab Fermi guide](https://israeldi.github.io/quantlab/fermi/).
+
+[Download the 18-second preview](fermi-bike-parking-preview.mp4) or [open the cover image](fermi-bike-parking-preview-cover.jpg).
