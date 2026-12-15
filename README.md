@@ -126,6 +126,8 @@ Separate free Agensi skills cover [CalcReceipt XLSX formula-cache verification](
 
 The worked guides cover [Access to SQLite](https://israeldi.github.io/access-to-sqlite/), [stored Excel formula results](https://israeldi.github.io/calcreceipt/), [PowerPoint chart data](https://israeldi.github.io/chartreceipt/), and [PDF/A comparison](https://israeldi.github.io/archiveproof/).
 
+Which report needs a recheck when a source measurement changes? [Try the Report Evidence Graph challenge](https://github.com/israeldi/israeldi/tree/main/report-evidence-source-challenge) and follow one record through two report decisions.
+
 The connectors and examples are available publicly. Processing uses your own subscribed RapidAPI app key; review current free-plan limits, supported inputs and privacy notes before your first request.
 
 ## Nib’s Little Kitchen
