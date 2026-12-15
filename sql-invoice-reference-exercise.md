@@ -18,7 +18,7 @@ Suppose you compare two small USD exports at month end. The invoice total and pa
 
 </details>
 
-[Download the 31-second walkthrough (MP4)](assets/sql/invoice-reference-walkthrough.mp4).
+[Watch the walkthrough with its text explanation](https://israeldi.github.io/practice/sql-invoice-reference-video/) · [Download the 31-second walkthrough (MP4)](assets/sql/invoice-reference-walkthrough.mp4).
 
 ## Keep every reference in the comparison
 
