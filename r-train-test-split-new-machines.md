@@ -9,7 +9,7 @@ A short base R exercise about evaluating a model on machines it has never seen. 
 
 </details>
 
-[Download the 24-second MP4](assets/r/r-group-split-new-machines.mp4).
+[Download the 24-second MP4](assets/r/r-group-split-new-machines.mp4). [Get the full three-split R exercise](https://github.com/israeldi/israeldi/tree/main/r-browser-grouped-splits).
 
 
 ## Try the two splits
