@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Why does an empty machine show one reading? | SQL practice</title>
+  <meta name="description" content="Compare three SQLite counts in a worked LEFT JOIN example and download the exact query.">
+  <link rel="canonical" href="https://israeldi.github.io/practice/sql-count-readings-by-machine/">
+  <style>
+    :root { color-scheme: light; --ink: #242334; --paper: #f7f6f1; --panel: #fff; --accent: #514099; --line: #d6d0e7; --focus: #301372; }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--paper); color: var(--ink); font: 1.0625rem/1.6 system-ui, sans-serif; }
+    main { max-width: 47rem; margin: 0 auto; padding: clamp(1.25rem, 6vw, 4rem) clamp(1rem, 4vw, 2rem); }
+    h1, h2 { line-height: 1.16; font-family: Georgia, serif; text-wrap: balance; }
+    h1 { font-size: clamp(2.1rem, 6vw, 3.8rem); margin: 1rem 0; }
+    h2 { font-size: clamp(1.45rem, 4vw, 2rem); }
+    code { overflow-wrap: anywhere; }
+    a { color: var(--accent); text-underline-offset: .16em; }
+    a:focus-visible, input:focus-visible, summary:focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; }
+    section { background: var(--panel); border: 1px solid var(--line); border-radius: 1rem; padding: clamp(1rem, 4vw, 1.65rem); margin-block: 1.7rem; }
+    section p:last-child { margin-bottom: 0; }
+    fieldset { border: 0; padding: 0; margin: 0 0 1rem; min-inline-size: 0; }
+    legend { font-weight: 650; margin-bottom: .5rem; }
+    .choices { display: flex; flex-wrap: wrap; gap: .5rem; }
+    label { display: flex; gap: .45rem; align-items: center; min-height: 2.65rem; border: 1px solid var(--line); border-radius: .5rem; padding: .35rem .75rem; }
+    input { accent-color: var(--accent); }
+    table { width: 100%; border-collapse: collapse; table-layout: fixed; }
+    caption { text-align: left; font-weight: 650; margin-bottom: .45rem; }
+    th, td { border-bottom: 1px solid var(--line); text-align: left; padding: .5rem .3rem; vertical-align: top; overflow-wrap: anywhere; }
+    [data-empty] { background: #efebfd; }
+    #explanation { min-block-size: 3.25rem; }
+    details { border-block-start: 1px solid var(--line); margin-top: 1.35rem; padding-top: .7rem; }
+    summary { cursor: pointer; font-weight: 650; }
+  </style>
+</head>
+<body>
+<main>
+  <header>
+    <a href="https://israeldi.github.io/practice/">Free data science practice</a>
+    <h1>Why does an empty machine show one reading?</h1>
+    <p>Machine A has two reading records, one with a blank measurement. Machine B has one reading. Machine C has none. A <code>LEFT JOIN</code> keeps all three machines in the report.</p>
+  </header>
+  <section aria-labelledby="compare-heading">
+    <h2 id="compare-heading">Compare the SQLite results</h2>
+    <fieldset id="count-selector" hidden>
+      <legend>Choose what to count</legend>
+      <div class="choices">
+        <label><input type="radio" name="metric" value="rows" checked> Joined rows</label>
+        <label><input type="radio" name="metric" value="records"> Reading records</label>
+        <label><input type="radio" name="metric" value="measurements"> Measured values</label>
+      </div>
+    </fieldset>
+    <table id="results">
+      <caption>Counts by machine</caption>
+      <thead><tr><th scope="col">Machine</th><th scope="col" data-metric="rows">Joined rows</th><th scope="col" data-metric="records">Reading records</th><th scope="col" data-metric="measurements">Measured values</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">A</th><td data-metric="rows">2</td><td data-metric="records">2</td><td data-metric="measurements">1</td></tr>
+        <tr><th scope="row">B</th><td data-metric="rows">1</td><td data-metric="records">1</td><td data-metric="measurements">1</td></tr>
+        <tr data-empty><th scope="row">C</th><td data-metric="rows">1</td><td data-metric="records">0</td><td data-metric="measurements">0</td></tr>
+      </tbody>
+    </table>
+    <p id="explanation" aria-live="polite">The joined result keeps a row for Machine C with blank reading columns. Counting its reading ID yields zero records.</p>
+    <p><a href="Count-Readings-by-Machine.sql" download>Download the SQLite query</a></p>
+    <details>
+      <summary>What changes if C gets one record with no measurement?</summary>
+      <p>Its joined rows stay at one. Its reading records rise to one. Its measured values stay at zero.</p>
+    </details>
+  </section>
+  <p><a href="https://israeldi.github.io/r-tutorials/average-error-across-groups/">Compare error per reading and per machine in R</a></p>
+</main>
+<script>
+  const selector = document.getElementById('count-selector');
+  const cells = document.querySelectorAll('#results [data-metric]');
+  const explanation = document.getElementById('explanation');
+  const notes = {
+    rows: 'COUNT(*) includes the joined row for Machine C, even when the reading columns are blank.',
+    records: 'COUNT(r.reading_id) counts genuine reading records. Machine C has zero.',
+    measurements: 'COUNT(r.measurement) counts filled measurements. Machine A has two reading records and one measured value.'
+  };
+  function showCount() {
+    const metric = selector.querySelector(':checked').value;
+    for (const cell of cells) cell.hidden = cell.dataset.metric !== metric;
+    explanation.textContent = notes[metric];
+  }
+  selector.addEventListener('change', showCount);
+  showCount();
+  selector.hidden = false;
+</script>
+</body>
+</html>
