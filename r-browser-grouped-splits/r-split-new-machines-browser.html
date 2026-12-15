@@ -90,7 +90,7 @@
     <div class="actions">
       <button type="button" id="run" hidden>Run base R</button>
       <a href="R-Split-New-Machines.R" download>Download the R script</a>
-      <p class="note" id="run-status" role="status">The first run downloads the R engine. The example then runs in your browser.</p>
+      <p class="note" id="run-status" role="status">The first run downloads the R engine and can take up to two minutes. You can open the checked results while it loads.</p>
       <noscript><p>JavaScript enables browser execution. The download and checked results are available below.</p></noscript>
     </div>
   </section>
@@ -180,7 +180,7 @@
       return await Promise.race([
         initialize(),
         new Promise((_, reject) => {
-          timer = setTimeout(() => reject(new Error("Base R startup expired")), 35000);
+          timer = setTimeout(() => reject(new Error("Base R startup expired")), 120000);
         })
       ]);
     } catch (error) {
@@ -198,7 +198,7 @@
     run.disabled = true;
     controls.disabled = true;
     result.hidden = true;
-    status.textContent = runtime ? "Running the chosen split…" : "Loading the R engine and running the chosen split…";
+    status.textContent = runtime ? "Running the chosen split…" : "Loading the R engine. This can take up to two minutes…";
     try {
       runtime ??= await loadRuntime();
       const [shared, outside, total, mae] = await runtime.evalRRaw(
@@ -222,7 +222,7 @@
 
   controls.addEventListener("change", () => {
     drawPlan();
-    status.textContent = runtime ? "Ready to run this split." : "The first run downloads the R engine. The example then runs in your browser.";
+    status.textContent = runtime ? "Ready to run this split." : "The first run downloads the R engine and can take up to two minutes. You can open the checked results while it loads.";
   });
   drawPlan();
   run.hidden = false;
