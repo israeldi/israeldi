@@ -4,6 +4,8 @@ Una semana de lecturas y preguntas sobre el trabajo, el paso del tiempo y la esp
 
 [Abrir el plan en el navegador](https://israeldi.github.io/the-book-of-fullness/eclesiastes-en-siete-dias/).
 
+[Calendario de las siete lecturas](calendario.html). Descarga el archivo HTML y ábrelo en tu navegador para elegir la fecha de inicio y crear el archivo .ics.
+
 Dedica unos diez minutos al día. Lee el pasaje, vuelve al versículo que más te llamó la atención y escribe una respuesta a la pregunta. Si leen en grupo, cada persona puede llevar una frase y una pregunta al encuentro.
 
 La referencia abre la NIV en inglés. Usa «Leer en español (NVI)» para abrir el mismo pasaje en español.

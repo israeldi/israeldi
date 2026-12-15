@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Elige la fecha de inicio y descarga siete días de lecturas de Eclesiastés para tu calendario.">
+  <title>Calendario de lectura · Siete días con Eclesiastés</title>
+  <style>
+    :root { color-scheme: light; background: #f5f0e5; color: #231d16; font: 1rem/1.5 system-ui, sans-serif; }
+    * { box-sizing: border-box; }
+    body { margin: 0; }
+    main { width: min(64rem, 100% - 2rem); margin: clamp(2rem, 7vw, 6rem) auto; }
+    a { color: #5c4621; text-decoration-thickness: .07em; text-underline-offset: .14em; }
+    button:focus-visible, input:focus-visible, a:focus-visible { outline: 3px solid #7a5626; outline-offset: 4px; }
+    h1, h2 { font-family: Georgia, serif; line-height: 1.06; }
+    h1 { font-size: clamp(2.8rem, 9vw, 5.8rem); letter-spacing: -.045em; max-width: 15ch; margin: .38em 0 .25em; }
+    h2 { font-size: clamp(1.6rem, 4vw, 2.1rem); margin: 0 0 1rem; }
+    .intro { max-width: 54ch; margin: 0 0 2.2rem; color: #4b3e2f; font-size: 1.1rem; }
+    .content { display: grid; grid-template-columns: minmax(16rem, 5fr) minmax(0, 7fr); gap: clamp(1.65rem, 5vw, 4rem); align-items: start; }
+    form { padding: clamp(1.1rem, 4vw, 1.8rem); background: #eae0cb; border: 1px solid #d3bf9d; border-radius: .35rem; }
+    label { display: block; margin-bottom: .4rem; font-weight: 640; }
+    input, button { font: inherit; min-height: 2.9rem; border: 1px solid #775b30; border-radius: .3rem; }
+    input { width: 100%; min-width: 0; padding: .65rem; background: #fffaf0; color: #231d16; }
+    button { margin: .85rem 0 .4rem; padding: .65rem 1rem; background: #634b25; color: #fffaf0; font-weight: 650; cursor: pointer; }
+    button:hover { background: #4a361b; }
+    form p { margin-bottom: 0; font-size: .95rem; }
+    #download-status { min-height: 1.5em; }
+    ol { margin: 0; padding-left: 1.65rem; }
+    li { padding: .62rem .15rem; border-top: 1px solid #d8ccba; }
+    li:last-child { border-bottom: 1px solid #d8ccba; }
+    time { display: block; color: #56462f; font-size: .92rem; }
+    time:empty { display: none; }
+    @media (max-width: 42rem) { .content { grid-template-columns: minmax(0, 1fr); } }
+  </style>
+</head>
+<body>
+<main>
+  <nav aria-label="Plan de lectura"><a id="full-plan" href="https://israeldi.github.io/the-book-of-fullness/eclesiastes-en-siete-dias/">Volver al plan de lectura</a></nav>
+  <h1>Siete días con Eclesiastés</h1>
+  <p class="intro">Elige cuándo empezar. Descarga un calendario con las siete lecturas y un enlace directo para cada día.</p>
+  <div class="content">
+    <section aria-label="Descargar el calendario">
+      <form id="calendar-form" hidden>
+        <label for="start-date">Fecha de inicio</label>
+        <input id="start-date" type="date" name="start" min="0001-01-01" max="9999-12-24" required>
+        <button type="submit">Descargar calendario (.ics)</button>
+        <p>Importa el archivo en tu aplicación de calendario. Las lecturas aparecerán como eventos de día completo.</p>
+        <p id="download-status" role="status" aria-live="polite"></p>
+      </form>
+      <noscript><p>Activa JavaScript para descargar el calendario. Puedes abrir cada lectura desde esta lista.</p></noscript>
+    </section>
+    <section aria-labelledby="dates-heading">
+      <h2 id="dates-heading">Las siete lecturas</h2>
+      <ol id="readings">
+        <li><a href="https://israeldi.github.io/the-book-of-fullness/eclesiastes-en-siete-dias/#dia-1">Lo que pasa y lo que permanece</a><time></time></li>
+        <li><a href="https://israeldi.github.io/the-book-of-fullness/eclesiastes-en-siete-dias/#dia-2">Recibir el fruto del trabajo</a><time></time></li>
+        <li><a href="https://israeldi.github.io/the-book-of-fullness/eclesiastes-en-siete-dias/#dia-3">Un tiempo para hacer duelo</a><time></time></li>
+        <li><a href="https://israeldi.github.io/the-book-of-fullness/eclesiastes-en-siete-dias/#dia-4">Quién camina contigo</a><time></time></li>
+        <li><a href="https://israeldi.github.io/the-book-of-fullness/eclesiastes-en-siete-dias/#dia-5">Cuando nunca parece suficiente</a><time></time></li>
+        <li><a href="https://israeldi.github.io/the-book-of-fullness/eclesiastes-en-siete-dias/#dia-6">Vivir delante de Dios</a><time></time></li>
+        <li><a href="https://israeldi.github.io/the-book-of-fullness/eclesiastes-en-siete-dias/#dia-7">El trabajo a la luz de la resurrección</a><time></time></li>
+      </ol>
+    </section>
+  </div>
+</main>
+<script>
+  const form = document.getElementById('calendar-form');
+  const start = document.getElementById('start-date');
+  const status = document.getElementById('download-status');
+  const readings = Array.from(document.querySelectorAll('#readings li'));
+  const formatSpanishDate = new Intl.DateTimeFormat('es', {
+    day: 'numeric', month: 'long', weekday: 'long', timeZone: 'UTC',
+  });
+  const encoder = new TextEncoder();
+
+  function readingDate(startDate, offset) {
+    const date = new Date(`${startDate}T00:00:00Z`);
+    date.setUTCDate(date.getUTCDate() + offset);
+    return date;
+  }
+
+  function calendarDay(date) {
+    return date.toISOString().slice(0, 10).replaceAll('-', '');
+  }
+
+  function updateDates() {
+    status.textContent = '';
+    readings.forEach((row, index) => {
+      const time = row.querySelector('time');
+      if (!start.validity.valid) {
+        time.removeAttribute('datetime');
+        time.textContent = '';
+        return;
+      }
+      const date = readingDate(start.value, index);
+      time.dateTime = date.toISOString().slice(0, 10);
+      time.textContent = formatSpanishDate.format(date);
+    });
+  }
+
+  function escapeText(value) {
+    return value.replaceAll('\\', '\\\\').replaceAll(';', '\\;')
+      .replaceAll(',', '\\,').replace(/\r\n|\r|\n/g, '\\n');
+  }
+
+  function foldLine(line) {
+    let value = '';
+    let width = 0;
+    for (const character of line) {
+      const length = encoder.encode(character).length;
+      if (width + length > 75) {
+        value += '\r\n ';
+        width = 1;
+      }
+      value += character;
+      width += length;
+    }
+    return value;
+  }
+
+  function contents(startDate) {
+    const stamp = new Date().toISOString().replace(/[-:]|\.\d{3}/g, '');
+    const lines = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//Israel Diego//Siete dias con Eclesiastes//ES', 'CALSCALE:GREGORIAN'];
+    readings.forEach((row, index) => {
+      const reading = row.querySelector('a');
+      const day = calendarDay(readingDate(startDate, index));
+      const next = calendarDay(readingDate(startDate, index + 1));
+      lines.push('BEGIN:VEVENT',
+        `UID:eclesiastes-${day}-dia-${index + 1}@israeldi.github.io`,
+        `DTSTAMP:${stamp}`,
+        `DTSTART;VALUE=DATE:${day}`,
+        `DTEND;VALUE=DATE:${next}`,
+        `SUMMARY:${escapeText(`Día ${index + 1} · ${reading.textContent}`)}`,
+        `DESCRIPTION:${escapeText(`Lee el pasaje y responde la pregunta del día.\n${reading.href}`)}`,
+        `URL:${reading.href}`,
+        'TRANSP:TRANSPARENT', 'END:VEVENT');
+    });
+    return [...lines, 'END:VCALENDAR'].map(foldLine).join('\r\n') + '\r\n';
+  }
+
+  form.addEventListener('submit', event => {
+    event.preventDefault();
+    if (!form.reportValidity()) return;
+    const file = new Blob([contents(start.value)], { type: 'text/calendar;charset=utf-8' });
+    const url = URL.createObjectURL(file);
+    const link = document.createElement('a');
+    link.href = url;
+    link.download = 'siete-dias-con-eclesiastes.ics';
+    document.body.append(link);
+    link.click();
+    link.remove();
+    setTimeout(() => URL.revokeObjectURL(url), 15000);
+    status.textContent = 'El calendario está listo para importar.';
+  });
+  const today = new Date();
+  start.value = [today.getFullYear(), today.getMonth() + 1, today.getDate()]
+    .map((value, index) => String(value).padStart(index === 0 ? 4 : 2, '0')).join('-');
+  start.addEventListener('input', updateDates);
+  updateDates();
+  form.hidden = false;
+</script>
+</body>
+</html>
