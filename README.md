@@ -6,7 +6,7 @@
 
 **Browse the free practice pages:** [Python data science exercises and solutions](https://israeldi.github.io/practice/python-data-science-exercises/) · [SQL day-7 retention interview walkthrough](https://israeldi.github.io/practice/sql-day-7-retention/) · [Both exercises](https://israeldi.github.io/practice/). Each explains the free example and separately labels the optional paid materials.
 
-[Try the Fermi problem calculator](https://github.com/israeldi/israeldi/blob/main/fermi-coffee-stand/README.md) to see how changing a coffee stand’s assumptions affects demand and capacity.
+[Try the Fermi problem calculator](https://github.com/israeldi/israeldi/blob/main/fermi-coffee-stand/README.md) to see how changing a coffee stand’s assumptions affects demand and capacity. [Run a Monte Carlo correlation example](https://github.com/israeldi/israeldi/blob/main/monte-carlo-correlation/README.md) with 10,000 synthetic draws.
 
 **Free R tutorials:** [Run two complete base-R lessons](https://israeldi.github.io/r-tutorials/) on held-out regression and splitting repeated measurements by group. [Compare a random forest on unseen rigs](https://gist.github.com/israeldi/c53def5c3f58ae2c5fcf4e24a0d490a1). [Download the scripts and classroom guide](r-practice-kit/README.md). [Subscribe to the full-text RSS feed](https://israeldi.github.io/r-tutorials/feed.xml). [Explore the optional paid Statistical Learning in R workbook](https://diego612.gumroad.com/l/wexje?utm_source=github&utm_medium=organic&utm_campaign=r-workbook-tutorials). [Try the 24-second R practice example on unseen machines](https://github.com/israeldi/israeldi/blob/main/r-train-test-split-new-machines.md).
 
