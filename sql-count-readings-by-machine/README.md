@@ -1,5 +1,7 @@
 # Why does an empty machine show one reading?
 
+[Open the interactive SQLite worksheet](https://israeldi.github.io/practice/sql-count-readings-by-machine/) to switch among the three counts.
+
 Machine A has two reading records, including one with a blank measurement. Machine B has one reading. Machine C has none. The report needs to keep all three machines and count the reading records for each.
 
 A `LEFT JOIN` keeps Machine C in the result by returning one row with `NULL` in the reading columns. That row contributes to `COUNT(*)`. To count records from the reading table, count `r.reading_id`, a column populated on every genuine reading record. Counting `r.measurement` answers a different question. Machine A has two records and one recorded measurement. [SQLite aggregate functions](https://sqlite.org/lang_aggfunc.html#count)
