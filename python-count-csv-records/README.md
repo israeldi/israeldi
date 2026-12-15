@@ -14,6 +14,8 @@ The file has **five physical lines and three data records**. The first line name
 
 [Try the free CSV worksheet](https://israeldi.github.io/practice/python-count-csv-records/) · [Watch the 18-second example](five-lines-three-records.mp4) · [Plain-text captions](five-lines-three-records.srt)
 
+[Run the notebook in JupyterLite](https://jupyter.org/try-jupyter/lab/index.html?fromURL=https%3A%2F%2Fraw.githubusercontent.com%2Fisraeldi%2Fisraeldi%2Fa52f3b35cf5bc6d13c0fa632fa38ca04ab41f592%2Fpython-count-csv-records%2Fcsv-records-and-line-breaks.ipynb) or [read the worked notebook](https://nbviewer.org/github/israeldi/israeldi/blob/a52f3b35cf5bc6d13c0fa632fa38ca04ab41f592/python-count-csv-records/csv-records-and-line-breaks.ipynb). To run it, select Python (Pyodide) when prompted and choose Run All Cells from the Run menu.
+
 ## Try it
 
 Keep [`inspection.csv`](inspection.csv) and [`count_records.py`](count_records.py) in the same folder and run `python3 count_records.py`. The exercise uses Python’s standard library.
