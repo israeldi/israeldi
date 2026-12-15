@@ -1,4 +1,4 @@
-**My products and resources:** [Browse apps, APIs, practical tools, books, and media](https://israeldi.github.io/products/).
+**My products and resources:** [Browse apps, APIs, practical tools, books, and media](https://israeldi.github.io/products/). [Follow new releases, tutorials, and videos](https://israeldi.github.io/portfolio-release-feed/).
 
 [Personal website](https://israeldi.github.io/) · [University of Michigan Quantitative Finance profile](https://quant.lsa.umich.edu/person/israel-diego-guerra/)
 
