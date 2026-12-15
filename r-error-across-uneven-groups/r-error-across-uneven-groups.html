@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Average error per reading or per machine? | R tutorial</title>
+<meta name="description" content="Use a fictional held-out test to see how uneven group sizes change mean absolute error. Compare both averages and run the base R script.">
+<link rel="canonical" href="https://israeldi.github.io/r-tutorials/average-error-across-groups/">
+<style>
+  :root { color-scheme: light; --bg: #f8f5ee; --ink: #192c36; --link: #164b63; --edge: #c9d4d5; --a: #20546e; --b: #b4633a; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font: 1rem/1.62 system-ui, sans-serif; }
+  main { max-width: 48rem; margin: 0 auto; padding: 2.4rem 1.25rem 4rem; }
+  a { color: var(--link); text-underline-offset: .2em; }
+  h1 { max-width: 16ch; font: 700 clamp(2.4rem, 7vw, 4.5rem)/1.04 Georgia, serif; letter-spacing: -.034em; margin: 1.25rem 0; }
+  h2 { font-size: 1.25rem; margin: 0 0 .5rem; }
+  p { max-width: 64ch; }
+  table { width: 100%; border-collapse: collapse; margin: 1.25rem 0 1.8rem; }
+  caption { text-align: left; font-weight: 680; margin-bottom: .55rem; }
+  th, td { text-align: right; padding: .45rem .65rem; border-bottom: 1px solid var(--edge); }
+  tr > :first-child { text-align: left; }
+  fieldset { border: 1px solid var(--edge); border-radius: .5rem; padding: 1rem; background: #fffdfa; }
+  legend { font-weight: 680; padding: 0 .45rem; }
+  .options { display: flex; flex-wrap: wrap; gap: .55rem 1.25rem; }
+  label { display: flex; align-items: center; min-height: 2.6rem; gap: .4rem; cursor: pointer; }
+  input { margin: 0; accent-color: var(--link); }
+  :focus-visible { outline: 3px solid var(--link); outline-offset: 3px; }
+  .share { height: .7rem; display: flex; overflow: hidden; border-radius: .25rem; margin: .75rem 0; }
+  #weight-a { width: 80%; background: var(--a); }
+  #weight-b { flex: 1; background: var(--b); }
+  #score { display: block; font: 700 2rem/1.2 Georgia, serif; margin-top: .8rem; }
+  section, footer { margin-top: 1.8rem; }
+</style>
+<main>
+  <a href="https://israeldi.github.io/r-tutorials/">R tutorials</a>
+  <h1>Average error per reading or per machine?</h1>
+  <p>Two machines were held out during training. One has eight test readings, and the other has two. See how the same errors tell different stories when the unit of evaluation changes.</p>
+  <table>
+    <caption>Fictional test data</caption>
+    <thead><tr><th scope="col">Machine</th><th scope="col">Readings</th><th scope="col">Mean absolute error</th></tr></thead>
+    <tbody><tr><th scope="row">A</th><td>8</td><td>1.0</td></tr><tr><th scope="row">B</th><td>2</td><td>9.0</td></tr></tbody>
+  </table>
+  <fieldset id="weight-selector" hidden>
+    <legend>Choose how to average</legend>
+    <div class="options">
+      <label><input type="radio" name="unit" value="reading" checked> Per reading</label>
+      <label><input type="radio" name="unit" value="machine"> Per machine</label>
+    </div>
+    <output id="score" aria-live="polite"></output>
+    <div class="share" aria-hidden="true"><span id="weight-a"></span><span id="weight-b"></span></div>
+    <p id="weight-note"></p>
+  </fieldset>
+  <noscript><p>Per reading, the mean absolute error is 2.6. Per machine, it is 5.0. The R script calculates both.</p></noscript>
+  <section aria-labelledby="report-heading">
+    <h2 id="report-heading">Which average belongs in your report?</h2>
+    <p>For a typical reading, weight the machines by how many readings they provide. For a typical machine, give each machine the same weight. Decide which unit matters before comparing models, and include each machine’s error and reading count.</p>
+    <p><a href="R-Error-Across-Uneven-Groups.R" download>Download the base R script</a></p>
+  </section>
+  <footer><p><a href="https://israeldi.github.io/r-tutorials/run-grouped-splits-in-r/">Try the group-split lesson</a> · <a href="https://israeldi.github.io/statistical-learning-in-r/">See the R workbook and sample</a></p></footer>
+</main>
+<script>
+  const machineErrors = [1, 9];
+  const weightsByUnit = {reading: [8, 2], machine: [1, 1]};
+  const selector = document.getElementById("weight-selector");
+
+  function showResult() {
+    const unit = selector.querySelector("input:checked").value;
+    const [weightA, weightB] = weightsByUnit[unit];
+    const weightSum = weightA + weightB;
+    const weightAPercent = 100 * weightA / weightSum;
+    const mean = (machineErrors[0] * weightA + machineErrors[1] * weightB) / weightSum;
+    document.getElementById("score").textContent = `${mean.toFixed(1)} average error per ${unit}`;
+    document.getElementById("weight-a").style.width = `${weightAPercent}%`;
+    document.getElementById("weight-note").textContent = `Weight in this average · Machine A ${weightAPercent}% · Machine B ${100 - weightAPercent}%`;
+  }
+
+  selector.addEventListener("change", showResult);
+  showResult();
+  selector.hidden = false;
+</script>
+</html>
