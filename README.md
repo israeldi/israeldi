@@ -140,6 +140,10 @@ A pretend kitchen for iPhone and iPad. Chop, cook, and serve with Nib and Mira. 
 [![Watch the phone preview. Gameplay shows a carrot being cut, cooked, and served to Mira.](assets/nib/carrot-gameplay-preview.webp)](https://israeldi.github.io/nibs-little-kitchen-support/gameplay.html#phone-preview)
 
 
+## Kerf & Keep
+
+Practice planning rectangular cuts from the sheet stock you have. [Try the offcut sizing challenge](https://github.com/israeldi/israeldi/tree/main/kerf-keep-offcut-challenge) and [get the free workshop starter pack](https://israeldi.github.io/kerf-keep/downloads/starter-pack/).
+
 ## The Book of Fullness
 
 **The Book of Fullness: A Poetic Answer to Ecclesiastes from the Resurrection**, by Israel Diego, follows the questions of Ecclesiastes through twelve chapters of Christian poetry, with 222 poetic responses and accompanying commentary.
