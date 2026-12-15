@@ -4,6 +4,8 @@
 
 Compare three ways to split 12 fictional readings from six machines, using the same base R nearest-neighbor rule.
 
+[Run the three splits in your browser](https://israeldi.github.io/r-tutorials/run-grouped-splits-in-r/).
+
 | Split | Shared machines | Test readings outside the training range | Mean absolute error |
 | --- | ---: | ---: | ---: |
 | One reading from each machine | 6 | 1 of 6 | 1.00 min |
