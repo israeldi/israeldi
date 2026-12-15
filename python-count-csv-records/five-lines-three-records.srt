@@ -1,0 +1,19 @@
+1
+00:00:00,000 --> 00:00:04,500
+Five lines. How many items?
+One quoted note wraps to the next line.
+
+2
+00:00:04,500 --> 00:00:09,000
+Three records. The quotes keep
+both lines of the gauge note together.
+
+3
+00:00:09,000 --> 00:00:13,500
+Count one result per item with
+Python's csv.DictReader.
+
+4
+00:00:13,500 --> 00:00:18,000
+Add a blank line. Six physical lines,
+still three items. Try the free exercise.

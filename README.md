@@ -69,6 +69,8 @@ Before buying, [download the experimental local statement header check](monthsta
 
 ## Practice Python with a worked data exercise
 
+[Five lines, three CSV records](python-count-csv-records) is a free exercise on counting data records when a quoted field spans two lines.
+
 [Open the free Jupyter exercise](python-data-science-workbook-preview.ipynb) to count unique recorded visitors who also appear in paid events, using a fictional checkout log. Practice grouping events, removing duplicates, and handling a channel with no visitors. The notebook includes the data, a worked solution, and checks you can run.
 
 **Try it without installing Python:** [Run the free exercise in your browser](https://jupyter.org/try-jupyter/lab/index.html?fromURL=https://raw.githubusercontent.com/israeldi/israeldi/main/python-data-science-workbook-preview.ipynb).
