@@ -4,11 +4,11 @@ Una semana de lecturas y preguntas sobre el trabajo, el paso del tiempo y la esp
 
 Dedica unos diez minutos al día. Lee el pasaje, vuelve al versículo que más te llamó la atención y escribe una respuesta a la pregunta. Si leen en grupo, cada persona puede llevar una frase y una pregunta al encuentro.
 
-Los enlaces abren la NIV en BibleGateway. Si lees en español, busca las mismas referencias en tu Biblia.
+La referencia abre la NIV en inglés. Usa «Leer en español (NVI)» para abrir el mismo pasaje en español.
 
 ## Día 1 · Lo que pasa y lo que permanece
 
-[Eclesiastés 1:2–11](https://www.biblegateway.com/passage/?search=Ecclesiastes+1%3A2-11&version=NIV)
+[Eclesiastés 1:2–11](https://www.biblegateway.com/passage/?search=Ecclesiastes+1%3A2-11&version=NIV) · [Leer en español (NVI)](https://www.biblegateway.com/passage/?search=Eclesiast%C3%A9s+1%3A2-11&version=NVI)
 
 El Predicador mira el paso de las generaciones y el trabajo que vuelve a empezar. Deja que su pregunta sobre lo que queda del esfuerzo humano te acompañe durante el día.
 
@@ -16,7 +16,7 @@ El Predicador mira el paso de las generaciones y el trabajo que vuelve a empezar
 
 ## Día 2 · Recibir el fruto del trabajo
 
-[Eclesiastés 2:18–26](https://www.biblegateway.com/passage/?search=Ecclesiastes+2%3A18-26&version=NIV)
+[Eclesiastés 2:18–26](https://www.biblegateway.com/passage/?search=Ecclesiastes+2%3A18-26&version=NIV) · [Leer en español (NVI)](https://www.biblegateway.com/passage/?search=Eclesiast%C3%A9s+2%3A18-26&version=NVI)
 
 El pasaje reúne el cansancio de trabajar para un futuro que otro recibirá y la alegría de comer y disfrutar del trabajo como un don de Dios. Lee también la breve respuesta poética del libro.
 
@@ -26,7 +26,7 @@ El pasaje reúne el cansancio de trabajar para un futuro que otro recibirá y la
 
 ## Día 3 · Un tiempo para hacer duelo
 
-[Eclesiastés 3:1–13](https://www.biblegateway.com/passage/?search=Ecclesiastes+3%3A1-13&version=NIV)
+[Eclesiastés 3:1–13](https://www.biblegateway.com/passage/?search=Ecclesiastes+3%3A1-13&version=NIV) · [Leer en español (NVI)](https://www.biblegateway.com/passage/?search=Eclesiast%C3%A9s+3%3A1-13&version=NVI)
 
 Llorar y reír tienen su tiempo. Dios abarca una obra que nosotros alcanzamos a ver solo en parte. Dale espacio a la estación que estás viviendo.
 
@@ -34,7 +34,7 @@ Llorar y reír tienen su tiempo. Dios abarca una obra que nosotros alcanzamos a 
 
 ## Día 4 · Quién camina contigo
 
-[Eclesiastés 4:7–12](https://www.biblegateway.com/passage/?search=Ecclesiastes+4%3A7-12&version=NIV)
+[Eclesiastés 4:7–12](https://www.biblegateway.com/passage/?search=Ecclesiastes+4%3A7-12&version=NIV) · [Leer en español (NVI)](https://www.biblegateway.com/passage/?search=Eclesiast%C3%A9s+4%3A7-12&version=NVI)
 
 La escena del trabajador solitario termina con una pregunta sobre para quién trabaja. El pasaje describe a un compañero que ayuda a levantarse cuando alguien cae.
 
@@ -42,7 +42,7 @@ La escena del trabajador solitario termina con una pregunta sobre para quién tr
 
 ## Día 5 · Cuando nunca parece suficiente
 
-[Eclesiastés 5:10–20](https://www.biblegateway.com/passage/?search=Ecclesiastes+5%3A10-20&version=NIV)
+[Eclesiastés 5:10–20](https://www.biblegateway.com/passage/?search=Ecclesiastes+5%3A10-20&version=NIV) · [Leer en español (NVI)](https://www.biblegateway.com/passage/?search=Eclesiast%C3%A9s+5%3A10-20&version=NVI)
 
 La riqueza puede crecer mientras aumenta el deseo de tener más. El Predicador presta atención al don de disfrutar la porción que Dios concede en los días de trabajo.
 
@@ -50,7 +50,7 @@ La riqueza puede crecer mientras aumenta el deseo de tener más. El Predicador p
 
 ## Día 6 · Vivir delante de Dios
 
-[Eclesiastés 12:9–14](https://www.biblegateway.com/passage/?search=Ecclesiastes+12%3A9-14&version=NIV)
+[Eclesiastés 12:9–14](https://www.biblegateway.com/passage/?search=Ecclesiastes+12%3A9-14&version=NIV) · [Leer en español (NVI)](https://www.biblegateway.com/passage/?search=Eclesiast%C3%A9s+12%3A9-14&version=NVI)
 
 Al terminar el libro, el Predicador llama a temer a Dios y guardar sus mandamientos. También pone lo oculto bajo el juicio de Dios.
 
@@ -58,7 +58,7 @@ Al terminar el libro, el Predicador llama a temer a Dios y guardar sus mandamien
 
 ## Día 7 · El trabajo a la luz de la resurrección
 
-[1 Corintios 15:50–58](https://www.biblegateway.com/passage/?search=1+Corinthians+15%3A50-58&version=NIV)
+[1 Corintios 15:50–58](https://www.biblegateway.com/passage/?search=1+Corinthians+15%3A50-58&version=NIV) · [Leer en español (NVI)](https://www.biblegateway.com/passage/?search=1+Corintios+15%3A50-58&version=NVI)
 
 Pablo habla de la victoria de Cristo sobre la muerte antes de animar a la iglesia a perseverar en la obra del Señor. Vuelve con esa esperanza a la pregunta del primer día sobre lo que queda de nuestro esfuerzo.
 
