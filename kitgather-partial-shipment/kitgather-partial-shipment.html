@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pick only what still needs to ship | KitGather worksheet</title>
+<meta name="description" content="Work a fictional partial shipment. Use the remaining quantity to prepare a packing list, keep prepacked boxes closed, and resolve a blank quantity before picking the order.">
+<link rel="canonical" href="https://israeldi.github.io/kitgather/partial-shipment/">
+<meta property="og:title" content="Four kits sold. One left to ship.">
+<meta property="og:description" content="A free kit packing worksheet with sample orders and an answer you can check.">
+<style>
+  :root { color-scheme: light; --paper: #f6f3ed; --ink: #24322e; --line: #d8d6c9; --pine: #1a5948; --quiet: #485b53; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--paper); color: var(--ink); font: 1rem/1.6 system-ui, sans-serif; }
+  a { color: var(--pine); text-underline-offset: .2em; }
+  a:focus-visible, summary:focus-visible { outline: 3px solid var(--pine); outline-offset: 3px; }
+  main { width: min(100% - 2.5rem, 54rem); margin: 2.75rem auto 4rem; }
+  h1 { font: 700 clamp(2.6rem, 8vw, 5rem)/.98 Georgia, serif; letter-spacing: -.045em; max-width: 11ch; margin: 1.5rem 0; }
+  h2 { font: 700 1.65rem/1.2 Georgia, serif; margin: 0 0 .8rem; }
+  p { max-width: 64ch; }
+  .links { display: flex; flex-wrap: wrap; gap: .5rem 1.25rem; }
+  .orders { display: grid; gap: .85rem; padding: 0; list-style: none; }
+  .orders li, details { background: #fffdfa; border: 1px solid var(--line); border-radius: .55rem; padding: 1rem 1.2rem; }
+  .orders p { margin: .35rem 0 0; }
+  section { margin-top: 2rem; }
+  .hold { color: #793e17; }
+  summary { cursor: pointer; color: var(--pine); font-weight: 700; }
+  table { width: 100%; border-collapse: collapse; margin: 1rem 0; }
+  th, td { padding: .55rem .35rem; border-bottom: 1px solid var(--line); text-align: right; }
+  th:first-child { text-align: left; }
+  caption { text-align: left; font-weight: 650; }
+  footer { border-top: 1px solid var(--line); padding-top: 1rem; margin-top: 2rem; color: var(--quiet); }
+  @media (max-width: 460px) { main { width: calc(100% - 1.5rem); margin-top: 1.4rem; } th, td { font-size: .875rem; } }
+</style>
+<main>
+  <header>
+    <a href="https://israeldi.github.io/kitgather/">KitGather guide</a>
+    <h1>Four kits sold. One left to ship.</h1>
+    <p>Three of the four refill kits already shipped. The order export still shows <strong>Ordered 4</strong>. Use <strong>Remaining 1</strong> to prepare the next pick list.</p>
+    <nav class="links" aria-label="Worksheet downloads">
+      <a href="KitGather-Partial-Shipment-Orders.csv" download>Download the orders (CSV)</a>
+      <a href="KitGather-Partial-Shipment-Recipes.csv" download>Download the recipes (CSV)</a>
+    </nav>
+  </header>
+  <section aria-labelledby="batch-heading">
+    <h2 id="batch-heading">Work the fictional batch</h2>
+    <ul class="orders">
+      <li><strong>WEB:812 · Assemble one kit</strong><p>Gather one pouch and two refills for the remaining kit, plus two loose note cards. Keep the cards on their own sold line.</p></li>
+      <li><strong>POP:812 · Pick two closed boxes</strong><p>The pickup channel reused the order number. Pick two prepacked boxes on this separate order.</p></li>
+      <li><strong>WEB:813 · <span class="hold">Hold for clarification</span></strong><p>Two loose refills remain. The remaining quantity for its prepacked boxes is blank, so the whole order stays off the current pick list.</p></li>
+    </ul>
+  </section>
+  <section aria-labelledby="correct-heading">
+    <h2 id="correct-heading">Correct the blank quantity</h2>
+    <p>The order owner confirms one prepacked box remains for WEB:813. Enter <strong>1</strong> in the final cell of the orders CSV. How does the pick list change?</p>
+    <details>
+      <summary>Check the shelf totals</summary>
+      <table>
+        <caption>Shelf units to gather</caption>
+        <thead><tr><th scope="col">Item</th><th scope="col">With hold</th><th scope="col">After confirmation</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Pouches</th><td>1</td><td>1</td></tr>
+          <tr><th scope="row">Refills</th><td>2</td><td>4</td></tr>
+          <tr><th scope="row">Note cards</th><td>2</td><td>2</td></tr>
+          <tr><th scope="row">Closed boxes</th><td>2</td><td>3</td></tr>
+          <tr><th scope="row">Total</th><td>7</td><td>10</td></tr>
+        </tbody>
+      </table>
+      <p>Using Ordered for the first kit line would add three extra pouches and six extra refills. Confirm the shelf quantities through your inventory system before picking.</p>
+    </details>
+  </section>
+  <footer>
+    <p><a href="https://israeldi.github.io/kitgather/">Read the full KitGather guide</a> · <a href="https://www.agensi.io/skills/kitgather-kit-assembly-packing-handoff">View the KitGather skill on Agensi</a></p>
+  </footer>
+</main>
+</html>

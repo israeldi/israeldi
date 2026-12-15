@@ -1,0 +1,6 @@
+sold_sku,handling,pick_sku,units_per_sold_unit
+REFILL-KIT,assemble,POUCH,1
+REFILL-KIT,assemble,REFILL,2
+NOTE-CARD,loose,NOTE-CARD,1
+READY-REFILL,prepacked,READY-REFILL,1
+REFILL,loose,REFILL,1

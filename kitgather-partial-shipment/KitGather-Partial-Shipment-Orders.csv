@@ -1,0 +1,6 @@
+channel,order_id,sold_sku,ordered,remaining
+WEB,812,REFILL-KIT,4,1
+WEB,812,NOTE-CARD,2,2
+POP,812,READY-REFILL,2,2
+WEB,813,REFILL,2,2
+WEB,813,READY-REFILL,2,
