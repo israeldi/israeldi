@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ShelfRelay stock preview challenge</title>
+<meta name="description" content="Try a fictional ONIX stock preview and compare what happens to four WooCommerce copies with three inventory settings.">
+<link rel="canonical" href="https://israeldi.github.io/shelfrelay-stock-preview-challenge/">
+<meta property="og:title" content="The feed says backorder. Your shop has four copies.">
+<meta property="og:description" content="Compare three fictional WooCommerce outcomes in the interactive ShelfRelay exercise.">
+<meta property="og:image" content="https://israeldi.github.io/shelfrelay-stock-preview-challenge/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Supplier availability is on back order. Store quantity is four copies.">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+:root { color-scheme:light; --ink:#172732; --muted:#455c66; --paper:#eef3f2; --card:#fff; --line:#b7c9c6; --green:#135549; --highlight:#e2f0e8; }
+* { box-sizing:border-box; }
+body { margin:0; background:var(--paper); color:var(--ink); font:1rem/1.55 system-ui,sans-serif; }
+main { max-width:70rem; margin:auto; padding:2.35rem 1.2rem 2.5rem; }
+h1,h2,h3,p { margin-top:0; }
+h1 { font:700 clamp(2rem,5vw,3.75rem)/1.08 Georgia,serif; letter-spacing:-.025em; max-width:18em; margin-bottom:.6rem; }
+h2,legend { font-size:1.2rem; font-weight:700; }
+h3 { font-size:1.1rem; margin:0; }
+p { margin-bottom:1rem; }
+a { color:var(--green); text-underline-offset:.15em; }
+.brand { color:var(--green); font-weight:750; margin-bottom:.6rem; }
+.intro { max-width:47rem; color:var(--muted); }
+.grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:1rem; }
+.panel { margin:0; background:var(--card); border:1px solid var(--line); border-radius:.8rem; padding:1rem 1.12rem; }
+.panel h2 { margin-bottom:.65rem; }
+dl { margin:0; }
+dl div { display:grid; grid-template-columns:minmax(5rem,1fr) minmax(7rem,1.6fr); align-items:start; gap:.55rem; padding:.34rem 0; border-top:1px solid #dce6e3; }
+dt { color:var(--muted); }
+dd { margin:0; font-weight:650; }
+form, .results { margin-top:1rem; }
+fieldset { border:0; padding:0; margin:0; min-width:0; }
+legend { margin-bottom:.66rem; }
+.choices { display:grid; gap:.5rem; grid-template-columns:repeat(3,minmax(0,1fr)); }
+.choices label { border:1px solid var(--line); border-radius:.5rem; padding:.6rem .7rem; display:flex; align-items:flex-start; gap:.5rem; cursor:pointer; }
+.choices label:has(:checked) { background:var(--highlight); border-color:var(--green); }
+.choices input { margin:.3em 0 0; accent-color:var(--green); }
+.choices b,.choices small { display:block; }
+.choices small { color:var(--muted); }
+button { background:var(--green); color:white; border:0; border-radius:.5rem; font:inherit; font-weight:700; padding:.7rem 1rem; margin-top:.7rem; cursor:pointer; }
+a:focus-visible,button:focus-visible,input:focus-visible { outline:3px solid #a46111; outline-offset:3px; }
+.outcome { color:var(--green); margin-bottom:.4rem; }
+.results > p { margin-bottom:.7rem; }
+footer { margin-top:1.12rem; color:var(--muted); font-size:.94rem; }
+[hidden] { display:none !important; }
+@media(max-width:42rem) { main { padding-top:1.25rem; } .grid,.choices { grid-template-columns:1fr; } }
+</style>
+</head>
+<body>
+<main>
+<p class="brand">ShelfRelay for WooCommerce</p>
+<h1>The feed says backorder. What happens to four copies in stock?</h1>
+<p class="intro">Try three settings using a fictional book. The supplier proposes a revised title and reports a backorder. A preview saves zero products. Your choice shows what would happen if the reviewed update were applied.</p>
+<div class="grid">
+  <section class="panel" aria-labelledby="supplier">
+    <h2 id="supplier">Supplier feed</h2>
+    <dl>
+      <div><dt>Title</dt><dd id="supplier-title"></dd></div>
+      <div><dt>Availability</dt><dd>On back order</dd></div>
+    </dl>
+  </section>
+  <section class="panel" aria-labelledby="store">
+    <h2 id="store">Existing WooCommerce product</h2>
+    <dl>
+      <div><dt>Title</dt><dd id="current-title"></dd></div>
+      <div><dt>Stock status</dt><dd>In stock</dd></div>
+      <div><dt>Quantity</dt><dd id="current-quantity">4 copies</dd></div>
+    </dl>
+  </section>
+</div>
+<form class="panel" id="scenario">
+  <fieldset>
+    <legend>Choose the store setting</legend>
+    <div class="choices">
+      <label><input type="radio" name="inventory" value="tracked_merchant_stock" checked><span><b>Merchant owns stock status</b><small>Quantity tracking on</small></span></label>
+      <label><input type="radio" name="inventory" value="tracked_feed_stock"><span><b>Feed owns stock status</b><small>Quantity tracking on</small></span></label>
+      <label><input type="radio" name="inventory" value="untracked_feed_stock"><span><b>Feed owns stock status</b><small>Quantity tracking off</small></span></label>
+    </div>
+  </fieldset>
+  <button type="submit">Show the worked outcome</button>
+</form>
+<section class="results panel" id="results" aria-labelledby="outcome" aria-live="polite" hidden>
+  <h2 id="outcome" class="outcome"></h2>
+  <p id="explanation"></p>
+  <dl>
+    <div><dt>Final title</dt><dd id="final-title"></dd></div>
+    <div><dt>Final stock status</dt><dd id="final-status"></dd></div>
+    <div><dt>Final quantity</dt><dd id="final-quantity"></dd></div>
+    <div><dt>Backorder setting</dt><dd id="final-backorder"></dd></div>
+    <div><dt>Simulated product saves</dt><dd id="final-saves"></dd></div>
+  </dl>
+</section>
+<noscript><p><a href="https://israeldi.github.io/shelfrelay-woocommerce-stock/#compare-three-outcomes-for-an-existing-isbn">Read the three worked outcomes in the stock guide</a>.</p></noscript>
+<footer>
+<p>Outcomes come from the offline 0.1.3 worked example with a simulated WooCommerce product.</p>
+<a href="https://israeldi.github.io/shelfrelay-woocommerce-stock/">Read the stock ownership guide</a> ·
+<a href="https://israeldi.github.io/products/shelfrelay-onix-demo/">Watch the one-book preview</a> ·
+<a href="https://woocommerce.com/document/managing-products/product-editor-settings/#inventory-section">WooCommerce inventory settings</a>
+</footer>
+</main>
+<script id="worked-outcomes" type="application/json">{"tracked_merchant_stock":{"outcome":"updated","quantity":4,"status":"instock","backorders":"no","saves":1,"title":"Field Notes for Winter, Revised Edition"},"tracked_feed_stock":{"outcome":"blocked: numeric stock","quantity":4,"status":"instock","backorders":"no","saves":0,"title":"Field Notes for Winter"},"untracked_feed_stock":{"outcome":"updated","quantity":null,"status":"onbackorder","backorders":"notify","saves":1,"title":"Field Notes for Winter, Revised Edition"}}</script>
+<script>
+const cases = JSON.parse(document.querySelector('#worked-outcomes').textContent);
+const form = document.querySelector('#scenario');
+const results = document.querySelector('#results');
+const current = cases.tracked_feed_stock;
+const supplier = cases.tracked_merchant_stock;
+const scenarios = {
+  tracked_merchant_stock: {
+    heading: 'The title changes. Four copies stay in stock.',
+    explanation: 'The feed can update the title. Merchant ownership leaves stock status out of the list of changes even though the supplier summary still reports a backorder.'
+  },
+  tracked_feed_stock: {
+    heading: 'The update is blocked. Four copies stay in stock.',
+    explanation: 'The existing product tracks a numeric quantity. This worked case blocks the product update when the feed owns stock status. The old title and inventory remain.'
+  },
+  untracked_feed_stock: {
+    heading: 'The title and stock status change.',
+    explanation: 'The product does not track a quantity. The feed can set its stock status to On back order. The feed supplies no numeric count.'
+  }
+};
+const fill = (id,value) => { document.getElementById(id).textContent = value; };
+const countText = quantity => quantity === null ? 'Quantity not tracked' : `${quantity} copies`;
+const choice = () => new FormData(form).get('inventory');
+fill('supplier-title',supplier.title);
+fill('current-title',current.title);
+form.addEventListener('change',() => {
+  fill('current-quantity',countText(cases[choice()].quantity));
+  results.hidden = true;
+});
+form.addEventListener('submit',event => {
+  event.preventDefault();
+  const selected = choice();
+  const result = cases[selected];
+  const scenario = scenarios[selected];
+  fill('outcome',scenario.heading);
+  fill('explanation',scenario.explanation);
+  fill('final-title',result.title);
+  fill('final-status',result.status === 'onbackorder' ? 'On back order' : 'In stock');
+  fill('final-quantity',countText(result.quantity));
+  fill('final-backorder',result.backorders === 'notify' ? 'Allow, but notify' : 'Do not allow');
+  fill('final-saves',result.saves);
+  results.hidden = false;
+});
+</script>
+</body>
+</html>
