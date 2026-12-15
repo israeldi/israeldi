@@ -15,3 +15,5 @@ I checked the two input hashes against the original ArchiveProof receipt, then c
 The visual comparison answers whether the rendered pixels match at those settings. The rule report answers whether the source PDF meets the chosen archival profile. Check which profile your recipient expects and review the source files as part of the same handoff. [Library of Congress PDF/A-2b profile](https://www.loc.gov/preservation/digital/formats/fdd/fdd000322.shtml) · [veraPDF profile selection](https://docs.verapdf.org/cli/validation/)
 
 [Read the ArchiveProof guide](https://israeldi.github.io/archiveproof/) · [Inspect the published source PDFs, receipt, and reports](https://github.com/israeldi/flamingo-api-examples/tree/4492b59dc951cc82ee9cc7018f7bd8e139ee6cdf/archiveproof)
+
+[Continue with one failed rule in each of two PDFs](equal-failure-counts.md) to see why the rule identity matters when the counts are equal.

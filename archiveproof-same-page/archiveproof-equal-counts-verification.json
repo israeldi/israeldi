@@ -1,0 +1,78 @@
+{
+  "engine": "veraPDF 1.30.3",
+  "validation_profile": "PDF/A-2b",
+  "validation_executor": "Codex ran local veraPDF CLI. The new sample was not sent to the hosted API.",
+  "pdf_c_generation": "In the pinned passing fixture, changed only the length-preserving XMP PDF/A part declaration from 2 to 3.",
+  "files": {
+    "A": {
+      "source": "https://raw.githubusercontent.com/israeldi/flamingo-api-examples/4492b59dc951cc82ee9cc7018f7bd8e139ee6cdf/archiveproof/archive-before.pdf",
+      "sha256": "5c3eb511e4ea5d13378498cb0a568330a60d28eebc9804970ae7feb7d30cabe6",
+      "bytes": 23523,
+      "fresh_verapdf": {
+        "status": "true",
+        "summary": {
+          "passedRules": "144",
+          "failedRules": "0",
+          "passedChecks": "829",
+          "failedChecks": "0"
+        },
+        "rules": []
+      },
+      "local_raw_report_sha256": "dfff9b7df4e5e163063bc5965f84ffc5cbdc40169b3c02a297479c517ae3c429"
+    },
+    "B": {
+      "source": "https://raw.githubusercontent.com/israeldi/flamingo-api-examples/4492b59dc951cc82ee9cc7018f7bd8e139ee6cdf/archiveproof/archive-after.pdf",
+      "sha256": "d36a7a11971f3e53c9adca6adc93120f48269757c370d5354df40712e1f55390",
+      "bytes": 22800,
+      "fresh_verapdf": {
+        "status": "false",
+        "summary": {
+          "passedRules": "143",
+          "failedRules": "1",
+          "passedChecks": "789",
+          "failedChecks": "1"
+        },
+        "rules": [
+          {
+            "specification": "ISO 19005-2:2011",
+            "clause": "6.6.2.1",
+            "testNumber": "1",
+            "failedChecks": "1"
+          }
+        ]
+      },
+      "local_raw_report_sha256": "2d3be780a5a22c777ef83723b04f92b09394f47293b5980e3fd37d0ec1f0f166"
+    },
+    "C": {
+      "source": "archiveproof-wrong-pdfa-part.pdf",
+      "sha256": "75ffa426ee62f5e83a7d1bc63af7f524aa511686680fadb4bf51f9c243008d11",
+      "bytes": 23523,
+      "fresh_verapdf": {
+        "status": "false",
+        "summary": {
+          "passedRules": "143",
+          "failedRules": "1",
+          "passedChecks": "828",
+          "failedChecks": "1"
+        },
+        "rules": [
+          {
+            "specification": "ISO 19005-2:2011",
+            "clause": "6.6.4",
+            "testNumber": "2",
+            "failedChecks": "1"
+          }
+        ]
+      },
+      "local_raw_report_sha256": "46841fb38d39489b67aae78aa23f46a3e000ae994e383a8c172fab8ac2e1e8bd"
+    }
+  },
+  "visual_compare_b_to_c": {
+    "page": 1,
+    "dpi": 110,
+    "width": 910,
+    "height": 1287,
+    "different_pixels": 0,
+    "matching_rgb_sha256": "9914c785d1aeee3e00320dd4a7c8b626060bbf32024e1d0af339b92696a77ee8"
+  }
+}
