@@ -16,6 +16,8 @@
 
 [Watch the 48-second SQL cohort lesson](https://www.youtube.com/shorts/9cIiwEyw29U): why a user who returned can still fall outside the January 1 cohort. Fictional data, English captions, and disclosed AI assistance.
 
+[Watch both lessons in the Python and SQL Practice playlist](https://www.youtube.com/playlist?list=PLEGUnxBBDkmI).
+
 ## Review invoice and payment spreadsheets — US$9 minimum once
 
 [Reconcile](https://reconcile-spreadsheet-review.idiego612.chatgpt.site/) compares two selected tables that share exact reference IDs. Import supported Excel (.xlsx) workbooks, delimited text such as CSV/TSV, or pasted tables. Review matches, missing records, amount or currency differences, duplicate references and invalid values; inspect the original source rows and export a review report.
