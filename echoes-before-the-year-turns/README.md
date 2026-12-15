@@ -1,5 +1,7 @@
 # Before the Year Turns
 
+[Open the listening guide](https://israeldi.github.io/echoes-of-eden/before-the-year-turns/)
+
 ![A lantern on a stone ledge overlooking a lake at dawn](cover.jpg)
 
 Three Scripture readings for what’s unfinished, what you need today, and what you fear about the year ahead. Choose a passage to read, or listen from the start of its chapter. Each audio link opens the existing Echoes of Eden player at the appropriate chapter.

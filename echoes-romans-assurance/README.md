@@ -13,3 +13,5 @@ Paul names trouble, hunger, danger, and death in a passage about God’s love. H
 ## Keep listening
 
 [Start the chapter in the complete Romans recording](https://israeldi.github.io/echoes-of-eden/listen-to-romans/?t=1914) · [Find another passage in the Echoes reading index](https://israeldi.github.io/echoes-of-eden/bible-reading-index/)
+
+[Read this passage in the year-end guide](https://israeldi.github.io/echoes-of-eden/before-the-year-turns/#assurance) for a short reflection on facing the coming year.

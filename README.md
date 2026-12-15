@@ -170,7 +170,7 @@ Generative AI contributed draft language, revisions and the cover illustration. 
 
 ## Echoes of Eden
 
-[Before the Year Turns](echoes-before-the-year-turns) offers three Scripture readings and direct chapter listening links for the end of the year.
+[Before the Year Turns](https://israeldi.github.io/echoes-of-eden/before-the-year-turns/) offers three Scripture readings and direct chapter listening links for the end of the year.
 
 Listen to Bible readings and Christ-centered reflections in the [Echoes of Eden collection](https://israeldi.github.io/echoes-of-eden/). The [Gospel of John listening guide](https://israeldi.github.io/echoes-of-eden/john-chapter-readings/) organizes ten recordings in passage order.
 

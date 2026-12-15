@@ -33,3 +33,5 @@ John opens before Bethlehem, with the Word already with God and himself God. The
 **For conversation.** How does John’s description of Jesus change the way you hear the story of his birth?
 
 [Explore more Echoes of Eden Bible readings](https://israeldi.github.io/echoes-of-eden/)
+
+[Choose a reading for the end of the year](https://israeldi.github.io/echoes-of-eden/before-the-year-turns/) when you are ready to continue.
