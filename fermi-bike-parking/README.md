@@ -4,6 +4,8 @@ A library gets about 80 visitors per hour during a busy period. Suppose 20% arri
 
 Take a minute to estimate before opening the solution. Keep the units in your calculation.
 
+[Play the 20-second classroom teaser](https://israeldi.github.io/quantlab/fermi/bike-parking/library-bike-parking-teaser.mp4) · [Run the free bike-parking exercise](https://israeldi.github.io/quantlab/fermi/bike-parking/)
+
 <details>
 <summary>Check the worked solution</summary>
 
