@@ -146,7 +146,7 @@ A pretend kitchen for iPhone and iPad. Chop, cook, and serve with Nib and Mira. 
 
 ## Kerf & Keep
 
-Practice planning rectangular cuts from the sheet stock you have. [Try the offcut sizing challenge](https://israeldi.github.io/kerf-keep/offcut-fit-challenge/) and [get the free workshop starter pack](https://israeldi.github.io/kerf-keep/downloads/starter-pack/).
+Practice planning rectangular cuts from the sheet stock you have. [Try the offcut sizing challenge](https://israeldi.github.io/kerf-keep/offcut-fit-challenge/) and [get the free workshop starter pack](https://israeldi.github.io/kerf-keep/downloads/starter-pack/). [Compare two sheet layouts with the same four panels](https://github.com/israeldi/israeldi/tree/main/kerf-keep-sheet-order-challenge).
 
 ## The Book of Fullness
 

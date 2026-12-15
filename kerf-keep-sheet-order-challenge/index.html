@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Try two orders for the same rectangular plywood parts and see why one layout uses an extra sheet.">
+  <title>Same parts, one extra sheet | Kerf &amp; Keep</title>
+  <style>
+    :root { color-scheme: light; --paper:#f5f0e7; --panel:#fffcf7; --text:#26241f; --muted:#554f45; --line:#c8b8a1; --dark:#553b2a; --soil:#e7c7a2; --light:#e8e1d5; }
+    * { box-sizing:border-box; }
+    body { margin:0; background:var(--paper); color:var(--text); font:1rem/1.5 system-ui,sans-serif; }
+    main { width:min(68rem,100%); margin:auto; padding:clamp(1.25rem,4vw,3.7rem); }
+    h1, h2, p { margin:0; }
+    h1 { font:600 clamp(2.3rem,6vw,4.3rem)/1.03 Georgia,serif; letter-spacing:-.034em; margin-top:1rem; max-width:16ch; }
+    h2 { font:600 clamp(1.42rem,4vw,2rem)/1.12 Georgia,serif; }
+    a { color:var(--dark); text-underline-offset:.16em; }
+    a:focus-visible, button:focus-visible { outline:3px solid #1a5f63; outline-offset:4px; }
+    .lede { margin-top:.85rem; color:var(--muted); max-width:62ch; }
+    .controls { display:flex; flex-wrap:wrap; gap:.75rem; margin:1.65rem 0 1.25rem; }
+    button { appearance:none; border:1px solid var(--dark); background:var(--panel); color:var(--dark); font:600 1rem/1.3 system-ui,sans-serif; min-height:44px; padding:.65rem .9rem; border-radius:.25rem; cursor:pointer; }
+    button[aria-pressed="true"] { background:var(--dark); color:#fffaf1; }
+    .result { background:var(--panel); border:1px solid var(--line); padding:clamp(.9rem,3vw,1.7rem); border-radius:.35rem; }
+    #summary p { color:var(--muted); margin-top:.45rem; }
+    .sheet { margin-top:1rem; }
+    .sheet-label { margin:0 0 .32rem; color:var(--muted); font-size:.89rem; }
+    .strip { display:flex; width:100%; height:2.1rem; border:1px solid #8c7760; background:var(--light); border-radius:.15rem; overflow:hidden; }
+    .part, .kerf { flex:0 0 auto; }
+    .part { display:grid; place-items:center; background:var(--soil); color:#32271d; font-size:.86rem; font-weight:650; white-space:nowrap; }
+    .kerf { background:#6b4d38; min-width:1px; }
+    .method { margin-top:1.65rem; max-width:70ch; }
+    .method p { color:var(--muted); margin-top:.55rem; }
+    .links { display:flex; flex-wrap:wrap; gap:.5rem 1.2rem; margin-top:1.2rem; }
+    noscript p { padding:.85rem; border:1px solid var(--line); }
+    @media (max-width:25rem) { main { padding:1rem; } .part { font-size:.73rem; } }
+  </style>
+</head>
+<body>
+  <main>
+    <a href="https://israeldi.github.io/kerf-keep/">Kerf &amp; Keep</a>
+    <h1>Same parts, one extra sheet</h1>
+    <p class="lede">Start with two 30-inch panels and two 60-inch panels. Each panel spans the 48-inch usable width. Each sheet has 96 inches of usable length, and each panel uses one 1/8-inch kerf.</p>
+    <div class="controls" role="group" aria-label="Part order">
+      <button type="button" data-order="short" aria-pressed="true">Short panels first</button>
+      <button type="button" data-order="long" aria-pressed="false">Long panels first</button>
+    </div>
+    <section class="result" aria-label="Computed sheet layout">
+      <div id="summary" aria-live="polite" aria-atomic="true">
+        <h2>Short panels first</h2>
+        <p>The first two panels share a sheet, leaving too little room for either long panel.</p>
+      </div>
+      <div id="sheets"></div>
+      <noscript><p>Short first uses three sheets and leaves 107.5 inches of combined unused length. Long first uses two and leaves 11.5 inches, with a 60-inch panel and a 30-inch panel on each sheet.</p></noscript>
+    </section>
+    <section class="method">
+      <h2>What changed?</h2>
+      <p>Both layouts use the same rule. Place each panel on the first sheet that has room for its length and kerf. Open a new sheet only when no existing sheet has space. With long panels first, each 30-inch panel can join a 60-inch panel.</p>
+      <p>This one-direction example holds width, rotation, material and grain fixed. Compare whole layouts before ordering sheet stock. For a real job, use the measured usable dimensions after trim and account for its actual kerf, grain and defects.</p>
+      <div class="links">
+        <a href="https://israeldi.github.io/kerf-keep/offcut-fit-challenge/">Try the offcut sizing challenge</a>
+        <a href="https://israeldi.github.io/kerf-keep/downloads/starter-pack/">Get the free workshop starter pack</a>
+      </div>
+    </section>
+  </main>
+<script>
+"use strict";
+
+// Integer eighths keep the cut costs and residual lengths exact.
+const eighthsPerInch = 8;
+const sheetLength = 96 * eighthsPerInch;
+const kerf = 1;
+const panelLengths = [30, 30, 60, 60].map(length => length * eighthsPerInch);
+const buttons = [...document.querySelectorAll("[data-order]")];
+const summary = document.querySelector("#summary");
+const sheetsView = document.querySelector("#sheets");
+
+function formatInches(eighths) {
+  return (eighths / eighthsPerInch).toString();
+}
+
+function pack(panels) {
+  const sheets = [];
+  for (const panel of panels) {
+    const required = panel + kerf;
+    let sheet = sheets.find(candidate => candidate.remaining >= required);
+    if (!sheet) {
+      sheet = { remaining: sheetLength, panels: [] };
+      sheets.push(sheet);
+    }
+    sheet.panels.push(panel);
+    sheet.remaining -= required;
+  }
+  return sheets;
+}
+
+function element(tag, className, text) {
+  const node = document.createElement(tag);
+  node.className = className;
+  if (text !== undefined) node.textContent = text;
+  return node;
+}
+
+function lengthBar(panel, className, label) {
+  const bar = element("span", className, label);
+  bar.style.width = `${panel / sheetLength * 100}%`;
+  return bar;
+}
+
+function render(order) {
+  const panels = [...panelLengths];
+  if (order === "long") panels.reverse();
+  const sheets = pack(panels);
+  const unused = sheets.reduce((total, sheet) => total + sheet.remaining, 0);
+  summary.replaceChildren(
+    element("h2", "", `${sheets.length} sheets needed`),
+    element("p", "", `${formatInches(unused)} inches of combined unused length after four kerfs.`),
+  );
+
+  sheetsView.replaceChildren(...sheets.map((sheet, index) => {
+    const group = element("div", "sheet");
+    const sizes = sheet.panels.map(length => `${formatInches(length)} in`);
+    const label = element("p", "sheet-label",
+      `Sheet ${index + 1} · ${sizes.join(" + ")} · ${formatInches(sheet.remaining)} in unused`);
+    const bar = element("div", "strip");
+    bar.setAttribute("aria-hidden", "true");
+    for (const panel of sheet.panels) {
+      bar.append(lengthBar(panel, "part", `${formatInches(panel)} in`));
+      bar.append(lengthBar(kerf, "kerf"));
+    }
+    group.append(label, bar);
+    return group;
+  }));
+  for (const button of buttons) {
+    button.setAttribute("aria-pressed", String(button.dataset.order === order));
+  }
+}
+
+for (const button of buttons) {
+  button.addEventListener("click", () => render(button.dataset.order));
+}
+render("short");
+</script>
+</body>
+</html>
