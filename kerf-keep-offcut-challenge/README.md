@@ -10,7 +10,7 @@ Suppose you need one 395 × 295 mm panel in 18 mm birch plywood. Grain direction
 | Large offcut | 600 × 400 mm | 18 mm birch plywood, matching grain |
 | MDF piece | 500 × 400 mm | 6 mm MDF |
 
-Which is the smallest eligible piece?
+Which is the smallest eligible piece? [Change the allowance in the interactive exercise](https://israeldi.github.io/kerf-keep/offcut-fit-challenge/).
 
 <details>
 <summary>See the fit</summary>
