@@ -164,6 +164,8 @@ For readers reflecting on work, grief, mortality and resurrection, it offers a c
 
 [Read one complete poem and commentary](https://israeldi.github.io/the-book-of-fullness/#read-one-complete-entry) · [Use the free 30-minute reading-group guide](https://the-book-of-fullness-global.idiego612.chatgpt.site/guides/en/)
 
+[Browse the language editions and reading guides](https://the-book-of-fullness-global.idiego612.chatgpt.site/#languages).
+
 [Read the free Kindle sample](https://read.amazon.com/sample/B0HRT6BVFR?clientId=share) · [View the U.S. Kindle edition on Amazon](https://www.amazon.com/dp/B0HRT6BVFR). See Amazon for current availability and price.
 
 [Conoce El libro de la plenitud en español para Kindle](https://the-book-of-fullness-global.idiego612.chatgpt.site/editions/es/) · [Mira el avance de 15 segundos](https://www.youtube.com/shorts/YRixdi1Pe58) · [Sigue el plan gratuito Siete días con Eclesiastés](https://israeldi.github.io/the-book-of-fullness/eclesiastes-en-siete-dias/) · [Consulta la ficha de la edición en The Book List](https://www.thebooklist.co/books/el-libro-de-la-plenitud-una-respuesta-poetica-a-eclesiastes-desde-la-resurreccion-1)
