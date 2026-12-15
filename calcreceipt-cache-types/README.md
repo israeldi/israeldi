@@ -2,7 +2,7 @@
 
 In this fictional workbook, two formulas display exactly the same characters. One deliberately returns the text `#REF!`. The other evaluates to a broken-reference error. A reader that compares only the displayed string will miss the difference.
 
-[Download the two-formula workbook](calcreceipt-same-text-different-type.xlsx) or [download the 22-second visual](calcreceipt-same-text-different-type.mp4).
+[Make a prediction in the browser](https://israeldi.github.io/calcreceipt/identify-the-formula-error/) · [Download the two-formula workbook](calcreceipt-same-text-different-type.xlsx) or [download the 22-second visual](calcreceipt-same-text-different-type.mp4).
 
 ## Check the saved values with Python
 

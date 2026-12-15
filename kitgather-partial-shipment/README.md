@@ -2,7 +2,7 @@
 
 An order sold four gift kits. Three already shipped. The warehouse export still says **Ordered 4**, and the **Remaining 1** field records what needs packing today.
 
-[Download the fictional orders](KitGather-Partial-Shipment-Orders.csv) · [Download the kit recipes](KitGather-Partial-Shipment-Recipes.csv)
+[Work the partial-shipment exercise in your browser](https://israeldi.github.io/kitgather/partial-shipment/) · [Download the fictional orders](KitGather-Partial-Shipment-Orders.csv) · [Download the kit recipes](KitGather-Partial-Shipment-Recipes.csv)
 
 ## Work the batch
 
