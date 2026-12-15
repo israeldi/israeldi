@@ -12,7 +12,7 @@ probe,ready
 
 The file has **five physical lines and three data records**. The first line names the columns. The gauge note contains a comma and a line break inside its quotes, so the parser reads both as part of one note. The gauge record ends on line four.
 
-[Watch the 18-second example](five-lines-three-records.mp4) · [Plain-text captions](five-lines-three-records.srt)
+[Try the free CSV worksheet](https://israeldi.github.io/practice/python-count-csv-records/) · [Watch the 18-second example](five-lines-three-records.mp4) · [Plain-text captions](five-lines-three-records.srt)
 
 ## Try it
 
