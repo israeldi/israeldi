@@ -164,6 +164,8 @@ For readers reflecting on work, grief, mortality and resurrection, it offers a c
 
 [Conoce El libro de la plenitud en español para Kindle](https://the-book-of-fullness-global.idiego612.chatgpt.site/editions/es/) · [Mira el avance de 15 segundos](https://www.youtube.com/shorts/YRixdi1Pe58) · [Sigue el plan gratuito Siete días con Eclesiastés](https://israeldi.github.io/the-book-of-fullness/eclesiastes-en-siete-dias/) · [Consulta la ficha de la edición en The Book List](https://www.thebooklist.co/books/el-libro-de-la-plenitud-una-respuesta-poetica-a-eclesiastes-desde-la-resurreccion-1)
 
+[Descarga las siete lecturas para tu calendario](https://israeldi.github.io/the-book-of-fullness/eclesiastes-en-siete-dias/calendario.html). Elige el día de inicio y abre cada lectura desde su evento.
+
 Generative AI contributed draft language, revisions and the cover illustration. Israel Diego is responsible for the final text and editorial decisions; the book includes a development disclosure.
 
 ## Echoes of Eden
