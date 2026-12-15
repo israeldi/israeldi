@@ -14,6 +14,8 @@ Gabriel tells Mary that her child will receive David’s throne and that his kin
 
 [Start with Mary’s Song (1 minute)](https://www.youtube.com/shorts/Nw2MD3brtLc)
 
+[Print a one-page reading for families and small groups](when-the-shepherds-returned/).
+
 ## Good news in Bethlehem
 
 [Luke 2:1–20](https://www.biblegateway.com/passage/?search=Luke+2%3A1-20&version=NIV) · [Listen to the full chapter on YouVersion](https://www.bible.com/audio-bible/113/LUK.2.NIVUK)
