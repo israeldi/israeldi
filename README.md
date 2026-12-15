@@ -120,7 +120,7 @@ The connectors and examples are available publicly. Processing uses your own sub
 
 A pretend kitchen for iPhone and iPad. Chop, cook, and serve with Nib and Mira. Try six ingredients for free and play offline without ads or subscriptions. An optional one-time Full Kitchen purchase unlocks all included diners and foods.
 
-[View Nib’s Little Kitchen on the App Store](https://apps.apple.com/app/apple-store/id6829138641?pt=118613426&ct=nib_github_profile&mt=8) · [See gameplay and get support](https://israeldi.github.io/nibs-little-kitchen-support/)
+[View Nib’s Little Kitchen on the App Store](https://apps.apple.com/app/apple-store/id6829138641?pt=118613426&ct=nib_github_profile&mt=8) · [See gameplay and get support](https://israeldi.github.io/nibs-little-kitchen-support/) · [Follow Nib on Instagram](https://www.instagram.com/nibslittlekitchen/)
 
 ## The Book of Fullness
 
@@ -138,4 +138,4 @@ Generative AI contributed draft language, revisions and the cover illustration. 
 
 Listen to Bible readings and Christ-centered reflections in the [Echoes of Eden collection](https://israeldi.github.io/echoes-of-eden/). The [Gospel of John listening guide](https://israeldi.github.io/echoes-of-eden/john-chapter-readings/) organizes ten recordings in passage order.
 
-[Find complete Bible books and passage readings](https://israeldi.github.io/echoes-of-eden/bible-reading-index/) · [Watch the complete-books playlist on YouTube](https://www.youtube.com/playlist?list=PLD4fQ90uAVw0) · [Browse Spotify episodes by Bible passage](https://israeldi.github.io/echoes-of-eden/spotify-episode-directory/)
+[Find complete Bible books and passage readings](https://israeldi.github.io/echoes-of-eden/bible-reading-index/) · [Watch the complete-books playlist on YouTube](https://www.youtube.com/playlist?list=PLD4fQ90uAVw0) · [Browse Spotify episodes by Bible passage](https://israeldi.github.io/echoes-of-eden/spotify-episode-directory/) · [Explore Echoes clips and social channels](https://israeldi.github.io/echoes-of-eden/social-clips/)
