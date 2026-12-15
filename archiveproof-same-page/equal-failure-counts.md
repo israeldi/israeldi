@@ -7,7 +7,7 @@ Both fictional PDFs below fail PDF/A-2b with one failed rule and one failed chec
 | [PDF B](https://raw.githubusercontent.com/israeldi/flamingo-api-examples/4492b59dc951cc82ee9cc7018f7bd8e139ee6cdf/archiveproof/archive-after.pdf) | ISO 19005-2:2011, clause 6.6.2.1, test 1 | The PDF catalogue is missing the required XMP metadata stream. |
 | [PDF C](archiveproof-wrong-pdfa-part.pdf) | ISO 19005-2:2011, clause 6.6.4, test 2 | The document's XMP declares PDF/A part 3. The test requires part 2. |
 
-PDF C changes one metadata character in the original passing sample. Its page contents are identical. The table reports a fresh local run with veraPDF 1.30.3, separate from the recorded ArchiveProof API comparison shown in the interactive exercise. [Verify the file hashes and results](archiveproof-equal-counts-verification.json)
+PDF C changes one metadata character in the original passing sample. The printed sentence about losing XMP still describes PDF B. PDF C retains its XMP and declares the wrong part. The table reports a fresh local run with veraPDF 1.30.3, separate from the recorded ArchiveProof API comparison shown in the interactive exercise. [Verify the file hashes and results](archiveproof-equal-counts-verification.json)
 
 ## Reproduce the check
 
