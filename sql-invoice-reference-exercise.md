@@ -11,6 +11,8 @@ Suppose you compare two small USD exports at month end. The invoice total and pa
 
 **Try it first.** Write down the reference you would expect to see only in the invoice file. Then ask how you would find the payment with no invoice reference on the other side.
 
+[Watch or download the 31-second visual walkthrough](assets/sql/invoice-reference-walkthrough.mp4). The tables and query below cover the same fictional example.
+
 ## Keep every reference in the comparison
 
 The query groups each source on its own, takes the union of keys, and left joins both summaries to that key list. Grouping first prevents repeated IDs from multiplying rows across the join. Integer cents avoid a floating-point money comparison in this example.
