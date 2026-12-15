@@ -14,6 +14,8 @@ AI assistance was used in developing the workbook and preparing this guide.
 
 [Open the free activity and publisher tools](https://israeldi.github.io/practice/share-python-sets/) for a live preview, copyable webpage embed, and plain-link or newsletter copy. Learners can check predictions without signing up, then open the complete Python lesson and notebook.
 
+[See the illustrated Python sets example](assets/python-sets-count-unique-buyers.png) for a quick preview of how duplicate payment rows become one recorded buyer.
+
 An optional public source label distinguishes direct workbook campaign links. It is **not an affiliate link** and does not create commission eligibility. Follow the application and issued-link instructions below for the existing affiliate program.
 
 ### Facilitate a 20–25 minute practice session
