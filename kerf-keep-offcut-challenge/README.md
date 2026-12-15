@@ -4,8 +4,6 @@
 
 Suppose you need one 395 × 295 mm panel in 18 mm birch plywood. Grain direction stays fixed. For this exercise, allow 10 mm total extra in each dimension.
 
-[Open the interactive offcut sizing challenge](https://israeldi.github.io/kerf-keep/offcut-fit-challenge/). Use the slider to see which offcut fits as the allowance changes.
-
 | Candidate | Size | Stock |
 | --- | --- | --- |
 | Small offcut | 400 × 300 mm | 18 mm birch plywood, matching grain |
