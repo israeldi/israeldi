@@ -134,6 +134,8 @@ The connectors and examples are available publicly. Processing uses your own sub
 
 A pretend kitchen for iPhone and iPad. Chop, cook, and serve with Nib and Mira. Try six ingredients for free and play offline without ads or subscriptions. An optional one-time Full Kitchen purchase unlocks all included diners and foods.
 
+[Print a pretend-kitchen menu](https://github.com/israeldi/israeldi/tree/main/nib-little-menu-activity) and draw two dishes for Nib and Mira.
+
 [View Nib’s Little Kitchen on the App Store](https://apps.apple.com/app/apple-store/id6829138641?pt=118613426&ct=nib_github_profile&mt=8) · [Watch Mira taste the carrot](https://israeldi.github.io/nibs-little-kitchen-support/gameplay.html?t=19) · [See the game site and support](https://israeldi.github.io/nibs-little-kitchen-support/) · [Get the press kit and vertical gameplay clip](https://israeldi.github.io/nibs-little-kitchen-support/press.html) · [Follow Nib on Instagram](https://www.instagram.com/nibslittlekitchen/)
 [![Watch the phone preview. Gameplay shows a carrot being cut, cooked, and served to Mira.](assets/nib/carrot-gameplay-preview.webp)](https://israeldi.github.io/nibs-little-kitchen-support/gameplay.html#phone-preview)
 
