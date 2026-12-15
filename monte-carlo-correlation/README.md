@@ -4,6 +4,8 @@ Two fictional assets each have a daily standard deviation of 2%. The portfolio w
 
 ![The simulated middle 80 percent of one-day returns is wider at correlation 0.8 than at correlation 0.0.](monte-carlo-correlation-intervals.png)
 
+Run the exercise in [Google Colab](https://colab.research.google.com/github/israeldi/israeldi/blob/main/monte-carlo-correlation/monte-carlo-correlation.ipynb) or [download the Jupyter notebook](monte-carlo-correlation.ipynb). The notebook includes the same standard-library script and its expected output.
+
 [Download the Python example](monte-carlo-correlation-demo.py) and run `python3 monte-carlo-correlation-demo.py`. The script uses the Python standard library and generates 10,000 one-day outcomes. [Download the 23-second visual](monte-carlo-correlation.mp4).
 
 ## Compare the two runs
