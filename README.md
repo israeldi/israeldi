@@ -112,7 +112,7 @@ I maintain six focused APIs with runnable examples and fictional samples:
 | Your workflow | Start here |
 | --- | --- |
 | Export supported Access MDB/ACCDB tables to CSV or typed JSON | [Access File Extractor](https://rapidapi.com/IsraelDiego/api/access-file-extractor) |
-| Optimize PNG/JPEG assets inside an HTML5 advertising ZIP | [CreativePack](https://rapidapi.com/IsraelDiego/api/creativepack) |
+| Optimize PNG/JPEG assets inside an HTML5 advertising ZIP | [CreativePack](https://rapidapi.com/IsraelDiego/api/creativepack) · [Triage a font-heavy ZIP](https://github.com/israeldi/israeldi/tree/main/creativepack-font-heavy-zip-handoff) |
 | Add a visible buyer watermark while retaining supported PDF size layers | [PatternCopy PDF](https://rapidapi.com/IsraelDiego/api/patterncopy-pdf) |
 | Preview supported ONIX book updates before applying them in WooCommerce | [ShelfRelay ONIX](https://rapidapi.com/IsraelDiego/api/shelfrelay-onix) · [Try the stock preview challenge](https://israeldi.github.io/shelfrelay-stock-preview-challenge/) |
 | Recalculate supported XLSX formula caches and inspect preservation findings | [CalcReceipt](https://rapidapi.com/IsraelDiego/api/calcreceipt) · [Free workbook and Python check](https://github.com/israeldi/israeldi/blob/main/calcreceipt-cache-types/README.md) |
