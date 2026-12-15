@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Would This Model Work on a New Machine? | Run Base R in Your Browser</title>
+  <meta name="description" content="Run three train and test splits on the same fictional readings. Compare shared machine IDs, test readings outside the training range, and mean absolute error.">
+  <link rel="canonical" href="https://israeldi.github.io/r-tutorials/run-grouped-splits-in-r/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="One minute of error. Would the model work on a new machine?">
+  <meta property="og:description" content="Run three different splits on an example with six machines and two readings per machine.">
+  <meta property="og:url" content="https://israeldi.github.io/r-tutorials/run-grouped-splits-in-r/">
+  <meta property="og:image" content="https://israeldi.github.io/r-tutorials/run-grouped-splits-in-r/share.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Six machines each have one training reading and one test reading, leaving all six machine IDs shared.">
+  <meta name="twitter:card" content="summary_large_image">
+  <style>
+    :root{color-scheme:light;--paper:#f3f6f9;--ink:#152b3d;--sub:#4a5c6a;--navy:#17364e;--line:#ccd9e5;--train:#d5e7f8;--test:#f8e4c4;--accent:#345974}
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--paper);color:var(--ink);font:1rem/1.6 system-ui,sans-serif}
+    main{max-width:68rem;margin:auto;padding:1.75rem clamp(1rem,4.6vw,3rem) 3rem}
+    a{color:#23587d;text-underline-offset:.2em}
+    :focus-visible{outline:3px solid #a15a1e;outline-offset:3px}
+    nav{display:flex;align-items:center;flex-wrap:wrap;gap:.5rem 1.2rem;margin-bottom:1.35rem}
+    nav a{font-weight:650}
+    header{background:var(--navy);color:#fff;padding:clamp(1.45rem,5vw,3.25rem);border-radius:1.3rem}
+    h1,h2{font-family:Georgia,serif;line-height:1.04;letter-spacing:-.04em}
+    h1{font-size:clamp(2.65rem,7.7vw,5.3rem);max-width:13ch;margin:0}
+    header p{color:#dceaf4;max-width:49ch;font-size:clamp(1.02rem,2vw,1.25rem);margin:1rem 0 0}
+    h2{font-size:clamp(1.8rem,4vw,2.7rem);margin:0 0 .8rem}
+    p{margin:.65rem 0}
+    .card,details{border:1px solid var(--line);border-radius:1rem;background:#fff;padding:clamp(1rem,3vw,1.5rem);margin-top:1rem}
+    .controls{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.08fr);gap:1.4rem}
+    fieldset{border:0;margin:0;padding:0;min-width:0}
+    legend{font-weight:750;margin-bottom:.35rem}
+    label{display:flex;align-items:flex-start;gap:.65rem;padding:.55rem 0;cursor:pointer}
+    label span{display:block}
+    input[type="radio"]{accent-color:var(--navy);width:1.1rem;height:1.1rem;margin:.28rem 0;flex:none}
+    .note{color:var(--sub);font-size:.93rem}
+    .machines{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.55rem;list-style:none;padding:0;margin:.35rem 0 0}
+    .machines li{padding:.45rem .6rem;border:1px solid var(--line);border-radius:.6rem}
+    .machine-name{display:block;font-weight:750;margin-bottom:.4rem}
+    .readings{display:flex;flex-wrap:wrap;gap:.2rem}
+    .reading{display:inline-block;padding:.08rem .3rem;border-radius:.28rem;font-size:.77rem;font-weight:700}
+    .train{background:var(--train)}
+    .test{background:var(--test)}
+    button{background:var(--navy);color:#fff;border:1px solid var(--navy);border-radius:.45rem;padding:.62rem 1.1rem;font:inherit;font-weight:750;cursor:pointer}
+    button:disabled{cursor:progress;background:#526f84;border-color:#526f84}
+    .actions{display:flex;align-items:center;gap:.75rem 1.05rem;flex-wrap:wrap;margin-top:1rem}
+    .actions p{flex-basis:100%;margin:0}
+    .numbers{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.75rem;margin:0}
+    .numbers div{background:#f0f6fa;border-radius:.7rem;padding:.7rem}
+    .numbers dt{font-size:.93rem;margin-bottom:.35rem;color:var(--sub)}
+    .numbers dd{margin:0;font-size:clamp(1.1rem,3.2vw,1.7rem);line-height:1.15;font-weight:780;overflow-wrap:anywhere}
+    summary{font-weight:750;cursor:pointer}
+    table{border-collapse:collapse;width:100%;font-size:.95rem;table-layout:fixed}
+    th,td{border-bottom:1px solid var(--line);padding:.55rem .35rem;text-align:left;overflow-wrap:anywhere}
+    th:first-child{width:32%}
+    .later{margin-top:1.65rem}
+    [hidden]{display:none}
+    @media(max-width:46rem){.controls{grid-template-columns:1fr;gap:1rem}.numbers{gap:.42rem}.numbers div{padding:.54rem}.numbers dt{font-size:.8rem}}
+    @media(max-width:22rem){.machines{grid-template-columns:repeat(2,minmax(0,1fr))}}
+  </style>
+</head>
+<body>
+<main>
+  <nav aria-label="R lessons">
+    <a href="https://israeldi.github.io/r-tutorials/">R tutorials</a>
+    <a href="https://israeldi.github.io/r-tutorials/split-repeated-measurements-by-group/">Original grouped-split lesson</a>
+  </nav>
+  <header>
+    <h1>Would this model work on a new machine?</h1>
+    <p>Six fictional machines. Two readings each. Choose which readings the model can see before it predicts repair time.</p>
+  </header>
+  <section class="card" aria-labelledby="choose">
+    <h2 id="choose">Choose a split</h2>
+    <div class="controls">
+      <fieldset id="split-control">
+        <legend>Which readings go into testing?</legend>
+        <label><input type="radio" name="split" value="rows" checked><span><strong>One reading from each machine</strong><span class="note">Train and test both include all six machines.</span></span></label>
+        <label><input type="radio" name="split" value="upper"><span><strong>Three machines at the top of the range</strong><span class="note">Hold out M4, M5, and M6.</span></span></label>
+        <label><input type="radio" name="split" value="interior"><span><strong>Three machines inside the range</strong><span class="note">Hold out M2, M3, and M5.</span></span></label>
+      </fieldset>
+      <div>
+        <strong>Two readings per machine</strong>
+        <ul class="machines" id="machine-list" aria-label="Reading assignment"></ul>
+      </div>
+    </div>
+    <div class="actions">
+      <button type="button" id="run" hidden>Run base R</button>
+      <a href="R-Split-New-Machines.R" download>Download the R script</a>
+      <p class="note" id="run-status" role="status">The first run downloads the R engine. The example then runs in your browser.</p>
+      <noscript><p>JavaScript enables browser execution. The download and checked results are available below.</p></noscript>
+    </div>
+  </section>
+  <section class="card" id="result" aria-labelledby="result-heading" hidden>
+    <h2 id="result-heading">Base R result</h2>
+    <dl class="numbers">
+      <div><dt>Machines in both sets</dt><dd id="shared"></dd></div>
+      <div><dt>Test readings outside the training range</dt><dd id="outside"></dd></div>
+      <div><dt>Mean absolute error</dt><dd id="mae"></dd></div>
+    </dl>
+    <p id="interpretation"></p>
+  </section>
+  <details id="reference">
+    <summary>Show the checked results for all three splits</summary>
+    <p>Every split uses six training and six test readings. The same one-nearest-neighbor rule predicts repair time in each case.</p>
+    <table>
+      <thead><tr><th scope="col">Split</th><th scope="col">Shared machines</th><th scope="col">Outside range</th><th scope="col">MAE (min)</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">By row</th><td>6</td><td>1</td><td>1.00</td></tr>
+        <tr><th scope="row">Whole machines, upper range</th><td>0</td><td>6</td><td>30.83</td></tr>
+        <tr><th scope="row">Whole machines, inside range</th><td>0</td><td>0</td><td>29.67</td></tr>
+      </tbody>
+    </table>
+  </details>
+  <section class="later" aria-labelledby="explain">
+    <h2 id="explain">What changed?</h2>
+    <p>The row split tests another reading from each familiar machine. Both grouped splits test unseen machines, but the upper-range split also asks the model to handle vibrations beyond its training range. The three errors describe different test sets. Check group overlap and feature coverage separately.</p>
+    <p><a href="https://israeldi.github.io/r-tutorials/split-repeated-measurements-by-group/">Read the grouped-split walkthrough</a> · <a href="https://israeldi.github.io/statistical-learning-in-r/">See the Statistical Learning in R workbook and sample</a></p>
+  </section>
+</main>
+<script type="module">
+  const runtimeURL = "https://webr.r-wasm.org/v0.6.1/webr.mjs";
+  const footnotes = {
+    rows: "Each test machine has another reading in training. One test vibration is beyond the training range.",
+    upper: "The test machines are new to the model. All six test vibrations are beyond the training range.",
+    interior: "The test machines are new to the model, and all six vibrations are within the training range."
+  };
+  const groupedTests = {rows: [], upper: [4, 5, 6], interior: [2, 3, 5]};
+  const controls = document.getElementById("split-control");
+  const machines = document.getElementById("machine-list");
+  const run = document.getElementById("run");
+  const status = document.getElementById("run-status");
+  const result = document.getElementById("result");
+  let runtime;
+
+  function drawPlan() {
+    const split = controls.querySelector("input:checked").value;
+    const cards = [];
+    for (let machine = 1; machine <= 6; machine++) {
+      const card = document.createElement("li");
+      const name = document.createElement("span");
+      name.className = "machine-name";
+      name.textContent = "M" + machine;
+      const readings = document.createElement("div");
+      readings.className = "readings";
+      for (let reading = 1; reading <= 2; reading++) {
+        const isTest = split === "rows" ? reading === 2 : groupedTests[split].includes(machine);
+        const chip = document.createElement("span");
+        chip.className = isTest ? "reading test" : "reading train";
+        chip.textContent = isTest ? "Test" : "Train";
+        readings.append(chip);
+      }
+      card.append(name, readings);
+      cards.push(card);
+    }
+    machines.replaceChildren(...cards);
+    result.hidden = true;
+  }
+
+  async function loadRuntime() {
+    let timer;
+    let engine;
+    let expired = false;
+    const initialize = async () => {
+      const [library, response] = await Promise.all([
+        import(runtimeURL), fetch("R-Split-New-Machines.R")
+      ]);
+      if (expired || !response.ok) throw new Error("Base R source unavailable");
+      const source = await response.text();
+      if (expired) throw new Error("Base R startup expired");
+      engine = new library.WebR({channelType: library.ChannelType.PostMessage});
+      await engine.init();
+      await engine.evalRVoid(source);
+      return engine;
+    };
+    try {
+      return await Promise.race([
+        initialize(),
+        new Promise((_, reject) => {
+          timer = setTimeout(() => reject(new Error("Base R startup expired")), 35000);
+        })
+      ]);
+    } catch (error) {
+      expired = true;
+      engine?.close();
+      throw error;
+    } finally {
+      clearTimeout(timer);
+    }
+  }
+
+  run.addEventListener("click", async () => {
+    const split = controls.querySelector("input:checked").value;
+    if (!Object.hasOwn(groupedTests, split)) return;
+    run.disabled = true;
+    controls.disabled = true;
+    result.hidden = true;
+    status.textContent = runtime ? "Running the chosen split…" : "Loading the R engine and running the chosen split…";
+    try {
+      runtime ??= await loadRuntime();
+      const [shared, outside, total, mae] = await runtime.evalRRaw(
+        "evaluate_split(" + JSON.stringify(split) + ")", "number[]"
+      );
+      document.getElementById("shared").textContent = shared;
+      document.getElementById("outside").textContent = outside + " of " + total;
+      document.getElementById("mae").textContent = mae.toFixed(2) + " min";
+      document.getElementById("interpretation").textContent = footnotes[split];
+      result.hidden = false;
+      status.textContent = "Result ready. " + shared + " shared machines, " + outside + " outside the range, " + mae.toFixed(2) + " minutes MAE.";
+    } catch (error) {
+      runtime?.close();
+      runtime = undefined;
+      status.textContent = "The R engine didn’t finish. Try again, see the checked results below, or download the R script.";
+    } finally {
+      run.disabled = false;
+      controls.disabled = false;
+    }
+  });
+
+  controls.addEventListener("change", () => {
+    drawPlan();
+    status.textContent = runtime ? "Ready to run this split." : "The first run downloads the R engine. The example then runs in your browser.";
+  });
+  drawPlan();
+  run.hidden = false;
+</script>
+</body>
+</html>
