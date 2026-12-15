@@ -83,6 +83,12 @@ The corrected Data Science & ML Interview Masterpack includes a 46-page PDF and 
 
 [See the $79 Masterpack and its contents](https://diego612.gumroad.com/l/rhbce?utm_source=github&utm_medium=organic&utm_campaign=ds-ml-interview-masterpack). The December 6, 2026 correction restores complete code and clarifies evaluation and sample-size examples. AI assisted preparation and review.
 
+## Work through a freelance quote
+
+[Try the free quote calculator](https://israeldi.github.io/freelance-quote-preview/) with a fictional landing-page project. Change the hours, rate, and deposit to see how the fee and remaining balance change.
+
+[Read the spreadsheet walkthrough](https://israeldi.github.io/freelance-rate-proposal-calculator/) · [See the optional paid Freelance Rate and Proposal Calculator Toolkit](https://diego612.gumroad.com/l/ekzcyt?utm_source=github&utm_medium=organic&utm_campaign=freelance-quote-preview)
+
 ## Repeatable CSV reports for your business
 
 If you rebuild the same report after each CSV export, I offer a repeatable reporting workflow with validation and a separate view of records that need attention.
