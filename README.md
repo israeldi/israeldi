@@ -110,7 +110,7 @@ I maintain six focused APIs with runnable examples and fictional samples:
 | Add a visible buyer watermark while retaining supported PDF size layers | [PatternCopy PDF](https://rapidapi.com/IsraelDiego/api/patterncopy-pdf) |
 | Preview supported ONIX book updates before applying them in WooCommerce | [ShelfRelay ONIX](https://rapidapi.com/IsraelDiego/api/shelfrelay-onix) |
 | Recalculate supported XLSX formula caches and inspect preservation findings | [CalcReceipt](https://rapidapi.com/IsraelDiego/api/calcreceipt) · [Free workbook and Python check](https://github.com/israeldi/israeldi/blob/main/calcreceipt-cache-types/README.md) |
-| Check an explicit PDF/A profile and compare before/after failing rules | [ArchiveProof](https://rapidapi.com/IsraelDiego/api/archiveproof) |
+| Check an explicit PDF/A profile and compare before/after failing rules | [ArchiveProof](https://rapidapi.com/IsraelDiego/api/archiveproof) · [Try the same-page PDF/A exercise](https://github.com/israeldi/israeldi/tree/main/archiveproof-same-page) |
 
 The [Flamingo File API operations guide](https://israeldi.github.io/flamingo-api-operations/) covers request formats, worked examples, and output checks for all six APIs.
 
