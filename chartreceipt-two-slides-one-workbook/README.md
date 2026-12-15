@@ -2,6 +2,8 @@
 
 Both fictional PowerPoint files show the same three order counts. Try the free ChartReceipt structure check to see what is stored behind each chart.
 
+![Two PowerPoint slides show the same three fictional order counts. The image asks which slide has an embedded Excel workbook.](chartreceipt-two-slides-share.jpg)
+
 - [Download Sample A](ChartReceipt-Native-Chart-Sample.pptx)
 - [Download Sample B](ChartReceipt-Picture-Only-Sample.pptx)
 
