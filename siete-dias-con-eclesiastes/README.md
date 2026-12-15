@@ -72,6 +72,6 @@ Pablo habla de la victoria de Cristo sobre la muerte antes de animar a la iglesi
 
 [Conocer El libro de la plenitud](https://the-book-of-fullness-global.idiego612.chatgpt.site/editions/es/)
 
-[Descargar el plan en HTML para abrirlo e imprimirlo](siete-dias-con-eclesiastes.html)
+[Abrir o descargar el plan en PDF](Siete-dias-con-Eclesiastes.pdf) · [Descargar la versión HTML](siete-dias-con-eclesiastes.html)
 
 [Descargar el video de 16 segundos del plan](siete-dias-con-eclesiastes.mp4) · [Ver la imagen para compartir](siete-dias-con-eclesiastes-avance.jpg)
