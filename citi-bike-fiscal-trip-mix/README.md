@@ -26,7 +26,7 @@ To check the currently published data, run `python3 rebuild-from-nyc-open-data.p
 
 ### Why use the June total?
 
-The August 2024 row for total trips shows `46001` in the monthly field, in thousands. The same feed’s year-to-date values rise from `4720` in July to `9320` in August, an increase of about 4.6 million. A separate city report lists **4,600,528** August trips. The chart uses the June fiscal-year totals, which match the printed annual table across all three series. [NYC Open Data source](https://data.cityofnewyork.us/City-Government/Mayor-s-Management-Report-Agency-Performance-Indic/rbed-zzin) · [NYC DOT’s monthly table](https://www.nyc.gov/html/dot/downloads/pdf/bike-share-usage-data-report-q1-2025.pdf#page=9)
+The August 2024 row for total trips shows `46001` in the monthly field, in thousands. The same feed’s year-to-date values rise from `4720` in July to `9320` in August, an increase of about 4.6 million. A separate city report lists **4,600,528** August trips. The chart uses the June fiscal-year totals, which match the printed annual table across all three series. [NYC Open Data source](https://data.cityofnewyork.us/City-Government/Mayor-s-Management-Report-Agency-Performance-Indic/rbed-zzin) · [NYC DOT’s monthly table](https://www.nyc.gov/html/dot/downloads/pdf/bike-share-usage-data-report-q1-2025.pdf#page=8)
 
 ## Try the arithmetic
 
