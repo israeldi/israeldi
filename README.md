@@ -146,6 +146,8 @@ A pretend kitchen for iPhone and iPad. Chop, cook, and serve with Nib and Mira. 
 [![Watch the phone preview. Gameplay shows a carrot being cut, cooked, and served to Mira.](assets/nib/carrot-gameplay-preview.webp)](https://israeldi.github.io/nibs-little-kitchen-support/gameplay.html#phone-preview)
 
 
+[Print Nib’s menu activity in Spanish or Brazilian Portuguese](https://github.com/israeldi/israeldi/tree/main/nib-family-menu-languages). The printables can be used without installing the game.
+
 ## Kerf & Keep
 
 Practice planning rectangular cuts from the sheet stock you have. [Try the offcut sizing challenge](https://israeldi.github.io/kerf-keep/offcut-fit-challenge/) and [get the free workshop starter pack](https://israeldi.github.io/kerf-keep/downloads/starter-pack/). [Compare two sheet layouts with the same four panels](https://github.com/israeldi/israeldi/tree/main/kerf-keep-sheet-order-challenge).
