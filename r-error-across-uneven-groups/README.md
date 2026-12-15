@@ -1,5 +1,7 @@
 # Average error per reading or per machine?
 
+[Compare both averages in your browser](https://israeldi.github.io/r-tutorials/average-error-across-groups/).
+
 Two machines were held out during training. Machine A has eight test readings, and machine B has two. A’s mean absolute error is **1** and B’s is **9**. Which error should go in your report?
 
 | Held-out machine | Test readings | Mean absolute error |
