@@ -12,4 +12,4 @@ The fictional TableNest guide asks whether a CSV file appeared. Start on the fil
 
 An opening-file answer and a matching-headings answer would be stale after the initial correction. The guide drops both and exports only the current observations. The corrected JSON from a browser download matched the public guide’s reader runtime byte for byte.
 
-[Replay the fictional guide](https://guidebranch-demo.idiego612.chatgpt.site/) · [Read the original GuideBranch coverage-check example](https://israeldi.github.io/guidebranch/)
+[Try the browser replay and compare three downloads](https://israeldi.github.io/guidebranch/replay-a-corrected-answer/) · [Replay the fictional guide](https://guidebranch-demo.idiego612.chatgpt.site/) · [Read the original GuideBranch coverage-check example](https://israeldi.github.io/guidebranch/)
