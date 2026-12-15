@@ -4,6 +4,8 @@ These two fictional PDFs look identical at the rendered page level. Can you tell
 
 ![Preview of the fictional archive handoff used by both sample PDFs](archiveproof-page-preview.png)
 
+[Open the interactive PDF/A exercise in your browser](https://israeldi.github.io/archiveproof/same-page/). Use the following steps if you want a local copy.
+
 1. Download [the interactive exercise](archiveproof-same-page.html) using GitHub’s download control and open it in your browser. The HTML contains both previews and the result reveal.
 2. Open PDF A and PDF B, then reveal their results. The exercise uses the publicly recorded ArchiveProof comparison and requires no upload or account.
 3. Save the [pixel verification record](archiveproof-pixel-verification.json) alongside the HTML if you want to open it through the exercise.
