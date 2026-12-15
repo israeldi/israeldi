@@ -18,7 +18,7 @@
 
 [Reconcile](https://reconcile-spreadsheet-review.idiego612.chatgpt.site/) compares two selected tables that share exact reference IDs. Import supported Excel (.xlsx) workbooks, delimited text such as CSV/TSV, or pasted tables. Review matches, missing records, amount or currency differences, duplicate references and invalid values; inspect the original source rows and export a review report.
 
-[Try the preloaded fictional review](https://reconcile-spreadsheet-review.idiego612.chatgpt.site/walkthrough/) · [Try Reconcile with your own files — free](https://reconcile-spreadsheet-review.idiego612.chatgpt.site/review/) · [Open the standalone trial](https://reconcile-spreadsheet-review.idiego612.chatgpt.site/try/) · [Get the full application for US$9 minimum](https://idiego612.itch.io/reconcile-csv-review/purchase)
+[Run the two-row CSV and SQL exercise](https://gist.github.com/israeldi/a8441c10ac200ed29121a7fc43e75310) · [Try the preloaded fictional review](https://reconcile-spreadsheet-review.idiego612.chatgpt.site/walkthrough/) · [Try Reconcile with your own files — free](https://reconcile-spreadsheet-review.idiego612.chatgpt.site/review/) · [Open the standalone trial](https://reconcile-spreadsheet-review.idiego612.chatgpt.site/try/) · [Get the full application for US$9 minimum](https://idiego612.itch.io/reconcile-csv-review/purchase)
 
 Files are processed locally in your desktop browser, with no runtime AI calls or subscription. The free trial allows 25 selected rows per source; the full application allows 10,000 selected rows per source. File-size, column and workbook-inspection limits are documented on the product page.
 
@@ -122,7 +122,7 @@ The connectors and examples are available publicly. Processing uses your own sub
 
 A pretend kitchen for iPhone and iPad. Chop, cook, and serve with Nib and Mira. Try six ingredients for free and play offline without ads or subscriptions. An optional one-time Full Kitchen purchase unlocks all included diners and foods.
 
-[View Nib’s Little Kitchen on the App Store](https://apps.apple.com/app/apple-store/id6829138641?pt=118613426&ct=nib_github_profile&mt=8) · [See gameplay and get support](https://israeldi.github.io/nibs-little-kitchen-support/) · [Follow Nib on Instagram](https://www.instagram.com/nibslittlekitchen/)
+[View Nib’s Little Kitchen on the App Store](https://apps.apple.com/app/apple-store/id6829138641?pt=118613426&ct=nib_github_profile&mt=8) · [See gameplay and get support](https://israeldi.github.io/nibs-little-kitchen-support/) · [Get the press kit and vertical gameplay clip](https://israeldi.github.io/nibs-little-kitchen-support/press.html) · [Follow Nib on Instagram](https://www.instagram.com/nibslittlekitchen/)
 
 ## The Book of Fullness
 
