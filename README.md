@@ -55,7 +55,7 @@ The previews use fictional inputs. See each listing for current pricing, support
 
 [Monthstack](https://diego612.gumroad.com/l/ljztne?utm_source=github&utm_medium=organic&utm_campaign=monthstack-etsy-ledger) combines supported English Etsy monthly-statement CSVs into a source-linked ledger, grouped totals, and review reports. The downloaded application processes files locally in your browser, keeps currencies separate, and preserves missing values and original source references.
 
-[Explore the interactive demonstration](https://monthstack-product-demo.idiego612.chatgpt.site/) · [Get the $29 one-time download for one Etsy shop](https://diego612.gumroad.com/l/ljztne?utm_source=github&utm_medium=organic&utm_campaign=monthstack-etsy-ledger)
+[Explore the interactive demonstration](https://monthstack-product-demo.idiego612.chatgpt.site/) · [Trace an excluded Etsy statement row](https://github.com/israeldi/israeldi/blob/main/monthstack/excluded-statement-row/README.md) · [Get the $29 one-time download for one Etsy shop](https://diego612.gumroad.com/l/ljztne?utm_source=github&utm_medium=organic&utm_campaign=monthstack-etsy-ledger)
 
 The demonstration uses fixed fictional data and accepts no uploads. Monthstack is an early-access, AI-assisted product; compatibility with current merchant statements remains unvalidated. It supports bookkeeping preparation; it does not determine tax treatment or reconcile bank accounts.
 
