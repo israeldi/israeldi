@@ -11,7 +11,14 @@ Suppose you compare two small USD exports at month end. The invoice total and pa
 
 **Try it first.** Write down the reference you would expect to see only in the invoice file. Then ask how you would find the payment with no invoice reference on the other side.
 
-[Watch or download the 31-second visual walkthrough](assets/sql/invoice-reference-walkthrough.mp4). The tables and query below cover the same fictional example.
+<details open>
+<summary>Watch the 31-second visual walkthrough</summary>
+
+![Both exports total $145. The shared invoice and payment row is $95. The two $50 rows have different references and need separate review.](assets/sql/invoice-reference-walkthrough.gif)
+
+</details>
+
+[Download the 31-second walkthrough (MP4)](assets/sql/invoice-reference-walkthrough.mp4).
 
 ## Keep every reference in the comparison
 
