@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Three Scripture passages for the turn of the year, with links to read each passage and listen from its full chapter.">
+  <title>Before the Year Turns | Echoes of Eden</title>
+  <style>
+    :root { color-scheme: light; background: #f5f1e8; color: #182431; font: 1rem/1.55 system-ui, sans-serif; }
+    * { box-sizing: border-box; }
+    body { margin: 0; }
+    .wrap { width: min(68rem, 100% - 2.5rem); margin-inline: auto; }
+    .hero { position: relative; isolation: isolate; min-height: 28rem; color: #fff9ee; background: #10223b; display: grid; align-items: end; padding: clamp(2.2rem, 7vw, 5.5rem) 0; }
+    .hero::before { content: ''; position: absolute; z-index: -1; inset: 0; background: linear-gradient(90deg, rgba(7,17,32,.90) 0%, rgba(7,17,32,.57) 50%, rgba(7,17,32,.12) 100%); }
+    .hero img { position: absolute; z-index: -2; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 72% 50%; }
+    .brand { display: inline-block; color: #ffe3aa; font-size: .89rem; letter-spacing: .045em; }
+    h1, h2 { font-family: Georgia, serif; line-height: 1.08; }
+    h1 { font-size: clamp(3.4rem, 9.7vw, 7.4rem); max-width: 12ch; margin: .2em 0 .26em; letter-spacing: -.052em; }
+    .hero p { font-size: clamp(1.05rem, 3vw, 1.22rem); margin: 0 0 1.4rem; max-width: 30rem; }
+    a { text-underline-offset: .17em; color: #334d63; }
+    a:focus-visible { outline: 3px solid #99673b; outline-offset: 4px; }
+    .hero a:focus-visible { outline-color: #ffe3aa; }
+    .begin { display: inline-flex; background: #f4ddaf; color: #1d2732; font-weight: 650; text-decoration: none; padding: .55em .95em; border-radius: .22rem; }
+    .hero a:hover, a:hover { text-decoration-thickness: .13em; }
+    main { padding: clamp(2rem, 5vw, 4rem) 0; }
+    .reading-grid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 1rem; }
+    article { scroll-margin-top: 1rem; background: #fffdf7; border: 1px solid #ddd5c7; border-top: 3px solid #ab8653; padding: clamp(1rem, 3vw, 1.65rem); display: flex; flex-direction: column; }
+    article h2 { font-size: 1.77rem; margin: 0 0 .65rem; letter-spacing: -.029em; }
+    article p { margin: 0 0 1.05rem; }
+    .listen { margin-block-start: auto; font-weight: 640; }
+    footer { padding: 1.25rem 0 2rem; border-top: 1px solid #ddd4c6; font-size: .9rem; }
+    @media (max-width: 55rem) { .reading-grid { grid-template-columns: 1fr; } }
+    @media (max-width: 38rem) {
+      .hero { min-height: 25rem; }
+      .hero::before { background: linear-gradient(90deg, rgba(7,17,32,.92) 0%, rgba(7,17,32,.62) 63%, rgba(7,17,32,.16) 100%); }
+      .hero p { max-width: 25ch; }
+    }
+    @media print {
+      :root { background: white; color: black; }
+      .hero { min-height: auto; display: block; background: white; color: black; padding: .5rem 0; }
+      .hero img, .hero::before, .begin { display: none; }
+      .brand, a { color: black; }
+      h1 { font-size: 34pt; }
+      .reading-grid { grid-template-columns: 1fr; }
+      article { break-inside: avoid; }
+    }
+  </style>
+</head>
+<body>
+<header class="hero">
+  <img src="cover.jpg" width="1536" height="1024" alt="" fetchpriority="high">
+  <div class="wrap">
+    <a href="https://israeldi.github.io/echoes-of-eden/" class="brand">Echoes of Eden</a>
+    <h1>Before the Year Turns</h1>
+    <p>Three Scripture readings for what’s unfinished, what you need today, and what you fear about the year ahead.</p>
+    <a class="begin" href="#readings">Choose a reading</a>
+  </div>
+</header>
+<main class="wrap" id="readings">
+  <div class="reading-grid">
+    <article id="unfinished" aria-labelledby="unfinished-heading">
+      <h2 id="unfinished-heading">Bring the unfinished things</h2>
+      <p><a href="https://www.biblegateway.com/passage/?search=Mark+4%3A35-41&amp;version=NIV">Mark 4:35–41</a></p>
+      <p>The disciples wake Jesus while the boat is taking on water. After the wind falls quiet, they are left asking who he is. Bring him one unfinished thing from this year. Ask for trust while you wait for an answer.</p>
+      <a class="listen" href="https://israeldi.github.io/echoes-of-eden/listen-to-mark/?t=850" aria-label="Listen from the chapter with the storm in Mark">Listen from the chapter · 5:27</a>
+    </article>
+    <article id="mercy" aria-labelledby="mercy-heading">
+      <h2 id="mercy-heading">Ask for mercy now</h2>
+      <p><a href="https://www.biblegateway.com/passage/?search=Hebrews+4%3A14-16&amp;version=NIV">Hebrews 4:14–16</a></p>
+      <p>Jesus has gone into heaven and knows our weakness. Because he is our great high priest, we can come to God for mercy and help. Tell him where you need grace today.</p>
+      <a class="listen" href="https://israeldi.github.io/echoes-of-eden/listen-to-hebrews/?t=470" aria-label="Listen from the chapter on grace in Hebrews">Listen from the chapter · 2:49</a>
+    </article>
+    <article id="assurance" aria-labelledby="assurance-heading">
+      <h2 id="assurance-heading">Remember what holds</h2>
+      <p><a href="https://www.biblegateway.com/passage/?search=Romans+8%3A31-39&amp;version=NIV">Romans 8:31–39</a></p>
+      <p>Paul names trouble and danger, and grounds his assurance in the death, resurrection and prayers of Jesus for his people. Think of one fear about the year ahead. Read slowly and notice where Paul puts his confidence.</p>
+      <a class="listen" href="https://israeldi.github.io/echoes-of-eden/listen-to-romans/?t=1914" aria-label="Listen from the chapter on assurance in Romans">Listen from the chapter · 7:03</a>
+    </article>
+  </div>
+</main>
+<footer><p class="wrap"><a href="https://israeldi.github.io/echoes-of-eden/">More Echoes of Eden readings</a></p></footer>
+</body>
+</html>
