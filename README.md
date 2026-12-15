@@ -178,7 +178,7 @@ Generative AI contributed draft language, revisions and the cover illustration. 
 
 [Before the Year Turns](https://israeldi.github.io/echoes-of-eden/before-the-year-turns/) offers three Scripture readings and direct chapter listening links for the end of the year.
 
-[From the storm to the throne of grace](https://github.com/israeldi/israeldi/tree/main/echoes-storm-to-throne-of-grace) connects three Echoes Shorts to complete chapter readings and discussion prompts.
+[Lead a 15-minute group discussion](https://github.com/israeldi/israeldi/tree/main/echoes-storm-to-throne-of-grace) using the three Echoes readings.
 
 Listen to Bible readings and Christ-centered reflections in the [Echoes of Eden collection](https://israeldi.github.io/echoes-of-eden/). The [Gospel of John listening guide](https://israeldi.github.io/echoes-of-eden/john-chapter-readings/) organizes ten recordings in passage order.
 
