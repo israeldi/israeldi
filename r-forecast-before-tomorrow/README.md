@@ -2,6 +2,8 @@
 
 The same four test days yield two very different mean absolute errors. A forecast using only the preceding two days scores **11.25 orders**. An interpolation that uses tomorrow’s actual orders scores **3.75 orders**. The second number answers a retrospective question.
 
+[Inspect which orders were available on each forecast day](https://israeldi.github.io/r-tutorials/forecast-before-tomorrow/) in the browser.
+
 ![Actual orders and the two estimates on four scored days](forecast-before-tomorrow.png)
 
 ## Compare predictions on the same days
