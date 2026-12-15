@@ -20,3 +20,5 @@ October recorded 131,562 more trips. It also had an extra day. Divide by the num
 NYC DOT reported 44,292,951 qualifying trips initiated in New York City in 2024. Divide by 366 days, then by 1,440 minutes per day, and you get **84.04 trips per minute** averaged across the year. The report covers customer trips longer than 60 seconds from public stations, assigned to a period by start time. [NYC DOT annual table](https://www.nyc.gov/html/dot/downloads/pdf/bike-share-usage-data-report-q1-2025.pdf#page=11)
 
 [Download the 12 monthly counts](citi-bike-2024-trips.csv) · [Reproduce the figure in Python](plot-citi-bike-2024-rates.py) · [Try the separate bike-parking estimation exercise](https://israeldi.github.io/quantlab/fermi/bike-parking/)
+
+[See the follow-up on the fiscal-year shift toward pedal-assist rides](../citi-bike-fiscal-trip-mix/).
