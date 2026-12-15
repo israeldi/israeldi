@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Which Offcut Fits? | Kerf &amp; Keep</title>
+<meta name="description" content="Try an offcut sizing challenge using the Kerf &amp; Keep starter pack. Compare material, thickness and usable dimensions before selecting a piece for your next job.">
+<link rel="canonical" href="https://israeldi.github.io/kerf-keep/offcut-fit-challenge/">
+<meta property="og:title" content="The offcut is bigger. Why doesn’t it fit?">
+<meta property="og:description" content="Change the extra space and see which piece of birch can be reused.">
+<meta property="og:url" content="https://israeldi.github.io/kerf-keep/offcut-fit-challenge/">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://israeldi.github.io/kerf-keep/offcut-fit-challenge/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A 395 by 295 millimetre panel is outlined inside a 400 by 300 millimetre birch offcut. The headline asks why the larger rectangle still falls short.">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+  :root{color-scheme:light;--ink:#202d24;--green:#2c523c;--muted:#4e5d51;--paper:#f7f3e8;--card:#fffcf4;--line:#d2c9b6;--dark:#203f2e;--amber:#f1d49d}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--paper);color:var(--ink);font:1rem/1.55 system-ui,sans-serif}
+  main{width:min(68rem,100%);padding:2.2rem clamp(1rem,4vw,3.5rem) 3rem;margin:auto}
+  a{color:var(--green);text-decoration-thickness:.09em;text-underline-offset:.19em}
+  :focus-visible{outline:3px solid #8a3e17;outline-offset:4px}
+  .home{display:inline-block;font-weight:700;letter-spacing:.04em;margin-bottom:1.45rem}
+  .intro{padding:clamp(1.2rem,4vw,2.8rem);border-radius:1.3rem;background:var(--dark);color:#fff8e9}
+  h1,h2{font:700 clamp(2.35rem,6vw,4.8rem)/1.02 Georgia,serif;letter-spacing:-.035em;margin:0}
+  h1{max-width:12ch}
+  h2{font-size:clamp(1.65rem,4vw,2.6rem);margin-bottom:.8rem}
+  p{margin:.75rem 0}
+  .intro p{max-width:46ch;margin-top:1.05rem;font-size:clamp(1.05rem,2.5vw,1.27rem);color:#f3eccf}
+  .scenario{margin:1.6rem 0 1.25rem;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:1rem}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:1rem;padding:1.1rem 1.25rem}
+  .card strong,.card label{display:block;font-size:1.07rem}
+  .part{display:block;font:700 clamp(1.55rem,4vw,2.45rem)/1.2 Georgia,serif;margin:.28rem 0}
+  .hint{color:var(--muted);font-size:.93rem}
+  .rangelegend{display:flex;align-items:baseline;justify-content:space-between;gap:.5rem}
+  output{font-size:1.18rem;font-weight:700;white-space:nowrap}
+  input[type="range"]{width:100%;margin:.6rem 0 .05rem;accent-color:var(--green);min-height:2rem}
+  .pieces{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.85rem}
+  .piece{background:var(--card);border:1px solid var(--line);border-radius:1rem;padding:1rem;min-height:11rem}
+  .piece h3{font-size:1.07rem;margin:.7rem 0 0}
+  .piece p{margin:.14rem 0;font-size:.95rem}
+  .board{display:grid;place-items:center;width:var(--width);aspect-ratio:var(--ratio);height:auto;min-width:4.5rem;color:#382c25;border:1px solid #806240;border-bottom:4px solid #a9774d;border-radius:.25rem;font-size:.77rem;font-weight:800;background:repeating-linear-gradient(174deg,#edce98 0,#edce98 .45em,#e8c690 .51em,#eac790 .8em)}
+  .board.mdf{background:#d9c0a1;border-color:#927a61;border-bottom-color:#91765c}
+  details{margin:1.1rem 0 1.5rem;border:1px solid var(--line);border-radius:1rem;background:var(--card);padding:1rem 1.25rem}
+  summary{font-weight:750;cursor:pointer}
+  .choice{margin:1rem 0 .2rem;font-weight:750;color:var(--green);font-size:1.18rem}
+  .verdicts{margin:.6rem 0 .35rem;padding-left:1.25rem}
+  .required{margin:.25rem 0}
+  .resources{padding-top:.3rem;border-top:1px solid var(--line)}
+  .resources h2{margin-top:1.3rem}
+  @media(max-width:44rem){.scenario{grid-template-columns:1fr}.pieces{grid-template-columns:1fr}.piece{min-height:0;display:grid;grid-template-columns:5.6rem minmax(0,1fr);gap:.85rem;align-items:center}.board{width:100%}.piece h3{margin:0}}
+</style>
+</head>
+<body>
+<main>
+  <a class="home" href="https://israeldi.github.io/kerf-keep/">Kerf &amp; Keep</a>
+  <header class="intro">
+    <h1>The offcut is bigger. Why doesn’t it fit?</h1>
+    <p>Choose the smallest piece of stock for one panel from the mixed-offcut practice job.</p>
+  </header>
+
+  <section class="scenario" aria-label="Panel and allowance">
+    <div class="card">
+      <strong>Finished panel</strong>
+      <span class="part">395 × 295 mm</span>
+      <span>18 mm birch plywood, fixed grain direction</span>
+    </div>
+    <div class="card">
+      <div class="rangelegend">
+        <label for="allowance">Extra space per dimension</label>
+        <output for="allowance" id="allowance-value">10 mm</output>
+      </div>
+      <input type="range" id="allowance" min="0" max="20" value="10" step="1" aria-describedby="allowance-note">
+      <div class="hint" id="allowance-note">For this exercise, add the chosen total once to the width and once to the height. Start at 10 mm.</div>
+      <noscript><p class="hint">The worked answer below uses the starting 10 mm allowance.</p></noscript>
+    </div>
+  </section>
+
+  <section aria-labelledby="stock-title">
+    <h2 id="stock-title">What’s on the rack?</h2>
+    <ul class="pieces">
+      <li class="piece">
+        <div class="board" aria-hidden="true" style="--width:63%;--ratio:4/3">A</div>
+        <div><h3>A. Small birch offcut</h3><p>400 × 300 mm · 18 mm</p><p class="hint">Birch plywood, matching grain</p></div>
+      </li>
+      <li class="piece">
+        <div class="board" aria-hidden="true" style="--width:91%;--ratio:3/2">B</div>
+        <div><h3>B. Large birch offcut</h3><p>600 × 400 mm · 18 mm</p><p class="hint">Birch plywood, matching grain</p></div>
+      </li>
+      <li class="piece">
+        <div class="board mdf" aria-hidden="true" style="--width:77%;--ratio:5/4">C</div>
+        <div><h3>C. MDF piece</h3><p>500 × 400 mm · 6 mm</p><p class="hint">MDF, no grain direction</p></div>
+      </li>
+    </ul>
+  </section>
+
+  <details>
+    <summary>Show which piece fits</summary>
+    <div aria-live="polite">
+      <p class="choice" id="choice">B. Large birch offcut</p>
+      <p class="required">Required stock rectangle <strong id="required">405 × 305 mm</strong>.</p>
+      <ul class="verdicts">
+        <li id="small-verdict">A falls short by 5 mm in each dimension.</li>
+        <li>B has the required material, thickness and grain, with room for the required rectangle.</li>
+        <li>C has ample area. The material and thickness disqualify it.</li>
+      </ul>
+    </div>
+    <p class="hint">This is a one-panel sizing exercise. A full job also accounts for the other parts and the actual state of each piece.</p>
+  </details>
+
+  <section class="resources" aria-labelledby="next">
+    <h2 id="next">Try the rest of the job</h2>
+    <p>The free starter pack includes the source CSVs, two more practice jobs, and example workshop packets.</p>
+    <p><a href="https://israeldi.github.io/kerf-keep/downloads/starter-pack/#files"><strong>Open the starter pack</strong></a> · <a href="https://israeldi.github.io/kerf-keep/getting-started.html">Read the workshop guide</a></p>
+  </section>
+</main>
+<script>
+  const allowance = document.getElementById("allowance");
+  const value = document.getElementById("allowance-value");
+  const choice = document.getElementById("choice");
+  const required = document.getElementById("required");
+  const smallVerdict = document.getElementById("small-verdict");
+
+  function updateFit() {
+    const extra = Number(allowance.value);
+    const width = 395 + extra;
+    const height = 295 + extra;
+    const shortage = width - 400;
+    const smallFits = width <= 400 && height <= 300;
+    value.textContent = `${extra} mm`;
+    required.textContent = `${width} × ${height} mm`;
+    choice.textContent = smallFits ? "A. Small birch offcut" : "B. Large birch offcut";
+    smallVerdict.textContent = smallFits
+      ? "A meets the required dimensions and uses the smaller piece of matching stock."
+      : `A falls short by ${shortage} mm in each dimension.`;
+  }
+  allowance.addEventListener("input", updateFit);
+  updateFit();
+</script>
+</body>
+</html>
