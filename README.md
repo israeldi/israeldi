@@ -142,6 +142,8 @@ For readers reflecting on work, grief, mortality and resurrection, it offers a c
 
 [Read the free Kindle sample](https://read.amazon.com/sample/B0HRT6BVFR?clientId=share) · [View the U.S. Kindle edition on Amazon](https://www.amazon.com/dp/B0HRT6BVFR). See Amazon for current availability and price.
 
+[Conoce El libro de la plenitud en español para Kindle](https://the-book-of-fullness-global.idiego612.chatgpt.site/editions/es/) · [Mira el avance de 15 segundos](https://www.youtube.com/shorts/YRixdi1Pe58)
+
 Generative AI contributed draft language, revisions and the cover illustration. Israel Diego is responsible for the final text and editorial decisions; the book includes a development disclosure.
 
 ## Echoes of Eden
