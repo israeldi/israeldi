@@ -21,3 +21,9 @@ sqlite3 -column -header :memory: < Count-Readings-by-Machine.sql
 **Try a change.** Add `(104, 'C', NULL)` to `readings` and run it again. Machine C still contributes one joined row. It now has one reading record and zero recorded measurements.
 
 For another worked example, compare [error per reading and error per machine in R](https://israeldi.github.io/r-tutorials/average-error-across-groups/).
+
+## Keep practicing SQL
+
+[Try the day-7 retention exercise](https://israeldi.github.io/practice/sql-day-7-retention/#predict-and-check-the-answer) to see how duplicate activity and cohort membership affect the rate.
+
+[Subscribe to Python and SQL Practice Notes on LinkedIn](https://www.linkedin.com/newsletters/python-and-sql-practice-notes-7535889081625624576/) for new worked exercises.
