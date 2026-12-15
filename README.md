@@ -132,6 +132,8 @@ For readers reflecting on work, grief, mortality and resurrection, it offers a c
 
 [Explore the book and its editions](https://israeldi.github.io/the-book-of-fullness/) · [Watch a 26-second narrated excerpt](https://israeldi.github.io/echoes-of-eden/days-of-sorrow/)
 
+[Read one complete poem and commentary](https://israeldi.github.io/the-book-of-fullness/#read-one-complete-entry) · [Use the free 30-minute reading-group guide](https://the-book-of-fullness-global.idiego612.chatgpt.site/guides/en/)
+
 [Read the free Kindle sample](https://read.amazon.com/sample/B0HRT6BVFR?clientId=share) · [View the U.S. Kindle edition on Amazon](https://www.amazon.com/dp/B0HRT6BVFR). See Amazon for current availability and price.
 
 Generative AI contributed draft language, revisions and the cover illustration. Israel Diego is responsible for the final text and editorial decisions; the book includes a development disclosure.
