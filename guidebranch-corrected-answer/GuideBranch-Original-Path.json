@@ -1,0 +1,64 @@
+{
+  "schema_version": "guidebranch-summary/1",
+  "guide": {
+    "id": "tablenest-csv-export",
+    "version": "1.0",
+    "title": "TableNest: find the next CSV-export support step",
+    "audience": "People using the fictional TableNest saved-report export",
+    "scope": "Authorized CSV download checks only; no report-data edits or automatic actions.",
+    "owner": "TableNest support team (fictional)",
+    "sources": [
+      {
+        "id": "tablenest-csv",
+        "label": "TableNest CSV export procedure",
+        "version": "1.0"
+      }
+    ]
+  },
+  "status": "next_step",
+  "path": [
+    {
+      "step": 1,
+      "node_id": "download",
+      "question": "Did a CSV file appear in your browser downloads?",
+      "choice_id": "file",
+      "answer": "A file appeared",
+      "source_labels": [
+        "TableNest CSV export procedure (lines 9-10)"
+      ]
+    },
+    {
+      "step": 2,
+      "node_id": "opens",
+      "question": "Does the downloaded file open?",
+      "choice_id": "opens",
+      "answer": "Yes, it opens",
+      "source_labels": [
+        "TableNest CSV export procedure (lines 11-12)"
+      ]
+    },
+    {
+      "step": 3,
+      "node_id": "headings",
+      "question": "Do the column headings match the saved report?",
+      "choice_id": "match",
+      "answer": "The headings match",
+      "source_labels": [
+        "TableNest CSV export procedure (lines 13-15)"
+      ]
+    }
+  ],
+  "current": {
+    "node_id": "review-rows",
+    "kind": "outcome",
+    "title": "Review the downloaded rows",
+    "body": "Continue with the normal report-review process. A file that opens and has matching headings is not proof that its data is correct.",
+    "source_labels": [
+      "TableNest CSV export procedure (lines 14-14)",
+      "TableNest CSV export procedure (lines 21-21)"
+    ],
+    "outcome": "next_step"
+  },
+  "review_note": "Owner review is required before operational use. Structural checks do not certify these instructions. No actions run automatically.",
+  "privacy_note": "Created locally from the chosen path. No summary has been sent."
+}

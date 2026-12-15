@@ -1,0 +1,43 @@
+{
+  "schema_version": "guidebranch-summary/1",
+  "guide": {
+    "id": "tablenest-csv-export",
+    "version": "1.0",
+    "title": "TableNest: find the next CSV-export support step",
+    "audience": "People using the fictional TableNest saved-report export",
+    "scope": "Authorized CSV download checks only; no report-data edits or automatic actions.",
+    "owner": "TableNest support team (fictional)",
+    "sources": [
+      {
+        "id": "tablenest-csv",
+        "label": "TableNest CSV export procedure",
+        "version": "1.0"
+      }
+    ]
+  },
+  "status": "escalate",
+  "path": [
+    {
+      "step": 1,
+      "node_id": "download",
+      "question": "Did a CSV file appear in your browser downloads?",
+      "choice_id": "unknown",
+      "answer": "Not sure",
+      "source_labels": [
+        "TableNest CSV export procedure (lines 9-10)"
+      ]
+    }
+  ],
+  "current": {
+    "node_id": "ask-support",
+    "kind": "outcome",
+    "title": "Ask the support owner",
+    "body": "Stop rather than guessing. Share the saved-report name, visible notice or error, and steps already taken; omit file contents and credentials.",
+    "source_labels": [
+      "TableNest CSV export procedure (lines 19-20)"
+    ],
+    "outcome": "escalate"
+  },
+  "review_note": "Owner review is required before operational use. Structural checks do not certify these instructions. No actions run automatically.",
+  "privacy_note": "Created locally from the chosen path. No summary has been sent."
+}

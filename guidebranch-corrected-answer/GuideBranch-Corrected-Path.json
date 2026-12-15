@@ -1,0 +1,53 @@
+{
+  "schema_version": "guidebranch-summary/1",
+  "guide": {
+    "id": "tablenest-csv-export",
+    "version": "1.0",
+    "title": "TableNest: find the next CSV-export support step",
+    "audience": "People using the fictional TableNest saved-report export",
+    "scope": "Authorized CSV download checks only; no report-data edits or automatic actions.",
+    "owner": "TableNest support team (fictional)",
+    "sources": [
+      {
+        "id": "tablenest-csv",
+        "label": "TableNest CSV export procedure",
+        "version": "1.0"
+      }
+    ]
+  },
+  "status": "next_step",
+  "path": [
+    {
+      "step": 1,
+      "node_id": "download",
+      "question": "Did a CSV file appear in your browser downloads?",
+      "choice_id": "none",
+      "answer": "No file appeared",
+      "source_labels": [
+        "TableNest CSV export procedure (lines 9-10)"
+      ]
+    },
+    {
+      "step": 2,
+      "node_id": "queued",
+      "question": "Is Export queued displayed for this same report?",
+      "choice_id": "queued",
+      "answer": "Yes, Export queued is displayed",
+      "source_labels": [
+        "TableNest CSV export procedure (lines 16-19)"
+      ]
+    }
+  ],
+  "current": {
+    "node_id": "wait-for-job",
+    "kind": "outcome",
+    "title": "Wait for the existing export",
+    "body": "Leave the queued job unchanged and wait for its offered download. Do not start another export while Export queued remains displayed.",
+    "source_labels": [
+      "TableNest CSV export procedure (lines 17-17)"
+    ],
+    "outcome": "next_step"
+  },
+  "review_note": "Owner review is required before operational use. Structural checks do not certify these instructions. No actions run automatically.",
+  "privacy_note": "Created locally from the chosen path. No summary has been sent."
+}
