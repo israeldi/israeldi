@@ -69,6 +69,8 @@ Before buying, [download the experimental local statement header check](monthsta
 
 [See the complete Python for Data Science workbook](https://diego612.gumroad.com/l/bmkmqv?utm_source=github&utm_medium=organic&utm_campaign=python-workbook-preview) for ten practice notebooks and worked solutions.
 
+[Find the workbook and its free sample on itch.io](https://idiego612.itch.io/python-data-science-workbook).
+
 Teach Python or publish learning resources? [See the workbook’s affiliate partner guide](python-workbook-affiliates.md). Applications are reviewed manually.
 
 ## Prepare for data science and ML interviews
