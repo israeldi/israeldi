@@ -107,6 +107,10 @@ For performance, explain the grouping and join stages before proposing indexes. 
 
 **Primary references:** [SQLite date functions](https://www.sqlite.org/lang_datefunc.html), [NULLIF](https://www.sqlite.org/lang_corefunc.html#nullif), and [CTE behavior](https://www.sqlite.org/lang_with.html).
 
+## Try a second worked exercise
+
+[Choose a model threshold when scores tie at a hard review limit](ds-ml-interview-masterpack-threshold-ties.md). This free companion needs no account, software installation, private data or purchase. Predict the three-versus-five review result before reading the solution; use the full worked table to check your answer. It is a fictional arithmetic exercise, not a customer outcome.
+
 ## Free practice newsletter
 
 [Practice Python sets with a fictional checkout log](https://israeldi.github.io/practice/python-data-science-exercises/#try-the-python-sets-exercise-on-this-page), or subscribe to [Python and SQL Practice Notes on LinkedIn](https://www.linkedin.com/newsletters/python-and-sql-practice-notes-7535889081625624576/).
