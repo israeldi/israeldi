@@ -41,6 +41,37 @@ Item I02 has three more ordered units on the PO than planned in the transfer. Fi
 
 If you simply need to compare ordered versus received on a transfer, Shopify's [native inventory management guidance](https://help.shopify.com/en/manual/inventory-and-locations/transitioning-from-stocky) may already be sufficient. Use that first.
 
+## Check your input format before ordering
+
+For clarity, here are the exact three **normalized** CSV layouts used for the fictional example above. Copy the header lines into separate local CSV files if you want to check whether your own reports have the necessary fields. Replace identifiers consistently and keep them as text; the sample IDs below are invented, not actual Shopify IDs.
+
+`po_lines.csv`
+
+```csv
+po_id,po_line_id,inventory_item_id,destination_id,po_ordered_quantity
+P1,L1,I01,D1,10
+P1,L2,I02,D1,8
+```
+
+`transfer_lines.csv`
+
+```csv
+transfer_id,transfer_line_id,inventory_item_id,destination_id,transfer_ordered_quantity,transfer_status
+T1,A,I01,D1,10,in_progress
+T1,B,I02,D1,5,in_progress
+```
+
+`link_map.csv`
+
+```csv
+po_id,transfer_id
+P1,T1
+```
+
+Use whole, nonnegative planned quantities for the comparison. The normalized transfer statuses that enter planned quantity totals are `draft`, `ready_to_ship`, `in_progress`, and `transferred`; other statuses are held for review. These are the review's normalized labels, not a promise that your report uses the same spelling. A status must be consistent across the same transfer, and each PO has at most one current linked transfer. No linked transfer is a review item, not proof of missing stock.
+
+Before paying, check that you can provide the three formats, identify the selected PO cohort, and confirm that all applicable leaf rows and links are included at the same snapshot. If you cannot, the scope is not yet suitable for this fixed-price review. Do not upload your data anywhere merely to check the headers.
+
 ## Optional independent quantity review
 
 If the selected cohort is hard to compare, [request the US$125 offline quantity review](https://diego612.gumroad.com/l/shopify-po-transfer-review?utm_source=github&utm_medium=organic&utm_campaign=shopify-po-transfer-review) (one initial slot, 50% upfront and 50% on completion). This is a commissioned report, not a Shopify app or native importer. It covers up to ten POs and 1,000 combined leaf rows, with three sanitized normalized CSVs at most 1 MB each and your explicit completeness confirmation. Consistently replace IDs with fictional identifiers if needed. Do not provide names, addresses, payment details, credentials, restricted information or other sensitive data.
