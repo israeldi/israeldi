@@ -20,6 +20,10 @@
 
 [Watch both lessons in the Python and SQL Practice playlist](https://www.youtube.com/playlist?list=PLEGUnxBBDkmI).
 
+## Check exported report PDFs before sending
+
+[Report Export Preflight CLI — macOS preview](https://diego612.gumroad.com/l/report-export-preflight-cli?utm_source=github&utm_medium=organic&utm_campaign=report-export-preflight) (free/pay what you want) checks configured error markers, expected page count and review-needed pages using local text extraction and OCR. Includes source, usage instructions, synthetic sample and a page-level JSON receipt. Tested on Apple Silicon macOS with synthetic PDFs; actual Power BI exports, Windows and Linux are not yet verified. It does not validate the underlying data or repair the report. [Optional independent PDF review — US$99](https://diego612.gumroad.com/l/report-export-preflight?utm_source=github&utm_medium=organic&utm_campaign=report-export-preflight) for up to ten authorized, sanitized PDFs. AI-assisted development; no cloud OCR or account credentials required.
+
 ## Review invoice and payment spreadsheets — US$9 minimum once
 
 [Reconcile](https://reconcile-spreadsheet-review.idiego612.chatgpt.site/) compares two selected tables that share exact reference IDs. Import supported Excel (.xlsx) workbooks, delimited text such as CSV/TSV, or pasted tables. Review matches, missing records, amount or currency differences, duplicate references and invalid values; inspect the original source rows and export a review report.
